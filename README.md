@@ -1,4 +1,4 @@
-# usdg-project
+# dg-project
 
 
 
@@ -15,14 +15,14 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://gitlab.com/cbm65/usdg-project.git
+git remote add origin https://gitlab.com/cbm65/dg-project.git
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
-* [Set up project integrations](https://gitlab.com/cbm65/usdg-project/-/settings/integrations)
+* [Set up project integrations](https://gitlab.com/cbm65/dg-project/-/settings/integrations)
 
 ## Collaborate with your team
 
