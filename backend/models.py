@@ -15,8 +15,7 @@ class Alert(Base):
     
     id = Column(Integer, primary_key=True, index=True)
     phone = Column(String, nullable=False)
-    club_id = Column(Integer, nullable=False)
-    course_name = Column(String, nullable=False)
+    course_id = Column(String, nullable=False)
     date = Column(String, nullable=False)
     time_start = Column(Integer, nullable=False)  # minutes from midnight
     time_end = Column(Integer, nullable=False)

@@ -1,0 +1,3116 @@
+[
+  {
+    "course_id": "6a1ad175-7c4f-4692-a58f-7879e72ed9e9",
+    "name": "LGT 18 Hole Course",
+    "booking_slug": "littleton-golf-tennis-club",
+    "state": "CO"
+  },
+  {
+    "course_id": "68c1a9d5-f402-4d54-a1c5-991363899bc8",
+    "name": "SSG 9 Hole Par 3 Course",
+    "booking_slug": "south-suburban-golf-club",
+    "state": "CO"
+  },
+  {
+    "course_id": "001a7f2d-2c20-4bd9-8f91-3df9d051f737",
+    "name": "LTH 18 Hole Course",
+    "booking_slug": "lone-tree-golf-club-hotel",
+    "state": "CO"
+  },
+  {
+    "course_id": "34b44f75-a475-4ec1-b5d3-e3089b66cf86",
+    "name": "FSC 9 Hole Course",
+    "booking_slug": "family-sports-golf-course",
+    "state": "CO"
+  },
+  {
+    "course_id": "1af93d4a-dba3-481b-9980-487e5e516146",
+    "name": "Broadlands",
+    "booking_slug": "broadlands-golf-course",
+    "state": "CO"
+  },
+  {
+    "course_id": "8858dd9b-2a40-4717-9a33-4e2a35aded71",
+    "name": "Bella Rosa",
+    "booking_slug": "bella-rosa-golf-course",
+    "state": "CO"
+  },
+  {
+    "course_id": "438c425c-961a-4768-9ccd-c164e8bd8fb4",
+    "name": "Highland Meadows",
+    "booking_slug": "highland-meadows-golf-club-colorado",
+    "state": "CO"
+  },
+  {
+    "course_id": "8ef3f4dc-54ec-433d-82f0-47bdf6ca5216",
+    "name": "SouthRidge Golf Course",
+    "booking_slug": "southridge-golf-course-ft-collins",
+    "state": "CO"
+  },
+  {
+    "course_id": "8dda88e6-acf9-4b7f-9e44-3604febf8240",
+    "name": "Collindale Golf Course",
+    "booking_slug": "collindale-golf-course",
+    "state": "CO"
+  },
+  {
+    "course_id": "760f95fe-7799-4a38-b39e-ffc46a317a5c",
+    "name": "City Park Nine Golf Course",
+    "booking_slug": "city-park-nine-golf-course",
+    "state": "CO"
+  },
+  {
+    "course_id": "91a22178-9d36-496e-88ad-aabd6b7275bf",
+    "name": "North Course",
+    "booking_slug": "university-of-new-mexico-golf-courses",
+    "state": "NM"
+  },
+  {
+    "course_id": "a4224ffb-b9dd-4d61-bc67-a3f34f44e018",
+    "name": "Championship Course",
+    "booking_slug": "university-of-new-mexico-golf-courses",
+    "state": "NM"
+  },
+  {
+    "course_id": "026599af-6569-4b0f-aaf9-aefedc607e3c",
+    "name": "River Oaks Golf Course",
+    "booking_slug": "river-oaks-golf-course-utah",
+    "state": "UT"
+  },
+  {
+    "course_id": "79c03256-be52-4e3d-aba8-9c64df6e12b2",
+    "name": "River Oaks Opposite 9 Holes",
+    "booking_slug": "river-oaks-golf-course-utah",
+    "state": "UT"
+  },
+  {
+    "course_id": "bc27ab7a-6218-4b61-9aa8-0838f7c44ce3",
+    "name": "Bonneville",
+    "booking_slug": "bonneville-golf-course",
+    "state": "UT"
+  },
+  {
+    "course_id": "41ea25ca-ffcb-4f14-a86d-de0ef84510e0",
+    "name": "Forest Dale",
+    "booking_slug": "forest-dale-golf-course",
+    "state": "UT"
+  },
+  {
+    "course_id": "547936f8-0f45-4bea-b557-d15a4de485ad",
+    "name": "Glendale (9 or 18 Holes)",
+    "booking_slug": "glendale-golf-course",
+    "state": "UT"
+  },
+  {
+    "course_id": "19a5558e-3821-4935-b6bd-0cbc99693d91",
+    "name": "Rose Park GC (18 or 9)",
+    "booking_slug": "rose-park-golf-course",
+    "state": "UT"
+  },
+  {
+    "course_id": "e6efe7e4-ff9e-4c74-9e98-939d62cea429",
+    "name": "Cross Creek Golf Links",
+    "booking_slug": "cross-creek-golf-links",
+    "state": "NE"
+  },
+  {
+    "course_id": "ba98fcfe-b86a-4993-b387-264060cef1f6",
+    "name": "Rainmakers",
+    "booking_slug": "the-golf-club-at-rainmakers",
+    "state": "NM"
+  },
+  {
+    "course_id": "7d929560-7ea4-45ea-990d-6b5f3a20d20e",
+    "name": "The Links",
+    "booking_slug": "sand-hollow-resort",
+    "state": "UT"
+  },
+  {
+    "course_id": "156b2e8d-85e7-41e5-8bc8-107cca3666bd",
+    "name": "Championship",
+    "booking_slug": "sand-hollow-resort",
+    "state": "UT"
+  },
+  {
+    "course_id": "14e0663d-044c-410a-9d2a-221af074f9c9",
+    "name": "Oakcreek Country Club",
+    "booking_slug": "the-oakcreek-country-club-arizona-sedona",
+    "state": "AZ"
+  },
+  {
+    "course_id": "7d83e727-6e40-466f-b0e2-93f13486741b",
+    "name": "Payson Golf Club",
+    "booking_slug": "payson-golf-course",
+    "state": "AZ"
+  },
+  {
+    "course_id": "204e424c-1b10-4ec0-af35-8ef4d951ed2c",
+    "name": "Boiling Springs",
+    "booking_slug": "boiling-springs-golf-course",
+    "state": "OK"
+  },
+  {
+    "course_id": "af3b8081-a26f-4337-9613-5f41835a52ed",
+    "name": "Falcon Ridge Golf Course",
+    "booking_slug": "falcon-ridge-golf-course-nevada",
+    "state": "NV"
+  },
+  {
+    "course_id": "d76d07d3-0cb8-42a7-8007-b522e4b6c01e",
+    "name": "Coyote Willows Golf Course",
+    "booking_slug": "coyote-willows-golf-course",
+    "state": "NV"
+  },
+  {
+    "course_id": "702773f4-940f-459c-ae0c-6661871f180b",
+    "name": "Yoakum County Golf Club",
+    "booking_slug": "yoakum-county-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "7d8efa5b-25d5-4c5e-8440-a1d86e7b5987",
+    "name": "Birdie Garage",
+    "booking_slug": "birdie-garage-llc",
+    "state": "MT"
+  },
+  {
+    "course_id": "713fd280-82db-448b-bafe-aa75ac14a445",
+    "name": "Queen Valley",
+    "booking_slug": "queen-valley-golf-course",
+    "state": "AZ"
+  },
+  {
+    "course_id": "768df054-3367-45b1-906c-24af39e410ad",
+    "name": "Links",
+    "booking_slug": "arizona-biltmore-golf-club-arizona-phoenix",
+    "state": "AZ"
+  },
+  {
+    "course_id": "8e62fd78-03bf-4665-9a3a-cc0da2826ac7",
+    "name": "Estates",
+    "booking_slug": "arizona-biltmore-golf-club-arizona-phoenix",
+    "state": "AZ"
+  },
+  {
+    "course_id": "72412c8f-5d99-4caa-bf19-d9cef0668567",
+    "name": "Red",
+    "booking_slug": "wigwam-resort",
+    "state": "AZ"
+  },
+  {
+    "course_id": "bfb7d92a-a3cd-4628-a777-e5c24b0308db",
+    "name": "Blue",
+    "booking_slug": "wigwam-resort",
+    "state": "AZ"
+  },
+  {
+    "course_id": "c69b04e1-a379-4dac-922c-c73afe60f802",
+    "name": "Gold ",
+    "booking_slug": "wigwam-resort",
+    "state": "AZ"
+  },
+  {
+    "course_id": "ea26e4d7-7158-431b-b53a-a67b56a24b3f",
+    "name": "Tierra Grande Golf Club",
+    "booking_slug": "tierra-grande-golf-club",
+    "state": "AZ"
+  },
+  {
+    "course_id": "5b099aff-aa7c-4e50-8413-39da67a133e0",
+    "name": "The Club at Sunrise",
+    "booking_slug": "the-club-at-sunrise",
+    "state": "NV"
+  },
+  {
+    "course_id": "c9d09997-9634-454f-90c7-fb200a461da7",
+    "name": "The Legacy Golf Club",
+    "booking_slug": "the-legacy-golf-club-western",
+    "state": "NV"
+  },
+  {
+    "course_id": "a7d118d8-bfe8-40c0-9b26-3b22406c9a77",
+    "name": "Laughlin Ranch",
+    "booking_slug": "laughlin-ranch-golf-course",
+    "state": "AZ"
+  },
+  {
+    "course_id": "d74d46c2-dc13-450d-a817-4c518d60e2bc",
+    "name": "Prairie Trails",
+    "booking_slug": "prairie-trails-golf-country-club",
+    "state": "KS"
+  },
+  {
+    "course_id": "5832b2f2-b546-4f4e-8d1f-f716513f7c86",
+    "name": "Manhattan Country Club",
+    "booking_slug": "manhattan-country-club",
+    "state": "KS"
+  },
+  {
+    "course_id": "c9ab9b86-c769-46e8-bbc4-d0466c9d7c18",
+    "name": "Comanche Trail",
+    "booking_slug": "comanche-trail-municipal-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "58488069-2ed2-40e2-a9d8-4f320bc40b66",
+    "name": "KickingBird Golf",
+    "booking_slug": "kicking-bird-golf-club",
+    "state": "OK"
+  },
+  {
+    "course_id": "41793651-42f6-44bb-acf9-5f2a68afe112",
+    "name": "Winter Creek",
+    "booking_slug": "winter-creek-golf-country-club",
+    "state": "OK"
+  },
+  {
+    "course_id": "8311a3a3-728d-4a10-8c6d-9952bccfc2c5",
+    "name": "Simulator",
+    "booking_slug": "eagle-run-golf-club",
+    "state": "NE"
+  },
+  {
+    "course_id": "6e28c544-af47-4f30-a91b-34a01640c3fa",
+    "name": "BanBury Golf Course",
+    "booking_slug": "https-www-chronogolf-com-club-banbury-golf-course",
+    "state": "ID"
+  },
+  {
+    "course_id": "5d88570b-1a05-42e0-8bd1-2b2377a36840",
+    "name": "Desert Winds",
+    "booking_slug": "desert-winds-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "d501b5e0-48e1-4006-bfaa-bec9192f6485",
+    "name": "Turtle Hill",
+    "booking_slug": "turtle-hill-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "0f869fab-1cfd-420c-8ce4-3f5a49c88ea9",
+    "name": "North Simulator",
+    "booking_slug": "lee-park-golf-course",
+    "state": "SD"
+  },
+  {
+    "course_id": "54d72408-ee86-495e-90f9-1454142afd8a",
+    "name": "Falcon Lakes Golf Club",
+    "booking_slug": "falcon-lakes-golf-course",
+    "state": "KS"
+  },
+  {
+    "course_id": "d74d1c6a-8bfd-403c-9683-424720044bf0",
+    "name": "Marine Memorial Barstow",
+    "booking_slug": "marine-memorial-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "70fa4cdb-2bad-4a02-85f1-099690044edc",
+    "name": "Canyon West Golf Course",
+    "booking_slug": "canyon-west-golf-sports-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "3375a089-bbd1-4a02-b7cc-9656f697c19d",
+    "name": "Desert Island Golf Club",
+    "booking_slug": "desert-island",
+    "state": "CA"
+  },
+  {
+    "course_id": "3c64d89f-f1b2-480f-9eed-9fa32596d6be",
+    "name": "Shadow Mountain",
+    "booking_slug": "shadow-mountain-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "e28b01f7-94da-4da9-9fb3-b726313d2591",
+    "name": "Timberlinks Golf Club",
+    "booking_slug": "timberlinks-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "1a371619-cd62-476e-b7d5-d85affafe94d",
+    "name": "Patricia Island Country Club",
+    "booking_slug": "patricia-island-golf-club",
+    "state": "OK"
+  },
+  {
+    "course_id": "3ad481e6-feae-468c-831c-5babdd8d3992",
+    "name": "Stone Creek Golf Club",
+    "booking_slug": "stone-creek-country-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "a4993a59-a654-42d9-a0e9-6b3dcd6bc72a",
+    "name": "Bridlewood",
+    "booking_slug": "bridlewood-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "09d47afb-6d67-475b-a575-315d04e40428",
+    "name": "Sky Creek Ranch",
+    "booking_slug": "sky-creek-ranch-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "e20ec927-d61c-49b2-a5b4-48d4f261a5f8",
+    "name": "Iron Horse",
+    "booking_slug": "iron-horse-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "439f9a99-3c0e-4f6d-b7d8-340c9fb928c0",
+    "name": "Frisco Lakes' Championship",
+    "booking_slug": "frisco-lakes-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "908fde2d-85d8-49d5-93a8-fe971bb7f7db",
+    "name": "The Springs at Borrego",
+    "booking_slug": "the-springs-at-borrego-rv-resort-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "c6ff46f4-6da2-4903-9641-97ba16162f4c",
+    "name": "Westridge",
+    "booking_slug": "westridge-golf-course-texas",
+    "state": "TX"
+  },
+  {
+    "course_id": "b2300c20-0731-4a85-a464-4a728a5529f5",
+    "name": "Texas 9",
+    "booking_slug": "texas-9",
+    "state": "TX"
+  },
+  {
+    "course_id": "e00ba857-eb5a-4696-96ab-e67efffbe798",
+    "name": "Yucaipa Valley Golf Course",
+    "booking_slug": "yucaipa-valley-golf-course-california-yucaipa",
+    "state": "CA"
+  },
+  {
+    "course_id": "c553fc51-7868-4c45-a139-51685f3ec0f7",
+    "name": "Carthage Golf Course",
+    "booking_slug": "carthage-golf-course",
+    "state": "MO"
+  },
+  {
+    "course_id": "f3fcdf38-5add-4a9b-a4a2-11b14d0a9f59",
+    "name": "Arrowhead",
+    "booking_slug": "arrowhead-country-club-california",
+    "state": "CA"
+  },
+  {
+    "course_id": "e336d4ac-b342-406d-98fa-cad26d9fae45",
+    "name": "Grand Oaks",
+    "booking_slug": "grand-oaks-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "2dc00c55-ea42-4992-98a3-3b1c52304ba2",
+    "name": "Woodbridge",
+    "booking_slug": "woodbridge-golf-club-texas",
+    "state": "TX"
+  },
+  {
+    "course_id": "3efe4158-cd82-4e9a-82a0-19ceb157c76b",
+    "name": "Buffalo Creek",
+    "booking_slug": "buffalo-creek-golf-club-texas",
+    "state": "TX"
+  },
+  {
+    "course_id": "45c64d35-713a-414a-9b9b-b482a6ffb31c",
+    "name": "River Island",
+    "booking_slug": "river-island-country-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "095820a4-e5d2-4bea-9281-a748e7371124",
+    "name": "Boulder Oaks",
+    "booking_slug": "boulder-oaks-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "7a3fa28e-5080-4228-8c31-97bf90aa6c97",
+    "name": "Silver Oak",
+    "booking_slug": "silver-oak-golf-course",
+    "state": "NV"
+  },
+  {
+    "course_id": "0b0862ad-2048-4a0e-991b-e28798106fa5",
+    "name": "Black Gold Golf Club",
+    "booking_slug": "black-gold-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "0566f49b-116e-4681-b40e-2d99530fa0ae",
+    "name": "Marine Memorial Golf Course at Camp Pendleton",
+    "booking_slug": "marine-memorial-golf-course-california",
+    "state": "CA"
+  },
+  {
+    "course_id": "bab0e48e-c1a3-49c1-bf5a-4788374104aa",
+    "name": "Delaware Springs",
+    "booking_slug": "delaware-springs-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "c08cd930-d4ee-47d1-92f4-f41c714cd85a",
+    "name": "Cottonwood Golf Club",
+    "booking_slug": "cottonwood-golf-club-california",
+    "state": "CA"
+  },
+  {
+    "course_id": "4bd3d0ae-9972-4649-bc30-f4581a5d2cf7",
+    "name": "Sierra Sage Golf Course",
+    "booking_slug": "sierra-sage-golf-course",
+    "state": "NV"
+  },
+  {
+    "course_id": "f850bd78-2e65-4fe1-a327-c22dc66d8fc6",
+    "name": "Rio Bravo Country Club",
+    "booking_slug": "rio-bravo-country-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "a4f448e9-915e-4fce-97df-067f646448c7",
+    "name": "Miramar Memorial",
+    "booking_slug": "miramar-memorial-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "258a0a4b-5066-4b54-825b-60b08e8448e5",
+    "name": "Ridge Creek Dinuba Golf Club",
+    "booking_slug": "ridge-creek-dinuba-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "037eb9b7-37ba-42c6-837a-c4d4f077da24",
+    "name": "Vache Grasse",
+    "booking_slug": "vache-grasse-country-club-arkansas-greenwood",
+    "state": "AR"
+  },
+  {
+    "course_id": "67f195ec-3827-442d-877b-45d4b2637ad5",
+    "name": "The Ranch at Laguna Beach",
+    "booking_slug": "the-ranch-at-laguna-beach",
+    "state": "CA"
+  },
+  {
+    "course_id": "181e5055-a0d1-4ccc-806c-d603b80a706b",
+    "name": "Cerritos Iron-Wood Nine",
+    "booking_slug": "cerritos-iron-wood-nine-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "159ba214-823d-4b2e-8c26-2f9b88d25d45",
+    "name": "Pointe Royale",
+    "booking_slug": "pointe-royale-country-club",
+    "state": "MO"
+  },
+  {
+    "course_id": "5a77a095-3c5c-4724-ab38-3516cd66876d",
+    "name": "Holiday Hills",
+    "booking_slug": "holiday-hills-golf-course",
+    "state": "MO"
+  },
+  {
+    "course_id": "637fd75b-1f13-4b23-aa82-bb33fef2d9e4",
+    "name": "Bajamar",
+    "booking_slug": "bajamar-ocean-front-golf-resort",
+    "state": "BA"
+  },
+  {
+    "course_id": "89b66594-22e1-4a42-a38f-23babcad8ff8",
+    "name": "Quail Ridge",
+    "booking_slug": "quail-ridge-golf-course-washington",
+    "state": "WA"
+  },
+  {
+    "course_id": "59e35572-d394-419c-8c73-8b219811a498",
+    "name": "Flying L Golf Course",
+    "booking_slug": "flying-l-guest-ranch-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "1c1ed4ff-a1e4-4223-adee-8b7d29428777",
+    "name": "Greenhorn Creek",
+    "booking_slug": "greenhorn-creek-resort-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "b7169df1-7c8e-4c80-b2ff-f68a3f98c00c",
+    "name": "Forest Creek",
+    "booking_slug": "forest-creek-golf-club-texas",
+    "state": "TX"
+  },
+  {
+    "course_id": "75722532-d6b9-41ec-be45-513bb0817527",
+    "name": "Buenaventura 18 Holes",
+    "booking_slug": "buenaventura-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "e1fa710c-43cf-426f-8750-59bfaed20155",
+    "name": "Olivas",
+    "booking_slug": "olivas-links-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "821f797f-dcd2-4590-9986-4559c9db4a85",
+    "name": "Franklin Bridge",
+    "booking_slug": "franklin-bridge-golf-club",
+    "state": "TN"
+  },
+  {
+    "course_id": "5faaebee-0139-4575-a753-43c53f0ac9ed",
+    "name": "Millwood Golf & RV Resort",
+    "booking_slug": "millwood-landing-golf-rv-resort",
+    "state": "AR"
+  },
+  {
+    "course_id": "eff75122-32ff-49ea-bae4-8ad71287f143",
+    "name": "Creekside",
+    "booking_slug": "creekside-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "eb5fac61-766b-4923-a0d0-b545909a433a",
+    "name": "Escalon Golf",
+    "booking_slug": "escalon-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "225fee14-a19d-4d55-945d-f0b12a5b4d84",
+    "name": "\ud83e\udd4f Disc Golf",
+    "booking_slug": "escalon-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "47432c74-2d10-4631-92be-8785c2e80a9e",
+    "name": "Dryden Park",
+    "booking_slug": "dryden-park-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "ec222567-5986-4ae0-8671-55b670fdbfba",
+    "name": "Osage View",
+    "booking_slug": "osage-country-club",
+    "state": "MO"
+  },
+  {
+    "course_id": "7f4cd26f-e969-4246-87a5-3ddf7a7bb2e7",
+    "name": "The Hills Course",
+    "booking_slug": "lincoln-hills-golf-club--2",
+    "state": "CA"
+  },
+  {
+    "course_id": "76167ca2-420e-4f64-9555-7bdfb9180b63",
+    "name": "The Orchard Course",
+    "booking_slug": "lincoln-hills-golf-club--2",
+    "state": "CA"
+  },
+  {
+    "course_id": "234a31f8-15c9-4008-bc68-11d2dae42104",
+    "name": "Rancho San Marcos",
+    "booking_slug": "rancho-san-marcos-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "c0840ce0-1b2d-4fc2-982c-70d09470d839",
+    "name": "Foothill",
+    "booking_slug": "foothill-golf-par3",
+    "state": "CA"
+  },
+  {
+    "course_id": "1a5231de-473e-4155-afbb-4c6202389759",
+    "name": "Copperas Hollow Country Club",
+    "booking_slug": "copperas-hollow-country-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "2ce1ee49-96dd-4c21-a571-df0c22b084dc",
+    "name": "Golf Simulator",
+    "booking_slug": "minakwa-golf-course",
+    "state": "MN"
+  },
+  {
+    "course_id": "567aa16f-d487-41ac-99bb-1c595624c293",
+    "name": "Swenson Park - Magnolia Course",
+    "booking_slug": "stockton-golf-courses-swenson-park-van-buskirk",
+    "state": "CA"
+  },
+  {
+    "course_id": "1870895b-3a97-4d4c-ab8b-e8bcbf58b825",
+    "name": "Swenson Park - The Oak Course",
+    "booking_slug": "stockton-golf-courses-swenson-park-van-buskirk",
+    "state": "CA"
+  },
+  {
+    "course_id": "29458996-51c6-49c2-b971-f8959614d846",
+    "name": "Evergreen Golf Centre",
+    "booking_slug": "evergreen-golf-centre",
+    "state": "AL"
+  },
+  {
+    "course_id": "2541f88e-f659-41db-80ff-aa78e56b0833",
+    "name": "GC Hawk Simulator",
+    "booking_slug": "paradise-canyon-golf-club",
+    "state": "AL"
+  },
+  {
+    "course_id": "4de86ab9-3c5d-4e44-94a2-2ea35e4b766d",
+    "name": "King City",
+    "booking_slug": "king-city-golf-course-california",
+    "state": "CA"
+  },
+  {
+    "course_id": "63267bcf-93e6-4dd3-bc42-2f46add312d6",
+    "name": "The Plains",
+    "booking_slug": "fairways-at-west-terrace",
+    "state": "WA"
+  },
+  {
+    "course_id": "db246b77-b11e-4331-ad71-36517bdb5fe8",
+    "name": "Chico",
+    "booking_slug": "beyond-golf-chico",
+    "state": "CA"
+  },
+  {
+    "course_id": "3b43c664-e4fc-4c72-9b73-b2b35052000c",
+    "name": "Wild Wings",
+    "booking_slug": "wild-wings-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "d546bbf1-5b98-4bb3-b665-af4529112c83",
+    "name": "CLGC Simulator",
+    "booking_slug": "chisago-lakes-golf-course",
+    "state": "MN"
+  },
+  {
+    "course_id": "ef585ac6-5d2c-4297-b904-3219e106b92d",
+    "name": "Twin Creeks",
+    "booking_slug": "twin-creeks-golf-course-california",
+    "state": "CA"
+  },
+  {
+    "course_id": "27133c6d-1057-4630-a9bc-fb1f4407011d",
+    "name": "Santa Teresa - Main",
+    "booking_slug": "santa-teresa-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "3dfba4a8-72d7-4138-b259-4b1195ded3ed",
+    "name": "Paradise Valley",
+    "booking_slug": "paradise-valley-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "e172b6b1-f3cc-4d6d-8ad1-a0ef1737b3cd",
+    "name": "Canyon Lakes Golf Course and Brewery",
+    "booking_slug": "canyon-lakes-golf-course-and-brewery",
+    "state": "CA"
+  },
+  {
+    "course_id": "b548514c-9998-4007-af9f-041e39d83e80",
+    "name": "Bay View Golf Club",
+    "booking_slug": "bayview-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "dd58defa-d8ce-4257-bc75-b807620f4ead",
+    "name": "Bay View Early Morning Back Nine",
+    "booking_slug": "bayview-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "32c4562d-9849-42d6-8486-4069f95e0b2d",
+    "name": "Rancho Solano",
+    "booking_slug": "rancho-solano-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "ddf5ab74-fbca-48b2-bce4-f46959cc678c",
+    "name": "Wentzville",
+    "booking_slug": "golf-club-of-wentzville",
+    "state": "MO"
+  },
+  {
+    "course_id": "ae0a1b6c-7112-4d68-8ee6-faf678123937",
+    "name": "Foxwood",
+    "booking_slug": "foxwood-country-club-arkansas-jacksonville",
+    "state": "AR"
+  },
+  {
+    "course_id": "9a31aebe-9371-47ef-a98f-38de07ad7e91",
+    "name": "Redwood Canyon Golf Course",
+    "booking_slug": "redwood-canyon-public-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "039d1b9b-2723-4b50-b02c-2925ae207f83",
+    "name": "East",
+    "booking_slug": "blue-rock-springs-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "246323d8-8f07-4771-ad8d-31f648def491",
+    "name": "West",
+    "booking_slug": "blue-rock-springs-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "ec301f83-8a56-46e4-a8ae-2c506a0fc13c",
+    "name": "The Links at Dardenne",
+    "booking_slug": "the-links-at-dardenne",
+    "state": "MO"
+  },
+  {
+    "course_id": "650513a5-bd40-4b9f-af67-4e442ca69d34",
+    "name": "Tilden Park Golf Course",
+    "booking_slug": "tilden-park-golf-course-california-berkeley",
+    "state": "CA"
+  },
+  {
+    "course_id": "26cdcad5-05d6-410d-b7e6-4e46552cd7cc",
+    "name": "Missouri Bluffs Golf Club",
+    "booking_slug": "missouri-bluffs-golf-club",
+    "state": "MO"
+  },
+  {
+    "course_id": "1a7a856d-c951-42c4-8574-244ee727d966",
+    "name": "Prairie du Chien",
+    "booking_slug": "prairie-du-chien-country-club",
+    "state": "WI"
+  },
+  {
+    "course_id": "8e0db597-e382-48da-911b-26651f99305f",
+    "name": "Simulator (Book 1 Player)",
+    "booking_slug": "prairie-du-chien-country-club",
+    "state": "WI"
+  },
+  {
+    "course_id": "b0dd03d6-a958-4bce-b8b2-90b265b9ae03",
+    "name": "Livingston Municipal",
+    "booking_slug": "livingston-municipal-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "99e88196-f640-4b7e-b994-6881d29d8ea4",
+    "name": "Max A. Mandel Municipal Golf Course",
+    "booking_slug": "max-a-mandel-municipal-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "c5e3609e-9d1e-42fe-ad3e-7d67bce96305",
+    "name": "Gleann/Loch",
+    "booking_slug": "gleannloch-pines-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "8a7ee28c-0ffd-4daa-a9a1-6fa455c24c6b",
+    "name": "Loch/Pines",
+    "booking_slug": "gleannloch-pines-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "9f50b574-c281-4df7-a7cb-13d567406c36",
+    "name": "Old Course",
+    "booking_slug": "half-moon-bay-golf-links",
+    "state": "CA"
+  },
+  {
+    "course_id": "03274c09-51b5-4ad9-beb4-9177e3990e10",
+    "name": "Ocean Course",
+    "booking_slug": "half-moon-bay-golf-links",
+    "state": "CA"
+  },
+  {
+    "course_id": "f159c6bb-8134-429d-8339-4d3436e77bda",
+    "name": "Trackman Simulator",
+    "booking_slug": "st-eugene-golf-resort-and-casino",
+    "state": "BR"
+  },
+  {
+    "course_id": "1f78917e-01a4-45b1-88f9-843ff2224884",
+    "name": "Lakeview",
+    "booking_slug": "lakeview-golf-and-country-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "50789573-d045-46af-af23-39edd4dde141",
+    "name": "Battle Lake",
+    "booking_slug": "battle-lake-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "b7df53a6-9f6d-453b-be6a-f8a177167319",
+    "name": "Rayburn Resort Golf Course",
+    "booking_slug": "rayburn-resort",
+    "state": "TX"
+  },
+  {
+    "course_id": "b69f305f-c6e8-4db3-aead-501638c07351",
+    "name": "Hermann Park",
+    "booking_slug": "hermann-park-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "6b12ebef-a9ce-4647-b41c-1f6d9d585837",
+    "name": "Stewart Meadows",
+    "booking_slug": "stewart-meadows-golf-course",
+    "state": "OR"
+  },
+  {
+    "course_id": "0f9a355a-53b2-41e0-874e-34b5f9dc6754",
+    "name": "East River 9",
+    "booking_slug": "east-river-9",
+    "state": "TX"
+  },
+  {
+    "course_id": "8cf47ebd-635c-4d0b-8695-e3772f680ec7",
+    "name": "West/North",
+    "booking_slug": "oak-brook-golf-course",
+    "state": "IL"
+  },
+  {
+    "course_id": "9ecd9e73-c0d0-4706-90bc-6ba451fa7ab6",
+    "name": "East 9",
+    "booking_slug": "oak-brook-golf-course",
+    "state": "IL"
+  },
+  {
+    "course_id": "0374a15e-c086-4872-afba-bf93a52cc1fb",
+    "name": "Cinnamon Hill Golf Course",
+    "booking_slug": "rose-hall-development",
+    "state": "SA"
+  },
+  {
+    "course_id": "7480f264-1cd9-4c41-bc92-7d6eb54b49e8",
+    "name": "Sirocco Simulator",
+    "booking_slug": "sirocco-golf-club",
+    "state": "AL"
+  },
+  {
+    "course_id": "943280f0-80c3-4b16-8ea2-8055be99c6d8",
+    "name": "West Simulator (E6)",
+    "booking_slug": "nemadji-golf-club",
+    "state": "WI"
+  },
+  {
+    "course_id": "eb2eba92-7f4d-4aa2-bff6-57f21894d42e",
+    "name": "Trackman",
+    "booking_slug": "nemadji-golf-club",
+    "state": "WI"
+  },
+  {
+    "course_id": "06afbf0a-8174-47a6-9850-9b737e1c1115",
+    "name": "HGC Bay 1",
+    "booking_slug": "hayward-golf-course",
+    "state": "WI"
+  },
+  {
+    "course_id": "f6b9729c-fe81-4136-9734-edf731ffd4fd",
+    "name": "HGC Bay 2",
+    "booking_slug": "hayward-golf-course",
+    "state": "WI"
+  },
+  {
+    "course_id": "b1a66c7d-dfcf-4ff3-9def-af523681a8ce",
+    "name": "Dutcher Creek",
+    "booking_slug": "dutcher-creek-golf-course",
+    "state": "OR"
+  },
+  {
+    "course_id": "07061449-4ee6-4916-9d67-d1a07dc5272c",
+    "name": "Simulator Bay",
+    "booking_slug": "monroe-golf-club-landscapes",
+    "state": "WI"
+  },
+  {
+    "course_id": "c3edee8d-6014-46c7-9ba5-50e1495b0ac9",
+    "name": "Middlefield Golf Course",
+    "booking_slug": "middlefield-village-golf-course",
+    "state": "OR"
+  },
+  {
+    "course_id": "35211481-4ee0-4459-a528-e71e3876c941",
+    "name": "The Wilderness at Lake Jackson",
+    "booking_slug": "the-wilderness-at-lake-jackson",
+    "state": "TX"
+  },
+  {
+    "course_id": "16b73491-e197-4415-8535-79a4c0d48be4",
+    "name": "Bar Run Golf Course",
+    "booking_slug": "barrun-golf",
+    "state": "OR"
+  },
+  {
+    "course_id": "f3be586f-c3e4-4196-a7ca-29fa5ff32913",
+    "name": "Palmilla",
+    "booking_slug": "palmilla-beach-resort-golf-community",
+    "state": "TX"
+  },
+  {
+    "course_id": "58783147-eca0-455d-b79f-e0f8ac2ce325",
+    "name": "Sea Ranch Golf Links",
+    "booking_slug": "the-sea-ranch-golf-links",
+    "state": "CA"
+  },
+  {
+    "course_id": "c5ba49ea-d191-47b8-ae24-bc336b090d47",
+    "name": "Tunica National Golf",
+    "booking_slug": "tunica-national-golf-and-tennis",
+    "state": "MS"
+  },
+  {
+    "course_id": "6673a651-ab05-4803-bb9d-b927cafe8f25",
+    "name": "Beau Pre",
+    "booking_slug": "beau-pre-golf-club",
+    "state": "CA"
+  },
+  {
+    "course_id": "c148a39a-31d7-4f68-bc08-016f25f6a7af",
+    "name": "Rose City",
+    "booking_slug": "rose-city-golf-course",
+    "state": "OR"
+  },
+  {
+    "course_id": "c4dfda03-206d-42fe-a7b9-1c50b7f8b92e",
+    "name": "Rose City - 9 Holes Only",
+    "booking_slug": "rose-city-golf-course",
+    "state": "OR"
+  },
+  {
+    "course_id": "12e84366-6cf4-4ef4-b8b3-e3a2f198df25",
+    "name": "Clear Creek",
+    "booking_slug": "clear-creek-golf-club-alabama",
+    "state": "AL"
+  },
+  {
+    "course_id": "7284df84-0617-4fc6-9b71-172af7265e45",
+    "name": "Eastmoreland",
+    "booking_slug": "eastmoreland-golf-course",
+    "state": "OR"
+  },
+  {
+    "course_id": "137a1c42-7be8-4759-9c38-38497fd7df0e",
+    "name": "Eastmoreland - 9 Holes Only",
+    "booking_slug": "eastmoreland-golf-course",
+    "state": "OR"
+  },
+  {
+    "course_id": "327fcacf-f653-41f3-8e1b-09d30d1a317d",
+    "name": "Colwood",
+    "booking_slug": "colwood-national-golf-club",
+    "state": "OR"
+  },
+  {
+    "course_id": "76d05a01-e214-448e-99f7-831fa451d3cb",
+    "name": "King City",
+    "booking_slug": "king-city-golf-course-oregon",
+    "state": "OR"
+  },
+  {
+    "course_id": "6cfe228c-03b8-4699-833b-58963f4e9263",
+    "name": "Greenback - 9 Holes Only",
+    "booking_slug": "heron-lakes-golf-club-oregon",
+    "state": "OR"
+  },
+  {
+    "course_id": "98755e2e-01ac-4e93-b475-2c29efeaaa4b",
+    "name": "Great Blue",
+    "booking_slug": "heron-lakes-golf-club-oregon",
+    "state": "OR"
+  },
+  {
+    "course_id": "b97e7840-d78c-46d0-867a-b7a06e6696ed",
+    "name": "Great Blue - 9 Holes Only",
+    "booking_slug": "heron-lakes-golf-club-oregon",
+    "state": "OR"
+  },
+  {
+    "course_id": "a86efaab-b041-4410-9646-950160696f85",
+    "name": "Greenback",
+    "booking_slug": "heron-lakes-golf-club-oregon",
+    "state": "OR"
+  },
+  {
+    "course_id": "2f8322c0-6a7f-4013-93e1-b71167968a41",
+    "name": "East",
+    "booking_slug": "rend-lake-golf-complex",
+    "state": "IL"
+  },
+  {
+    "course_id": "78f3bec9-21ae-4b87-87f4-f7909ed54f4e",
+    "name": "Kokopelli Golf Club",
+    "booking_slug": "kokopelli-golf-course-illinois",
+    "state": "IL"
+  },
+  {
+    "course_id": "d7635535-df9b-4ea5-a0e3-b4f14dc38f36",
+    "name": "The Oaks at River's Edge",
+    "booking_slug": "pontiac-elks-country-club",
+    "state": "IL"
+  },
+  {
+    "course_id": "98b093c8-dcb8-43a9-92e5-6a733819fb80",
+    "name": "Timber Truss",
+    "booking_slug": "timber-truss-golf-course",
+    "state": "MS"
+  },
+  {
+    "course_id": "7fac10d1-ecff-44f0-84e4-cf44f8f35e22",
+    "name": "Simulator",
+    "booking_slug": "timber-truss-golf-course",
+    "state": "MS"
+  },
+  {
+    "course_id": "3c1f8138-1f33-4574-8b06-d834b60ec1fe",
+    "name": "Wynridge Golf Course",
+    "booking_slug": "wynridge-greens-golf-club",
+    "state": "TN"
+  },
+  {
+    "course_id": "3c034ec2-bb30-41e2-b136-b2fcc2110fab",
+    "name": "Enumclaw",
+    "booking_slug": "enumclaw-golf-course",
+    "state": "WA"
+  },
+  {
+    "course_id": "7155d96c-1145-4386-bec8-2b95bbe17af3",
+    "name": "Druids Glen",
+    "booking_slug": "druids-glen-golf-club",
+    "state": "WI"
+  },
+  {
+    "course_id": "a8056f42-8315-41af-a83e-df9547b60793",
+    "name": "Druids Heath",
+    "booking_slug": "druids-glen-golf-club",
+    "state": "WI"
+  },
+  {
+    "course_id": "5b218341-06c4-4388-8edf-7b9a21a0b0ec",
+    "name": "Indoor Golf Bay 2",
+    "booking_slug": "pinecrest-golf-country-club",
+    "state": "IL"
+  },
+  {
+    "course_id": "8fbaf53c-ab24-44d0-a06c-1be7e4f0cb72",
+    "name": "Indoor Golf Bay 1",
+    "booking_slug": "pinecrest-golf-country-club",
+    "state": "IL"
+  },
+  {
+    "course_id": "2351dc52-6277-4ac6-bf3b-9130bc283efd",
+    "name": "Indoor Golf Bay 3",
+    "booking_slug": "pinecrest-golf-country-club",
+    "state": "IL"
+  },
+  {
+    "course_id": "456e8551-22dd-4753-abb9-7b345b141f72",
+    "name": "Washington National",
+    "booking_slug": "washington-national-golf-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "d625cfa8-5359-4dac-bfec-24d9091e7222",
+    "name": "Sim 1",
+    "booking_slug": "redtail-golf-club-illinois",
+    "state": "IL"
+  },
+  {
+    "course_id": "924dc6a8-c5fb-4735-99e9-1c391fee41b4",
+    "name": "Sim 2",
+    "booking_slug": "redtail-golf-club-illinois",
+    "state": "IL"
+  },
+  {
+    "course_id": "d7d153c0-da9d-4ac2-a0d9-750bdcc6087d",
+    "name": "Hitting Bay 1",
+    "booking_slug": "settlers-hill-golf-course",
+    "state": "IL"
+  },
+  {
+    "course_id": "515af95b-27c2-4cd3-8fca-27e56ff167e0",
+    "name": "Hitting Bay 2",
+    "booking_slug": "settlers-hill-golf-course",
+    "state": "IL"
+  },
+  {
+    "course_id": "3be54253-4e71-4d3d-9ff8-60e1a690cb85",
+    "name": "Hitting Bay 3",
+    "booking_slug": "settlers-hill-golf-course",
+    "state": "IL"
+  },
+  {
+    "course_id": "c8e273e4-83d3-4ea1-92a6-c3bfeb7b7215",
+    "name": "Persimmon Hills Golf Course",
+    "booking_slug": "persimmon-hills-golf-course",
+    "state": "TN"
+  },
+  {
+    "course_id": "1ef87560-31ac-4bc6-b3f7-81138b13ea97",
+    "name": "China Creek",
+    "booking_slug": "golf-club-at-newcastle",
+    "state": "WA"
+  },
+  {
+    "course_id": "4dfdb5df-13ed-40d9-98a5-17e73800eadd",
+    "name": "Coal Creek",
+    "booking_slug": "golf-club-at-newcastle",
+    "state": "WA"
+  },
+  {
+    "course_id": "d463a783-02d6-4900-9c37-41341f0402ca",
+    "name": "North Shore",
+    "booking_slug": "north-shore-golf-club-washington",
+    "state": "WA"
+  },
+  {
+    "course_id": "6f7b7442-f0d9-422e-9a8b-a73cd5ff473a",
+    "name": "Redmond Ridge",
+    "booking_slug": "trilogy-at-redmond-ridge",
+    "state": "WA"
+  },
+  {
+    "course_id": "26a85c2a-7515-4a4f-a9a6-f2c59445d870",
+    "name": "Salishan Golf Links",
+    "booking_slug": "salishan-spa-resort",
+    "state": "OR"
+  },
+  {
+    "course_id": "108b62fd-ffb3-4fd1-b763-c70162855c8f",
+    "name": "Indoor Sim Room",
+    "booking_slug": "salishan-spa-resort",
+    "state": "OR"
+  },
+  {
+    "course_id": "184e8aad-a1aa-4104-a8f5-ab8fd6a6a308",
+    "name": "Williams Nine",
+    "booking_slug": "meadow-park-golf-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "011016d6-90f2-44f4-a31c-fb935d39e354",
+    "name": "Meadow Park 18",
+    "booking_slug": "meadow-park-golf-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "a8f85104-691d-43bc-9046-6192a480a359",
+    "name": "Twin Lakes Country Club",
+    "booking_slug": "twin-lakes-country-club-wisconsin",
+    "state": "WI"
+  },
+  {
+    "course_id": "e9f2dcb4-ad76-42a6-857e-91c0ed5bb4e2",
+    "name": "Simulator Bay 1",
+    "booking_slug": "wainwright-golf-country-club",
+    "state": "AL"
+  },
+  {
+    "course_id": "4a99456a-3ce6-4dea-848a-ff30e9563a7c",
+    "name": "Simulator Bay 2",
+    "booking_slug": "wainwright-golf-country-club",
+    "state": "AL"
+  },
+  {
+    "course_id": "efb6526a-fcb0-4de1-98b5-27229b423066",
+    "name": "Simulator Golf",
+    "booking_slug": "michaelbrook-golf",
+    "state": "BR"
+  },
+  {
+    "course_id": "fad4ec47-8aba-44b7-a560-cf3c77a368d6",
+    "name": "Michaelbrook",
+    "booking_slug": "michaelbrook-golf",
+    "state": "BR"
+  },
+  {
+    "course_id": "03220fe2-7174-4d38-8565-ab5c88db0b8b",
+    "name": "Echo Falls",
+    "booking_slug": "echo-falls-country-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "648f9516-ee10-4db9-b848-ec2f6b40a72c",
+    "name": "SIMULATOR  -BOOK 4 PLAYERS!!",
+    "booking_slug": "echo-falls-country-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "4d959f96-b793-454e-a36f-64c5e40bf58c",
+    "name": "Capitol City",
+    "booking_slug": "capitol-city-golf-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "813ccc13-0a83-4ce0-a8a0-71d3e3f72667",
+    "name": "Links",
+    "booking_slug": "the-golf-club-at-hawks-prairie",
+    "state": "WA"
+  },
+  {
+    "course_id": "474fe163-63f7-4f70-8b0d-99f1ce8f7b86",
+    "name": "Jackson National Golf Club",
+    "booking_slug": "jackson-national-bent-tree",
+    "state": "TN"
+  },
+  {
+    "course_id": "35b74ed0-8fbe-4847-9c9e-c2ca0350181f",
+    "name": "Indian Summer",
+    "booking_slug": "indian-summer-golf-country-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "028fb4ed-aeb0-43fb-ac17-63d3db93eb25",
+    "name": "Alderbrook",
+    "booking_slug": "alderbrook-golf-course-oregon-tillamook",
+    "state": "OR"
+  },
+  {
+    "course_id": "2cf232f4-0f36-4a4a-b9d3-8d9a63e967ce",
+    "name": "Snohomish",
+    "booking_slug": "snohomish-public-golf-course",
+    "state": "WA"
+  },
+  {
+    "course_id": "d6d7b942-056d-42a9-a69b-9ed96861dcaf",
+    "name": "Vernon Hills",
+    "booking_slug": "vernon-hills-golf-course-illinois",
+    "state": "IL"
+  },
+  {
+    "course_id": "a497dd4f-eb25-4f04-b405-bda86f2d890e",
+    "name": "Delphi  Simulator",
+    "booking_slug": "delphi-golf-course",
+    "state": "WA"
+  },
+  {
+    "course_id": "3a18089b-566f-42ae-a46d-35d25274196e",
+    "name": "Delphi",
+    "booking_slug": "delphi-golf-course",
+    "state": "WA"
+  },
+  {
+    "course_id": "75bae6e6-3907-42fc-b045-c6eb3bcfe3ad",
+    "name": "Oak Springs",
+    "booking_slug": "oak-springs-golf-club",
+    "state": "IL"
+  },
+  {
+    "course_id": "0f5525a5-d1e3-4995-9dc6-8b84b20e2efb",
+    "name": "Llano Grande Golf Course",
+    "booking_slug": "llano-grande-golf-course",
+    "state": "TX"
+  },
+  {
+    "course_id": "e5e61d9f-3768-43b2-831c-f9466c8bba43",
+    "name": "Manzanita Links",
+    "booking_slug": "manzanita-golf-course",
+    "state": "OR"
+  },
+  {
+    "course_id": "0bae7da1-b55e-4203-ac78-92b750f9c2d0",
+    "name": "Harbour Pointe",
+    "booking_slug": "harbour-pointe-golf-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "26c8fdd0-c6b2-4653-b7f8-265fb2c22be4",
+    "name": "Trophy Lake",
+    "booking_slug": "trophy-lake-golf-casting-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "1e49da87-eba8-4570-8819-ede052a52bd4",
+    "name": "McCormick Woods",
+    "booking_slug": "mccormick-woods-golf-course",
+    "state": "WA"
+  },
+  {
+    "course_id": "08d89fcb-23d8-4050-ac5a-1432c72edba6",
+    "name": "Ranch Course",
+    "booking_slug": "lakeland-village-golf-course",
+    "state": "WA"
+  },
+  {
+    "course_id": "4562a4a4-c246-4273-8875-ac9870f51656",
+    "name": "The Farm",
+    "booking_slug": "the-farm",
+    "state": "IN"
+  },
+  {
+    "course_id": "c02f50c3-6755-48ea-aa43-d03e6843a444",
+    "name": "CASCADE",
+    "booking_slug": "gold-mountain-golf-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "68c45597-2127-4697-bafa-a751f673e49b",
+    "name": "Highlands Golf Club",
+    "booking_slug": "highlands-golf-club-oregon",
+    "state": "OR"
+  },
+  {
+    "course_id": "b4e9bd7b-6368-4356-b888-e819698a53f4",
+    "name": "Riverwoods Golf",
+    "booking_slug": "riverwoods-golf-and-rv",
+    "state": "WA"
+  },
+  {
+    "course_id": "0875f572-7dee-4532-8108-a6d89c66b570",
+    "name": "South Padre Island",
+    "booking_slug": "south-padre-island-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "64a1d2e8-37cc-47b3-a524-2b7abff5a731",
+    "name": "Camaloch",
+    "booking_slug": "camaloch-golf-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "0b3247d2-985e-4d9b-88a5-0b4226455b98",
+    "name": "River Bend",
+    "booking_slug": "river-bend-resort-golf-club",
+    "state": "TX"
+  },
+  {
+    "course_id": "33ce67cc-3298-4c1c-8163-1e24652532c2",
+    "name": "Shiloh Falls",
+    "booking_slug": "shiloh-falls-golf-club",
+    "state": "TN"
+  },
+  {
+    "course_id": "fee69b23-c38f-4546-b45d-ff1d8eebc71a",
+    "name": "Simulator bay 1",
+    "booking_slug": "shiloh-falls-golf-club",
+    "state": "TN"
+  },
+  {
+    "course_id": "ee4bbb0c-7ccc-4b11-bbfb-23eea0337417",
+    "name": "Simulator bay 2",
+    "booking_slug": "shiloh-falls-golf-club",
+    "state": "TN"
+  },
+  {
+    "course_id": "75340175-73be-4c58-8be5-ed14453c5da7",
+    "name": "Fennwood Hills",
+    "booking_slug": "fennwood-hills-country-club",
+    "state": "LA"
+  },
+  {
+    "course_id": "ce571aab-9580-45d4-aafe-5af6f47618c6",
+    "name": "Boonville",
+    "booking_slug": "boonville-country-club",
+    "state": "IN"
+  },
+  {
+    "course_id": "dce72e80-ec25-4467-baf9-0e79275a05cb",
+    "name": "Creekside",
+    "booking_slug": "creekside-golf-course-indiana",
+    "state": "IN"
+  },
+  {
+    "course_id": "af27a723-2f0f-4a06-abf4-052d0df234eb",
+    "name": "Sunland",
+    "booking_slug": "sunland-golf-club",
+    "state": "WA"
+  },
+  {
+    "course_id": "43bd3fca-32b4-429a-a4cc-09913ba9eb94",
+    "name": "Sandpiper",
+    "booking_slug": "sandpiper-resort",
+    "state": "BR"
+  },
+  {
+    "course_id": "f778b17c-b89c-468a-aba7-60281a477a85",
+    "name": "North Bellingham Golf Course",
+    "booking_slug": "north-bellingham-golf-course",
+    "state": "WA"
+  },
+  {
+    "course_id": "db34102e-a8c1-4cb9-92b9-ea12e8722c84",
+    "name": "Woodlands",
+    "booking_slug": "the-woodlands-course-at-whittaker",
+    "state": "MI"
+  },
+  {
+    "course_id": "a4eb6eb2-0368-4395-85bd-e549bc645092",
+    "name": "Mount Paul - Executive 9 Hole Course",
+    "booking_slug": "mount-paul-golf-course",
+    "state": "BR"
+  },
+  {
+    "course_id": "ecb95dcd-d260-4279-bcb5-d21d8250ef8a",
+    "name": "The River Club Golf",
+    "booking_slug": "the-river-club-golf-learning-center-tennessee",
+    "state": "TN"
+  },
+  {
+    "course_id": "0f18881c-b483-4d29-b3d9-82c8f181c3e3",
+    "name": "GreenTee",
+    "booking_slug": "greentee-country-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "0bbd23ac-6d0c-4d4f-ba47-1cf61ecc6aff",
+    "name": "Rolling Meadows",
+    "booking_slug": "rolling-meadows-golf-club-indiana",
+    "state": "IN"
+  },
+  {
+    "course_id": "6d810daf-59ed-4c72-b3cf-a12bbade63b5",
+    "name": "Peace Portal",
+    "booking_slug": "peace-portal-golf-course",
+    "state": "BR"
+  },
+  {
+    "course_id": "1f2f8038-95c0-4374-a0a6-ae7f1db980a0",
+    "name": "Meridian Hills",
+    "booking_slug": "meridian-hills",
+    "state": "BR"
+  },
+  {
+    "course_id": "0ae450ee-fad0-465a-bf78-ff452fbbc7d6",
+    "name": "The Sand Creek Course",
+    "booking_slug": "french-lick-resort",
+    "state": "IN"
+  },
+  {
+    "course_id": "9f855ad2-3790-4442-81d1-1d066349d288",
+    "name": "Willows 9",
+    "booking_slug": "surrey-golf-course",
+    "state": "BR"
+  },
+  {
+    "course_id": "1e047d04-43bf-4fa1-86a2-d87e8837c5f9",
+    "name": "18 Hole Main Course",
+    "booking_slug": "surrey-golf-course",
+    "state": "BR"
+  },
+  {
+    "course_id": "83207497-a031-42ef-a8b7-00e9e2223c2c",
+    "name": "Meadow Gardens Golf Course",
+    "booking_slug": "meadow-gardens-golf-course",
+    "state": "BR"
+  },
+  {
+    "course_id": "08afcb95-3143-4157-a12d-437246c047bb",
+    "name": "Metchosin",
+    "booking_slug": "metchosin-golf-country-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "0df2c640-d6bf-4090-a87b-8918377da587",
+    "name": "Carter Plantation",
+    "booking_slug": "carter-plantation",
+    "state": "LA"
+  },
+  {
+    "course_id": "0d147b45-bc51-43f7-9acf-bbb8003025f5",
+    "name": "South Course",
+    "booking_slug": "golden-eagle-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "8843f27c-53d7-4617-8608-c299123b32f5",
+    "name": "North Course",
+    "booking_slug": "golden-eagle-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "34a0e99a-392c-40ab-b215-ad722cb85eb9",
+    "name": "Valley Course- 9 Hole Loop (Low Season)",
+    "booking_slug": "bear-mountain-golf-tennis",
+    "state": "BR"
+  },
+  {
+    "course_id": "b1b2eb74-450f-4b79-bbc1-9dc8e0d038ae",
+    "name": "Mountain Course",
+    "booking_slug": "bear-mountain-golf-tennis",
+    "state": "BR"
+  },
+  {
+    "course_id": "ae9a2425-d378-44b2-9733-d502bb118485",
+    "name": "Rolling Hills",
+    "booking_slug": "rolling-hills-golf-course-kentucky",
+    "state": "KY"
+  },
+  {
+    "course_id": "0269a63b-d783-44e6-a674-0a24cc40311e",
+    "name": "\"Old 11\" Practice Hole",
+    "booking_slug": "rolling-hills-golf-course-kentucky",
+    "state": "KY"
+  },
+  {
+    "course_id": "2dd1d344-1859-45d4-91ba-31d8e65419ac",
+    "name": "Tsawwassen Springs",
+    "booking_slug": "tsawwassen-springs-golf",
+    "state": "BR"
+  },
+  {
+    "course_id": "222804b0-c5fd-4dd6-8c0e-77e718bb9bb3",
+    "name": "Simulator 1",
+    "booking_slug": "westwood-plateau-executive-12-hole-course",
+    "state": "BR"
+  },
+  {
+    "course_id": "b1170853-5aa0-482e-9993-be68e424f89a",
+    "name": "Simulator 2",
+    "booking_slug": "westwood-plateau-executive-12-hole-course",
+    "state": "BR"
+  },
+  {
+    "course_id": "d56d9a12-1c23-43db-81da-ce46d245cf89",
+    "name": "Fine Course",
+    "booking_slug": "westwood-plateau-executive-12-hole-course",
+    "state": "BR"
+  },
+  {
+    "course_id": "48e4b85a-5f44-4651-b5a9-89ad2051d15d",
+    "name": "Country Meadows",
+    "booking_slug": "country-meadows-golf-club-british-columbia",
+    "state": "BR"
+  },
+  {
+    "course_id": "b57378b3-4aae-4dd3-a48e-b36a16c72709",
+    "name": "Mylora",
+    "booking_slug": "mylora-executive-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "956e78ce-5f63-4c73-b124-72bab27e7c4f",
+    "name": "Savage Creek",
+    "booking_slug": "savage-creek",
+    "state": "BR"
+  },
+  {
+    "course_id": "86379015-0663-4f3f-bcdb-82effb00dbf1",
+    "name": "Arbutus Ridge",
+    "booking_slug": "arbutus-ridge-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "9088df1c-f431-4a7b-8dda-c114c67b0a6e",
+    "name": "Salt Spring Island",
+    "booking_slug": "salt-spring-island-golf-country-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "6f5136f4-6d92-4d98-a18f-99dd2e4e0091",
+    "name": "Salt Spring Island Disc Golf Course 18 holes",
+    "booking_slug": "salt-spring-island-golf-country-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "b5699ea3-37c8-4d57-8305-a2e118ba3bc5",
+    "name": "Pillow Springs",
+    "booking_slug": "pillow-springs-golf-course",
+    "state": "TN"
+  },
+  {
+    "course_id": "0c225f12-5cea-4d2b-8356-665752dd03e3",
+    "name": "Simulator Rental",
+    "booking_slug": "pillow-springs-golf-course",
+    "state": "TN"
+  },
+  {
+    "course_id": "65e24c43-a560-458f-bbe5-5847d71f645d",
+    "name": "Cowichan",
+    "booking_slug": "cowichan-golf-country-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "964d71ac-d3f1-467e-bf27-602d7657b5ff",
+    "name": "MGLA Executive Golf Course",
+    "booking_slug": "musqueam-golf-learning-academy",
+    "state": "BR"
+  },
+  {
+    "course_id": "5b21ba15-8162-4fad-905e-d5541f61b0b0",
+    "name": "University Golf Club",
+    "booking_slug": "university-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "bf7bbef8-ca2b-4f8d-ab2d-5682e68419ef",
+    "name": "Duncan Meadows",
+    "booking_slug": "duncan-meadows",
+    "state": "BR"
+  },
+  {
+    "course_id": "1e761a50-47a8-42d1-9c1e-81c89f17127e",
+    "name": "TPZ Nashville",
+    "booking_slug": "the-putting-zone",
+    "state": "TN"
+  },
+  {
+    "course_id": "dd1736ed-996b-475e-9169-2c4bfd0ae5fb",
+    "name": "Mount Brenton",
+    "booking_slug": "mount-brenton-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "9f44ddcd-61bb-41d6-8157-87fac24d2f96",
+    "name": "Timbergate",
+    "booking_slug": "timbergate-golf-club",
+    "state": "IN"
+  },
+  {
+    "course_id": "5164e145-57a6-47d4-8602-553ffa66b5de",
+    "name": "Saddle Creek Golf Club",
+    "booking_slug": "saddle-creek-golf-club-tennessee-lewisburg",
+    "state": "TN"
+  },
+  {
+    "course_id": "5e54871e-f0ca-4d81-ba73-80cae9157f4b",
+    "name": "March Meadows",
+    "booking_slug": "march-meadows-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "a091a84a-f013-4d0a-9de4-0be0e1aedbcf",
+    "name": "Park Mammoth Golf Club",
+    "booking_slug": "park-mammoth-golf-club",
+    "state": "KY"
+  },
+  {
+    "course_id": "6f4f11f1-34ac-440e-9e0a-5222ec2b624b",
+    "name": "Southern Gayles Golf Club",
+    "booking_slug": "southern-gayles-golf-club-grill",
+    "state": "AL"
+  },
+  {
+    "course_id": "2ea62868-00b6-4d5d-81fc-8920126f266a",
+    "name": "English Turn Golf & Country Club",
+    "booking_slug": "english-turn-golf-country-club",
+    "state": "LA"
+  },
+  {
+    "course_id": "3f34ba31-ba32-4c2d-a51a-97498fff8adf",
+    "name": "Blue Ocean Golf Club",
+    "booking_slug": "blue-ocean-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "09776f02-833d-473f-8f26-dd158a2e3910",
+    "name": "GlenOaks",
+    "booking_slug": "glen-oaks-country-club-kentucky",
+    "state": "KY"
+  },
+  {
+    "course_id": "70c916d7-63c3-4e7f-8631-ce34001575b2",
+    "name": "Morningstar",
+    "booking_slug": "morningstar-golf-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "3bc575be-1b97-4c79-9791-c51b11df6ac3",
+    "name": "Coldwater Golf Course",
+    "booking_slug": "coldwater-golf-course",
+    "state": "MI"
+  },
+  {
+    "course_id": "0fad29ef-08da-45ed-bffc-a94dadf34b17",
+    "name": "Maple Brook Golf Course",
+    "booking_slug": "maple-brook-golf-club",
+    "state": "MI"
+  },
+  {
+    "course_id": "305cff8f-712c-4696-96a5-54d8d23b3454",
+    "name": "Hickory Hill",
+    "booking_slug": "hickory-hill-country-club-resort",
+    "state": "MS"
+  },
+  {
+    "course_id": "574b5a32-32ca-4c78-94be-1853eebdef9b",
+    "name": "The Woodford Club",
+    "booking_slug": "the-woodford-club",
+    "state": "KY"
+  },
+  {
+    "course_id": "5cbe5980-5d97-4f8e-a129-b67ab3675595",
+    "name": "Crown Isle Resort & Golf Community",
+    "booking_slug": "crown-isle-resort-golf-community-1",
+    "state": "BR"
+  },
+  {
+    "course_id": "85a60b5a-0105-4eb5-91ff-090d63417273",
+    "name": "Sunnydale",
+    "booking_slug": "sunnydale-golf-and-country-club",
+    "state": "BR"
+  },
+  {
+    "course_id": "59fa4dc9-e3cf-4ce3-8189-5ae3e24fff91",
+    "name": "The Meadows Golf Course",
+    "booking_slug": "the-meadows-golf-course",
+    "state": "AL"
+  },
+  {
+    "course_id": "841dab52-d6bb-4e18-b057-352a32797cc2",
+    "name": "Canewood Golf Course",
+    "booking_slug": "canewood-golf-course",
+    "state": "KY"
+  },
+  {
+    "course_id": "7b426536-b8cb-4661-a310-3fe1fc9ca522",
+    "name": "Old Bridge",
+    "booking_slug": "old-bridge-golf-club",
+    "state": "KY"
+  },
+  {
+    "course_id": "79731858-1d6c-466b-abcc-d30145765b31",
+    "name": "Twin Bridges",
+    "booking_slug": "twin-bridges-golf-club-alabama",
+    "state": "AL"
+  },
+  {
+    "course_id": "afcf1b96-6e68-4bae-bee4-87330ddab550",
+    "name": "Brookshire Inn",
+    "booking_slug": "brookshire-inn-golf-club",
+    "state": "MI"
+  },
+  {
+    "course_id": "5e988d54-b392-49f8-b2ab-56e41fbb61e6",
+    "name": "Legendary Run",
+    "booking_slug": "legendary-run-golf-club",
+    "state": "OH"
+  },
+  {
+    "course_id": "63ba98cb-1957-46a8-a3b7-9ba2ea0d2d9b",
+    "name": "Storey Creek",
+    "booking_slug": "storey-creek-golf-club-british-columbia-campbell-river",
+    "state": "BR"
+  },
+  {
+    "course_id": "172e0baf-40e6-4ee7-8934-87aa83e29ad0",
+    "name": "Battlefield Golf Course",
+    "booking_slug": "battlefield-golf-country-club",
+    "state": "KY"
+  },
+  {
+    "course_id": "58343355-aef8-4a8d-b543-77f3db3b7a30",
+    "name": "Cider Ridge",
+    "booking_slug": "cider-ridge-golf-club",
+    "state": "AL"
+  },
+  {
+    "course_id": "e3632a99-3974-45d4-9525-9054c145b08e",
+    "name": "Kiva Dunes",
+    "booking_slug": "kiva-dunes-golf-course",
+    "state": "AL"
+  },
+  {
+    "course_id": "1817f250-c776-44ec-a66d-d4027d33d066",
+    "name": "The Legacy by Arthur Hills",
+    "booking_slug": "the-legacy-golf-club-michigan",
+    "state": "MI"
+  },
+  {
+    "course_id": "43ca6fef-c957-4c6b-9093-19385f79c880",
+    "name": "Ironwood",
+    "booking_slug": "ironwood-golf-course-ohio",
+    "state": "OH"
+  },
+  {
+    "course_id": "d6d84e2e-b5ac-4252-91a3-29b4c8c9a4bd",
+    "name": "Concord Park",
+    "booking_slug": "concord-park-golf-course-tennessee",
+    "state": "TN"
+  },
+  {
+    "course_id": "fe000e16-87f2-4a67-b058-c2ea3f528ec3",
+    "name": "Higuera Golf Club",
+    "booking_slug": "higuera-golf-club",
+    "state": "NA"
+  },
+  {
+    "course_id": "86f613ed-8087-458b-8018-ac92c430abb6",
+    "name": "The Barn Short Course",
+    "booking_slug": "beverly-park-golf-course-tennessee",
+    "state": "TN"
+  },
+  {
+    "course_id": "5a2bc6a8-6d06-46ff-a5d5-e3591d353977",
+    "name": "Three Ridges Golf Course",
+    "booking_slug": "three-ridges-golf-course-tennessee-knoxville",
+    "state": "TN"
+  },
+  {
+    "course_id": "7fea0a1e-47a6-44fe-87ee-06afa65774af",
+    "name": "Simulator",
+    "booking_slug": "miskanaw-golf-club",
+    "state": "AL"
+  },
+  {
+    "course_id": "2f1d44ff-9001-44c5-a405-ea63c690322e",
+    "name": "Marietta",
+    "booking_slug": "city-club-of-marietta",
+    "state": "GA"
+  },
+  {
+    "course_id": "08afeea4-520d-4d44-9b28-6a5525c37dcf",
+    "name": "Golf Central",
+    "booking_slug": "golf-central-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "9ce1d2f3-c86d-42b8-b358-50dc8af13c5d",
+    "name": "Woodmont Golf & Country Club",
+    "booking_slug": "woodmont-golf-country-club",
+    "state": "GA"
+  },
+  {
+    "course_id": "be7a47f8-4020-45a2-9e77-43dbf68a68f6",
+    "name": "Steel Canyon",
+    "booking_slug": "steel-canyon-golf-club",
+    "state": "GA"
+  },
+  {
+    "course_id": "404dede9-6add-4a00-acee-f1ef9cf2cd81",
+    "name": "North",
+    "booking_slug": "thunderbird-hills-golf-club-ohio-huron",
+    "state": "OH"
+  },
+  {
+    "course_id": "5faf1127-8b29-405d-baab-20ace35c3218",
+    "name": "Butternut Creek",
+    "booking_slug": "butternut-creek-golf-course",
+    "state": "GA"
+  },
+  {
+    "course_id": "1b2f8f97-d76c-458f-89b7-fdc2f7aab3fc",
+    "name": "Bent Creek",
+    "booking_slug": "bent-creek-golf-resort",
+    "state": "TN"
+  },
+  {
+    "course_id": "7c2b26a3-4b4e-4963-8dc2-3d0758288853",
+    "name": "Smoky Mountain",
+    "booking_slug": "smoky-mountain-country-club-north-carolina",
+    "state": "NC"
+  },
+  {
+    "course_id": "33e0a357-55c2-4101-9833-556cc0d00893",
+    "name": "Shoal Creek",
+    "booking_slug": "the-club-at-shoal-creek",
+    "state": "GA"
+  },
+  {
+    "course_id": "5baee439-c05d-440a-865d-845dea1cbd56",
+    "name": "Sequoyah National",
+    "booking_slug": "sequoyah-national-golf-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "ce15b88e-7c02-4e54-a2ae-e3fbfb3f9520",
+    "name": "Woods Course (1-18)",
+    "booking_slug": "mallard-creek-golf-club",
+    "state": "OH"
+  },
+  {
+    "course_id": "0ccb8210-2807-42e0-bfc3-9801205b29fa",
+    "name": "Lakes Course (19-36)",
+    "booking_slug": "mallard-creek-golf-club",
+    "state": "OH"
+  },
+  {
+    "course_id": "16845972-3c17-430a-8472-bf538f37351d",
+    "name": "The Chimneys Golf Course",
+    "booking_slug": "the-chimneys-golf-course",
+    "state": "GA"
+  },
+  {
+    "course_id": "547f15c0-598c-49a3-a62d-fc3202b659d5",
+    "name": "Briarwood Golf Club",
+    "booking_slug": "briarwood-golf-course-ohio",
+    "state": "OH"
+  },
+  {
+    "course_id": "364cd7b3-30aa-4b53-9211-a05da03cba8c",
+    "name": "Lane Creek Golf Club",
+    "booking_slug": "lane-creek-golf-club",
+    "state": "GA"
+  },
+  {
+    "course_id": "37fafd51-5ed7-4b40-9db1-8a2f685864b0",
+    "name": "9 Hole Course - 3rd 9",
+    "booking_slug": "seneca-golf-club-ohio",
+    "state": "OH"
+  },
+  {
+    "course_id": "905f21da-fae9-4566-aeed-798cd4cdf6d7",
+    "name": "18 Hole Course",
+    "booking_slug": "seneca-golf-club-ohio",
+    "state": "OH"
+  },
+  {
+    "course_id": "3eecd44e-a829-41d2-8b4d-f574566eb891",
+    "name": "Salt Fork State Park",
+    "booking_slug": "salt-fork-state-park-golf-course",
+    "state": "OH"
+  },
+  {
+    "course_id": "32a691fb-7998-40d6-aff0-4dd3a0927963",
+    "name": "Cateechee",
+    "booking_slug": "cateechee-golf-club",
+    "state": "GA"
+  },
+  {
+    "course_id": "087cc72f-0801-48c7-ac58-c448495171d3",
+    "name": "Cateechee",
+    "booking_slug": "cateechee-golf-club",
+    "state": "GA"
+  },
+  {
+    "course_id": "61afa492-4c13-4ddf-8bb0-41c593a4d0a1",
+    "name": "Normal Tee Sheet",
+    "booking_slug": "the-club-at-brookstone",
+    "state": "SC"
+  },
+  {
+    "course_id": "10e12cb9-5fd0-4c91-b777-cb0d27a2275a",
+    "name": "Carroll Meadows",
+    "booking_slug": "carroll-meadows-golf-course",
+    "state": "OH"
+  },
+  {
+    "course_id": "1eeaf590-c587-4cc0-82d5-e1b8cc00bac1",
+    "name": "Simulator Bay Vic",
+    "booking_slug": "carroll-meadows-golf-course",
+    "state": "OH"
+  },
+  {
+    "course_id": "205fb677-aee6-4302-8b17-309103af7d95",
+    "name": "Grassy Creek",
+    "booking_slug": "grassy-creek-golf-country-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "f2db72a7-9099-4c6e-aaf9-9d1dbb556bfc",
+    "name": "3's Greenville",
+    "booking_slug": "3s-greenville-golf-grill",
+    "state": "SC"
+  },
+  {
+    "course_id": "e3bc1e56-1e21-476e-b20e-85abdbf70591",
+    "name": "Old Avalon - Front 9 Tee Sheet",
+    "booking_slug": "old-avalon-golf-course",
+    "state": "OH"
+  },
+  {
+    "course_id": "662bc38a-0380-471f-8174-366c6f9477e1",
+    "name": "Bridge Haven",
+    "booking_slug": "bridge-haven-golf-club",
+    "state": "WV"
+  },
+  {
+    "course_id": "87a838df-8839-4fb4-a01c-6a3e4c2b60e1",
+    "name": "Knoll Run",
+    "booking_slug": "knoll-run-golf-course",
+    "state": "OH"
+  },
+  {
+    "course_id": "ae2b171a-b176-46c6-9638-2aa2af2ee654",
+    "name": "Trackman (Lounge)",
+    "booking_slug": "kapuskasing-golf-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "52f150c4-694a-43d7-8577-e5285d7b89c9",
+    "name": "Trackman (Pro Shop)",
+    "booking_slug": "kapuskasing-golf-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "76cb2ea0-cc77-45b0-899a-d2bc6de62f27",
+    "name": "AboutGolf (Lounge)",
+    "booking_slug": "kapuskasing-golf-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "ee191022-e6b8-4f1d-a6c5-9a57e165788b",
+    "name": "Brushy Mountain",
+    "booking_slug": "brushy-mountain-country-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "5f80dd0d-507f-44ca-8449-dc0b886a21e3",
+    "name": "Sim 1",
+    "booking_slug": "monthill-golf-country-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "371f0114-314d-4375-a74a-2d1698a3b653",
+    "name": "Sim 2",
+    "booking_slug": "monthill-golf-country-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "714282b1-71ca-4348-9516-9b202e6df02c",
+    "name": "Sim 3",
+    "booking_slug": "monthill-golf-country-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "bbf96f49-51cd-45ca-8bc0-442b2729418e",
+    "name": "Midland Valley Golf Club",
+    "booking_slug": "midland-valley-golf-club",
+    "state": "SC"
+  },
+  {
+    "course_id": "a494f96e-f466-4c06-9376-d30be37c66c4",
+    "name": "Woodside",
+    "booking_slug": "butlers-golf-club",
+    "state": "PA"
+  },
+  {
+    "course_id": "d2d19eb4-f15d-45c8-9099-e19bb9b71398",
+    "name": "Pudding Ridge",
+    "booking_slug": "pudding-ridge-golf-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "e7782e01-9a75-4fc7-8dea-b3fd4fc68e0b",
+    "name": "The Revival Golf Course at the Crescent",
+    "booking_slug": "the-revival-golf-course-at-the-crescent-north-carolina",
+    "state": "NC"
+  },
+  {
+    "course_id": "78c4c9d3-4433-4b07-9ea4-b2b0d58d313c",
+    "name": "Salem Glen 18-Holes",
+    "booking_slug": "salem-glen-country-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "53f93a2d-9caa-4f75-92b5-d8b47584554c",
+    "name": "Latona",
+    "booking_slug": "latona-country-club",
+    "state": "NJ"
+  },
+  {
+    "course_id": "1633f331-e424-4d13-a972-d5794edba2ed",
+    "name": "Latrobe Elks",
+    "booking_slug": "latrobe-elks-golf-club",
+    "state": "PA"
+  },
+  {
+    "course_id": "2fb35844-2c15-404f-bd6c-955f6bfd2ff3",
+    "name": "Ashley Plantation",
+    "booking_slug": "ashley-plantation-golf-club",
+    "state": "VA"
+  },
+  {
+    "course_id": "dafa5893-a02d-45d1-aa47-3d6acdf0e218",
+    "name": "Charwood Golf Club",
+    "booking_slug": "charwood-golf-club",
+    "state": "SC"
+  },
+  {
+    "course_id": "e2e83592-5c27-401f-902c-ab32e1ec7552",
+    "name": "Sapona",
+    "booking_slug": "sapona-country-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "8c37c8ca-6373-4715-bf64-2b3588c94ab0",
+    "name": "Pine Knolls Golf Club",
+    "booking_slug": "pine-knolls-golf-course",
+    "state": "NC"
+  },
+  {
+    "course_id": "4aa819a9-73d1-4d84-b133-7db4c1130504",
+    "name": "Lakeridge Simulator",
+    "booking_slug": "lakeridge-links-whispering-ridge-golf-clubs",
+    "state": "ON"
+  },
+  {
+    "course_id": "98e279db-cb9b-4f9d-a0c3-1b9543f97472",
+    "name": "Lynrock",
+    "booking_slug": "lynrock-golf-course",
+    "state": "NC"
+  },
+  {
+    "course_id": "9c8311b5-16ce-4cf2-a02b-7adbf6852fb8",
+    "name": "Mariners Club Golf Course",
+    "booking_slug": "mariners-landing-golf-country-club",
+    "state": "VA"
+  },
+  {
+    "course_id": "7a5e0de1-0023-478d-a367-d60072bcf2df",
+    "name": "Ivy Hill",
+    "booking_slug": "ivy-hill-golf-club",
+    "state": "VA"
+  },
+  {
+    "course_id": "13999c0d-1964-41ba-9e81-4971d52b3b45",
+    "name": "Gypsy Hill",
+    "booking_slug": "gypsy-hill-golf-club",
+    "state": "VA"
+  },
+  {
+    "course_id": "7b36c888-5811-44a3-bf30-eb898713d7c5",
+    "name": "Palma Real Golf & Beach Club",
+    "booking_slug": "campo-de-golf-palma-real",
+    "state": "GU"
+  },
+  {
+    "course_id": "fc394c81-995d-496e-90ed-0a3f70b6e1cc",
+    "name": "Seven Lakes",
+    "booking_slug": "seven-lakes-country-club-north-carolina",
+    "state": "NC"
+  },
+  {
+    "course_id": "2e01cd47-27e6-48ac-82bc-b6086db83d14",
+    "name": "Rose Hill ",
+    "booking_slug": "rose-hill-golf-club--2",
+    "state": "SC"
+  },
+  {
+    "course_id": "551f67fd-aded-4ac1-8298-401b1b9ac962",
+    "name": "King and Prince Golf Club",
+    "booking_slug": "king-and-prince-golf-course",
+    "state": "GA"
+  },
+  {
+    "course_id": "17a03282-59d5-46c1-874f-32eddc89b401",
+    "name": "Bear Creek",
+    "booking_slug": "bear-creek-golf-club-south-carolina",
+    "state": "SC"
+  },
+  {
+    "course_id": "7d6c4039-e0d1-4ada-8c73-4955d03bda1d",
+    "name": "The Legends",
+    "booking_slug": "the-legends-at-parris-island",
+    "state": "SC"
+  },
+  {
+    "course_id": "5d8f129e-e7b8-4855-970c-bd3bc39879a3",
+    "name": "Hyde Park",
+    "booking_slug": "hyde-park-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "34aa754b-b61f-4ef8-a344-638c3869e771",
+    "name": "Wescott Course #1",
+    "booking_slug": "the-golf-club-at-wescott-plantation",
+    "state": "SC"
+  },
+  {
+    "course_id": "8077395f-4cbd-491c-ba8f-63c00180da0d",
+    "name": "Juliette Falls",
+    "booking_slug": "juliette-falls-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "0f08c8fc-5ad5-499a-bdb3-52d8fd5be541",
+    "name": "Meadows at Citrus Hills",
+    "booking_slug": "skyview-at-terra-vista-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "d2000cce-4d4f-4250-9508-27845132ca67",
+    "name": "Oaks at Citrus Hills",
+    "booking_slug": "skyview-at-terra-vista-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "4ea2e83b-5cc5-444d-8f86-81d655ec6ad8",
+    "name": "Skyview at Terra Vista",
+    "booking_slug": "skyview-at-terra-vista-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "a1e1fb46-ad16-4810-9453-4b904feaee93",
+    "name": "South Wales",
+    "booking_slug": "south-wales-golf-club",
+    "state": "VA"
+  },
+  {
+    "course_id": "5a412cd6-022a-47f0-91dc-8ffd8c486765",
+    "name": "The Golf Lounge",
+    "booking_slug": "trillium-wood-golf-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "c3066357-1765-4ac8-ae6a-f04ba538b24a",
+    "name": "Meadow Oaks Golf & Country Club",
+    "booking_slug": "meadow-oaks-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "892a7336-5441-4bdc-878d-1ab3753d5515",
+    "name": "Masters/Champions",
+    "booking_slug": "eagle-ridge-golf-club-florida",
+    "state": "FL"
+  },
+  {
+    "course_id": "33556456-dd7a-403c-bbb7-e72ff6739fab",
+    "name": "Memorial/Heritage",
+    "booking_slug": "eagle-ridge-golf-club-florida",
+    "state": "FL"
+  },
+  {
+    "course_id": "92a56d56-9af9-4ab9-bbe6-33b535774052",
+    "name": "Gettysburg  Front",
+    "booking_slug": "gettysburg-national-golf-club",
+    "state": "PA"
+  },
+  {
+    "course_id": "c0addb12-d5ab-4424-ab8a-2f44c3cd7a65",
+    "name": "Lakes",
+    "booking_slug": "the-eagles-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "0a7bcd06-e7f4-436b-8269-bed98dd46b17",
+    "name": "Forest",
+    "booking_slug": "the-eagles-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "522a6b90-c343-4e65-a23b-0afd2bdc160a",
+    "name": "Broad Stripes Golf and Social Club",
+    "booking_slug": "broad-stripes-golf-and-social-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "0dae1010-7f89-43af-993b-bc31d65edd4d",
+    "name": "Sycamore Creek",
+    "booking_slug": "sycamore-creek-golf-course-virginia",
+    "state": "VA"
+  },
+  {
+    "course_id": "c85af93e-c9a7-4ed0-897d-f699856d4c34",
+    "name": "Continental",
+    "booking_slug": "continental-country-club-florida",
+    "state": "FL"
+  },
+  {
+    "course_id": "04afbbb4-1242-4f1f-a5e7-604741832451",
+    "name": "The Links Front 9",
+    "booking_slug": "the-links-at-gettysburg",
+    "state": "PA"
+  },
+  {
+    "course_id": "6b6f2098-949f-4faf-af29-93f21e8e6a93",
+    "name": "Northdale Golf Club",
+    "booking_slug": "northdale-golf-and-tennis-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "59ce3c50-d5c7-46db-9189-2c2c9b08a2e2",
+    "name": "Reston National",
+    "booking_slug": "reston-national-golf-course",
+    "state": "VA"
+  },
+  {
+    "course_id": "49530c09-4418-45f3-84b6-4edc4ffc0181",
+    "name": "Penderbrook",
+    "booking_slug": "penderbrook-golf-club",
+    "state": "VA"
+  },
+  {
+    "course_id": "f7cf6275-74da-4351-b3f9-fff0aecbc7dc",
+    "name": "Oak",
+    "booking_slug": "saddlebrook-resort",
+    "state": "FL"
+  },
+  {
+    "course_id": "b9346150-641c-4346-9728-d098360a7a4d",
+    "name": "Medal of Honor",
+    "booking_slug": "medal-of-honor-golf-course",
+    "state": "VA"
+  },
+  {
+    "course_id": "2b733d7f-c0a4-4d64-a163-da1fa644affc",
+    "name": "Otter Creek",
+    "booking_slug": "the-plantation-at-leesburg",
+    "state": "FL"
+  },
+  {
+    "course_id": "4fad9ffe-77ac-444a-b814-5f1c01afee3c",
+    "name": "Cranes Roost",
+    "booking_slug": "the-plantation-at-leesburg",
+    "state": "FL"
+  },
+  {
+    "course_id": "65d53f4d-2a96-4f67-b2aa-20b44e3b51b4",
+    "name": "Belmont 12 Hole Course",
+    "booking_slug": "belmont-golf-course-virginia",
+    "state": "VA"
+  },
+  {
+    "course_id": "bf2bb477-151d-4c15-bc65-f7d883c8f2f7",
+    "name": "Chesterfield Golf Course",
+    "booking_slug": "first-tee-of-chesterfield",
+    "state": "VA"
+  },
+  {
+    "course_id": "7c9d8825-a73e-469e-bfb6-7aef22371f96",
+    "name": "Zephyrhills",
+    "booking_slug": "zephyrhills-city-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "c67e2d21-4316-418e-a5c0-052f7c37931b",
+    "name": "Elson Redmond",
+    "booking_slug": "elson-redmond-memorial-driving-range",
+    "state": "VA"
+  },
+  {
+    "course_id": "1f5b4715-6235-4c47-9abe-218a3f1c1b14",
+    "name": "Diamond Hill Golf Club",
+    "booking_slug": "diamond-hill-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "e6178a34-73ab-4a42-9725-1a1c46834b4e",
+    "name": "Valley Green",
+    "booking_slug": "valley-green-golf-course-pennsylvania",
+    "state": "PA"
+  },
+  {
+    "course_id": "d15318ed-7607-4e04-a899-de84bad4cd02",
+    "name": "Irons & Ale Golf Simulator",
+    "booking_slug": "valley-green-golf-course-pennsylvania",
+    "state": "PA"
+  },
+  {
+    "course_id": "f0f0acb5-cfb8-4d91-98ea-088a5259c224",
+    "name": "Manatee County",
+    "booking_slug": "manatee-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "8a1447a8-b2c5-4a41-af46-8c927085163e",
+    "name": "Buffalo Creek Golf Course",
+    "booking_slug": "buffalo-creek-golf-course-florida-palmetto",
+    "state": "FL"
+  },
+  {
+    "course_id": "3091cfa6-9579-458f-b489-0e0f6f473490",
+    "name": "Goldsboro",
+    "booking_slug": "goldsboro-golf-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "1040e95d-3aa5-4e1b-9cf6-b0643bfa88a5",
+    "name": "Heritage Harbour",
+    "booking_slug": "heritage-harbour-golf-eatery",
+    "state": "FL"
+  },
+  {
+    "course_id": "18343375-fa1b-48f9-b44b-0bb33bf61121",
+    "name": "Heritage Hills",
+    "booking_slug": "heritage-hills-golf-resort",
+    "state": "PA"
+  },
+  {
+    "course_id": "0dbdfcd3-585a-4712-994a-988a4cdbc156",
+    "name": "The Timbers at Troy",
+    "booking_slug": "the-timbers-at-troy",
+    "state": "MD"
+  },
+  {
+    "course_id": "30e260bb-f326-47c3-aaa8-5ed0ad3e7421",
+    "name": "Maccripine",
+    "booking_slug": "maccripine-country-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "20d542f8-c83d-45fc-aa90-4be5bf2ac0fa",
+    "name": "The River Club",
+    "booking_slug": "the-river-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "29ee54ce-dbe7-4df5-a437-0a648e95e63f",
+    "name": "DeBary",
+    "booking_slug": "debary-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "30bcd62f-9b20-49cd-a129-37e17fdf2b41",
+    "name": "West Hill Golf Course",
+    "booking_slug": "west-hill-golf-course",
+    "state": "NY"
+  },
+  {
+    "course_id": "a1526e36-a1b4-408d-87a8-f2a74ce32ade",
+    "name": "The Palms",
+    "booking_slug": "the-palms-golf-club-at-forest-lakes",
+    "state": "FL"
+  },
+  {
+    "course_id": "b8fea7f3-8122-42c9-95e5-ec869b1283d1",
+    "name": "Highlands Reserve Golf Club",
+    "booking_slug": "walden-highlands-reserve-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "0e49ce3d-0101-47c4-800a-67bd9422b0da",
+    "name": "Renditions",
+    "booking_slug": "renditions-golf-club",
+    "state": "MD"
+  },
+  {
+    "course_id": "13231cf5-45a9-411c-81a6-e3509560cbb6",
+    "name": "Serenoa Golf Course",
+    "booking_slug": "serenoa-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "80d7e391-c9f4-415d-baf3-8b2cbe7bab78",
+    "name": "Brickshire",
+    "booking_slug": "the-golf-club-at-brickshire",
+    "state": "VA"
+  },
+  {
+    "course_id": "2b8e65f3-193d-46b4-99d2-e8345ef3a617",
+    "name": "Cypress Head Golf Club",
+    "booking_slug": "the-club-at-cypress-head",
+    "state": "FL"
+  },
+  {
+    "course_id": "15c6ec1b-4794-4cec-91c1-ab8c9fb36b27",
+    "name": "Shingle Creek",
+    "booking_slug": "shingle-creek-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "10b625d5-2cd1-45f7-8b1f-3edaa843746f",
+    "name": "Bartow",
+    "booking_slug": "bartow-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "62233e65-3cce-4095-bb14-cc4fd69b6c4c",
+    "name": "Bay Hills",
+    "booking_slug": "bay-hills-golf-club",
+    "state": "MD"
+  },
+  {
+    "course_id": "1f784b25-bd58-4802-9605-17ae1deb8993",
+    "name": "Galen Hall",
+    "booking_slug": "galen-hall-country-club",
+    "state": "PA"
+  },
+  {
+    "course_id": "f88809e9-e484-4839-bf29-d14557b1f942",
+    "name": "Bear Trail",
+    "booking_slug": "bear-trail-golf-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "123f62f8-cae4-4f5f-8957-ee52a82396f1",
+    "name": "The Palms",
+    "booking_slug": "the-palm-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "73adbd81-07a1-462f-b2a0-63d741dddded",
+    "name": "Pinemoor",
+    "booking_slug": "pinemoor-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "2a99d311-5384-4148-b3a8-62d1442bbbbc",
+    "name": "The Hills",
+    "booking_slug": "the-hills-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "ab88ae9d-90b1-481e-be53-0abbcaae0e66",
+    "name": "Cove",
+    "booking_slug": "the-cove-of-rotonda-golf-center",
+    "state": "FL"
+  },
+  {
+    "course_id": "12c02eb1-30f4-471a-ab16-2e2a7da04db6",
+    "name": "Links",
+    "booking_slug": "the-links-florida",
+    "state": "FL"
+  },
+  {
+    "course_id": "6b376464-2db1-4313-b9c3-e0a71bf20e47",
+    "name": "White Marsh > Long Meadow",
+    "booking_slug": "long-marsh-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "a073ab7d-b12d-4c34-ae8e-049efc74dcd2",
+    "name": "Pine Valley > White Marsh",
+    "booking_slug": "long-marsh-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "c5a9197f-2334-4927-a55c-8bdb93159ae0",
+    "name": "Long Meadow > Pine Valley",
+    "booking_slug": "long-marsh-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "c911d7cd-9918-4ca9-b345-0ee9842d6ce6",
+    "name": "River",
+    "booking_slug": "queenstown-harbor-golf-links",
+    "state": "MD"
+  },
+  {
+    "course_id": "a7176580-df11-4c37-ada4-a7bf3c87d46f",
+    "name": "Lakes",
+    "booking_slug": "queenstown-harbor-golf-links",
+    "state": "MD"
+  },
+  {
+    "course_id": "f2187a4d-7203-460e-9e8e-a6391316d2f4",
+    "name": "Arcadia",
+    "booking_slug": "arcadia-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "ef57ac5f-9786-4b46-8e3d-fb1cbc49197c",
+    "name": "Scarlet",
+    "booking_slug": "paradise-point-golf-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "3341b40c-3ef1-4ba8-8218-4892fb981e7b",
+    "name": "Gold",
+    "booking_slug": "paradise-point-golf-club",
+    "state": "NC"
+  },
+  {
+    "course_id": "d25c5693-2e0e-41aa-9a00-29ba534afc53",
+    "name": "Deep Creek",
+    "booking_slug": "deep-creek-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "3a685c40-afbf-4497-ac52-6a14e8458218",
+    "name": "Le sentier du Petit Pingouin",
+    "booking_slug": "touraine",
+    "state": "QU"
+  },
+  {
+    "course_id": "adeb5624-51d0-4f06-b9fd-c689212c55ff",
+    "name": "Patriots Glen",
+    "booking_slug": "the-club-at-patriots-glen",
+    "state": "MD"
+  },
+  {
+    "course_id": "3cdfabc1-114b-410d-9f87-91db6d421b2b",
+    "name": "THE 18",
+    "booking_slug": "sebring-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "d969d858-117b-46cf-9850-8753f3c133c9",
+    "name": "Downingtown",
+    "booking_slug": "downingtown-country-club",
+    "state": "PA"
+  },
+  {
+    "course_id": "ab341796-7307-4941-9f02-9edb20f89958",
+    "name": "Back Creek",
+    "booking_slug": "back-creek-golf-club-delaware-middletown",
+    "state": "DE"
+  },
+  {
+    "course_id": "842e7b77-8f1e-4b9a-b455-5ea73b83abb9",
+    "name": "Twin Lakes",
+    "booking_slug": "the-club-at-twin-lakes",
+    "state": "PA"
+  },
+  {
+    "course_id": "e0ace0e9-9a84-4e93-8b29-cb0dd956ddce",
+    "name": "Caroline Country Club",
+    "booking_slug": "caroline-country-club",
+    "state": "MD"
+  },
+  {
+    "course_id": "9bc89e73-e6fe-4762-be73-22f0f8b52daa",
+    "name": "Golf-o-Max 1",
+    "booking_slug": "sandy-row-golf-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "d09c1658-9cd7-413f-8d9e-dd167cb35bfc",
+    "name": "Golf-o-Max 2",
+    "booking_slug": "sandy-row-golf-club",
+    "state": "ON"
+  },
+  {
+    "course_id": "38878276-30cb-41f4-a18e-c28d1359c362",
+    "name": "Viera East",
+    "booking_slug": "viera-east-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "43edb7ae-cc17-4426-9304-a7696c611915",
+    "name": "Spring Hollow Golf Course",
+    "booking_slug": "spring-hollow-golf-course",
+    "state": "PA"
+  },
+  {
+    "course_id": "b9a28908-2093-444d-b412-3bea701e794d",
+    "name": "Chipper's Walk (Par 3)",
+    "booking_slug": "duran-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "4324dce0-73a3-4f94-ae98-f351b46fb1d0",
+    "name": "Jeffersonville Golf Club",
+    "booking_slug": "jeffersonville-golf-club",
+    "state": "PA"
+  },
+  {
+    "course_id": "9ae1528d-3546-4c9e-b1a1-000f247a5dca",
+    "name": "Winnapaug",
+    "booking_slug": "winnapaug-country-club",
+    "state": "RI"
+  },
+  {
+    "course_id": "eed08a01-1c06-4ef4-ba62-81d7704d04f2",
+    "name": "Eastern Shore Yacht",
+    "booking_slug": "eastern-shore-yacht-country-club",
+    "state": "VA"
+  },
+  {
+    "course_id": "95edb423-97d1-4883-be51-a3db0f3ae3a7",
+    "name": "Southern Delaware Golf Club",
+    "booking_slug": "southern-delaware-golf-club",
+    "state": "DE"
+  },
+  {
+    "course_id": "a6031b93-2796-4e71-8a61-24274366bd10",
+    "name": "RiverWinds",
+    "booking_slug": "riverwinds-golf-club",
+    "state": "NJ"
+  },
+  {
+    "course_id": "4422a2d6-726f-4c04-833d-857651ba6e55",
+    "name": "Mulligan's Pointe",
+    "booking_slug": "mulligan-s-pointe",
+    "state": "DE"
+  },
+  {
+    "course_id": "bad5de33-4601-464a-a2c9-0280ff21f07e",
+    "name": "Valleybrook",
+    "booking_slug": "valleybrook-country-club",
+    "state": "NJ"
+  },
+  {
+    "course_id": "3721e03a-eaca-4e0b-8ce3-bc504fb79e76",
+    "name": "John F Byrne",
+    "booking_slug": "john-f-byrne-golf-club",
+    "state": "PA"
+  },
+  {
+    "course_id": "186a8a6a-6cc0-4487-bc1a-45dffcfec13a",
+    "name": "White/Red",
+    "booking_slug": "ramblewood-country-club",
+    "state": "NJ"
+  },
+  {
+    "course_id": "94f26bb9-2dc2-4629-95db-b10ece25186a",
+    "name": "Red/Blue",
+    "booking_slug": "ramblewood-country-club",
+    "state": "NJ"
+  },
+  {
+    "course_id": "03962240-7f3f-4ffe-9a6a-b43e878e73f8",
+    "name": "Buena Vista",
+    "booking_slug": "buena-vista-country-club",
+    "state": "NJ"
+  },
+  {
+    "course_id": "82a47a15-8649-443c-a26d-ed34e5b7c92d",
+    "name": "The Salt Pond",
+    "booking_slug": "the-salt-pond-golf-course",
+    "state": "DE"
+  },
+  {
+    "course_id": "bfb72266-facd-49bf-a640-653e742b6d90",
+    "name": "Springfield",
+    "booking_slug": "springfield-golf-center-new-jersey--3",
+    "state": "NJ"
+  },
+  {
+    "course_id": "95e1ebe5-4d95-46d0-b68c-d38ad62a899f",
+    "name": "The Links of Naples",
+    "booking_slug": "the-links-of-naples",
+    "state": "FL"
+  },
+  {
+    "course_id": "50e09177-6ca3-4181-bbe8-eeeaedfbe7f7",
+    "name": "Golf Simulator",
+    "booking_slug": "great-gorge-golf-club",
+    "state": "NJ"
+  },
+  {
+    "course_id": "0497c1f8-7ae6-410f-a548-6d62d90949f6",
+    "name": "Big Little 9",
+    "booking_slug": "big-little-9",
+    "state": "NJ"
+  },
+  {
+    "course_id": "458e0193-5f76-4280-abd4-e1e8cdbff72b",
+    "name": "Blue Heron Pines ",
+    "booking_slug": "blue-heron-pines-golf-club-new-jersey",
+    "state": "NJ"
+  },
+  {
+    "course_id": "378bf945-fe3f-4c13-80d1-d374782c5340",
+    "name": "Gran Coyote",
+    "booking_slug": "gran-coyote-golf",
+    "state": "YU"
+  },
+  {
+    "course_id": "b673c790-d383-4c07-9122-f0e42d9befc9",
+    "name": "Belle Glade",
+    "booking_slug": "belle-glade-municipal-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "dd6797d9-7f31-4248-b773-0100e68d2258",
+    "name": "Rock Spring",
+    "booking_slug": "rock-spring-golf-club-at-west-orange",
+    "state": "NJ"
+  },
+  {
+    "course_id": "d092e7ef-3721-4faf-a0a5-ce3c683c34c4",
+    "name": "Ocean Acres",
+    "booking_slug": "ocean-acres-country-club-new-jersey-manahawkin",
+    "state": "NJ"
+  },
+  {
+    "course_id": "42e5e0ef-9b02-4397-8ada-9c4577c89126",
+    "name": "Village Golf Club",
+    "booking_slug": "village-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "c8adcf79-eeac-4580-872f-74eada0ce28f",
+    "name": "North Palm Beach",
+    "booking_slug": "north-palm-beach-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "3417eb62-7504-49c2-8d97-2a9e9ffcb11e",
+    "name": "Winston Trails Golf Club",
+    "booking_slug": "winston-trails-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "45b26477-8fa1-42c8-b5ab-7f13cef613f1",
+    "name": "18 Hole Course",
+    "booking_slug": "the-park-west-palm",
+    "state": "FL"
+  },
+  {
+    "course_id": "8f44fb6a-0ac8-4a5f-b5ae-92200162985b",
+    "name": "Westchester Course 2",
+    "booking_slug": "westchester-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "6f57cc72-caea-48ca-9e35-c6c5dbc942ed",
+    "name": "Westchester Course 1",
+    "booking_slug": "westchester-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "4f3aa7fa-ff1a-4f72-b563-a30dcc647c8b",
+    "name": "Westchester Course 3",
+    "booking_slug": "westchester-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "9d1a6a17-b812-4710-b726-fd6c2238e5cf",
+    "name": "Par 3",
+    "booking_slug": "king-s-point-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "4dc8b1a1-9b7a-42e3-b75c-bc805bb7d81f",
+    "name": "Executive",
+    "booking_slug": "king-s-point-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "df1c3c38-d11e-4ef3-ae7a-4427302d88f7",
+    "name": "Boca Delray",
+    "booking_slug": "boca-delray-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "bdca0078-280d-47d3-92c0-e10b76d72ba6",
+    "name": "Canaan",
+    "booking_slug": "canaan-country-club",
+    "state": "CT"
+  },
+  {
+    "course_id": "943be6af-27a3-4dd1-b817-3bd537433390",
+    "name": "Pembroke Lakes",
+    "booking_slug": "pembroke-lakes-golf-and-racquet-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "a8cbde80-89c7-485f-ab4f-0097ea677514",
+    "name": "Costa del Sol",
+    "booking_slug": "costa-del-sol-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "9512260c-579b-4abe-94ca-b9e79bf96d90",
+    "name": "Miccosukee Golf & Country Club",
+    "booking_slug": "miccosukee-golf-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "94410a93-909d-4510-96a8-6fd49535508b",
+    "name": "Redland",
+    "booking_slug": "redland-golf-and-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "f0675506-a29b-47ce-80ba-c00aba0f1e57",
+    "name": "Miami Shores",
+    "booking_slug": "miami-shores-country-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "d7b5a01d-6a8e-4909-84fd-5b7b5f44bfbc",
+    "name": "Spy Ring",
+    "booking_slug": "spy-ring-golf-club",
+    "state": "NY"
+  },
+  {
+    "course_id": "ee1a71d5-7edf-46a5-a37d-d08f171d9082",
+    "name": "Normandy Shores",
+    "booking_slug": "normandy-shores-golf-course",
+    "state": "FL"
+  },
+  {
+    "course_id": "2be40f28-6aab-46ee-984b-c69e7c22d0ce",
+    "name": "Miami Beach",
+    "booking_slug": "miami-beach-golf-club",
+    "state": "FL"
+  },
+  {
+    "course_id": "c7d0fefa-31c5-4dc1-8e87-aa8b9cd39f90",
+    "name": "Main Course",
+    "booking_slug": "tower-ridge-country-club",
+    "state": "CT"
+  },
+  {
+    "course_id": "ffdb9e05-fa0f-4a03-bd08-c8393ddb367e",
+    "name": "Tiki Course",
+    "booking_slug": "tower-ridge-country-club",
+    "state": "CT"
+  },
+  {
+    "course_id": "f101336a-f518-44a3-9a0a-51382615ba9b",
+    "name": "Pine Hills",
+    "booking_slug": "pine-hills-country-club-new-york",
+    "state": "NY"
+  },
+  {
+    "course_id": "7f42c719-4d75-4e47-8d52-b464cc1c0842",
+    "name": "SWAN LAKE GOLF CLUB",
+    "booking_slug": "swan-lake-golf-club",
+    "state": "NY"
+  },
+  {
+    "course_id": "5c3660ef-67f0-4363-8019-1be6943e0377",
+    "name": "Angus Lea Swing Studio Falcon Bay",
+    "booking_slug": "angus-lea-golf-tennis-club",
+    "state": "NH"
+  },
+  {
+    "course_id": "e7e1c1f1-0ce7-49a1-8e7c-89eef3c2c028",
+    "name": "Angus Lea Swing Studio Nighthawk Bay",
+    "booking_slug": "angus-lea-golf-tennis-club",
+    "state": "NH"
+  },
+  {
+    "course_id": "bf218175-c75a-4e02-bee8-1b69ea785da8",
+    "name": "Maple Hill",
+    "booking_slug": "maple-hill-disc-golf",
+    "state": "MA"
+  },
+  {
+    "course_id": "9a89b8f7-ba30-4873-b9d2-c158fcd46b42",
+    "name": "Roaring River",
+    "booking_slug": "roaring-river-golf-course",
+    "state": "CA"
+  },
+  {
+    "course_id": "9f4f597e-e714-4418-9a77-ce4a08c74392",
+    "name": "Balam Golf Course",
+    "booking_slug": "balam-golf-course",
+    "state": "BE"
+  },
+  {
+    "course_id": "0e92921a-12f4-4902-8d2d-220bc90bf17d",
+    "name": "Cape Cod",
+    "booking_slug": "cape-cod-country-club",
+    "state": "MA"
+  },
+  {
+    "course_id": "1c978701-84b7-41b1-bd0d-c3442fa8c818",
+    "name": "Simulator 2",
+    "booking_slug": "gowan-brae-golf-and-country-club",
+    "state": "NE"
+  },
+  {
+    "course_id": "eead2adf-a58c-4bd8-b345-6f467c41d1b3",
+    "name": "Simulator 1",
+    "booking_slug": "gowan-brae-golf-and-country-club",
+    "state": "NE"
+  },
+  {
+    "course_id": "bdd27f7f-c018-4eb8-9645-8ea7e2e541c5",
+    "name": "Petitcodiac Valley Simulator 1",
+    "booking_slug": "petitcodiac-valley-golf-and-country-club",
+    "state": "NE"
+  },
+  {
+    "course_id": "0bc62c0a-429d-4edb-a16a-a80acc7c11aa",
+    "name": "Petitcodiac Valley Simulator 2",
+    "booking_slug": "petitcodiac-valley-golf-and-country-club",
+    "state": "NE"
+  },
+  {
+    "course_id": "2a38d48c-7584-46a6-859e-7e1b58503c28",
+    "name": "Simulateur 1",
+    "booking_slug": "golf-pokemouche",
+    "state": "NE"
+  },
+  {
+    "course_id": "fae925aa-6825-4909-988b-b775004ecac8",
+    "name": "Simulateur 2",
+    "booking_slug": "golf-pokemouche",
+    "state": "NE"
+  },
+  {
+    "course_id": "8a8a5e8d-ae22-4b1d-ab30-82b5b8d461ef",
+    "name": "Sim1",
+    "booking_slug": "golf-chandler",
+    "state": "QU"
+  },
+  {
+    "course_id": "10517ee3-0b9c-4259-a3c7-cc1aa87d4cf4",
+    "name": "Sim2",
+    "booking_slug": "golf-chandler",
+    "state": "QU"
+  },
+  {
+    "course_id": "a1ad3619-4409-4239-bf9a-ae96e78851f4",
+    "name": "Trackman - Bay 1",
+    "booking_slug": "truro-golf-club",
+    "state": "NO"
+  },
+  {
+    "course_id": "92b95d7a-3ab5-40c8-bd4e-68cb0c7fc82a",
+    "name": "Trackman - Bay 2",
+    "booking_slug": "truro-golf-club",
+    "state": "NO"
+  },
+  {
+    "course_id": "41a2105d-2252-41ba-bbf8-800a11f11813",
+    "name": "UPTON",
+    "booking_slug": "sandals-upton-estate",
+    "state": "SA"
+  },
+  {
+    "course_id": "5496a580-0477-4850-a2ab-782b2eba9d6b",
+    "name": "Trackman @ ACC",
+    "booking_slug": "abercrombie-country-club-nova-scotia-new-glasgow",
+    "state": "NO"
+  },
+  {
+    "course_id": "0d398187-b280-49b6-9bbd-185ef786f51e",
+    "name": "Royal Isabela Golf Club",
+    "booking_slug": "royal-isabela",
+    "state": "PU"
+  },
+  {
+    "course_id": "961ee28e-cc43-4759-bd84-4fc369e04ef5",
+    "name": "Carambola",
+    "booking_slug": "carambola-golf-club",
+    "state": "US"
+  },
+  {
+    "course_id": "a857251a-b790-4a0e-a58d-0afe6ceda5c6",
+    "name": "Mauna Kea Golf Course",
+    "booking_slug": "mauna-kea-golf-course",
+    "state": "HI"
+  },
+  {
+    "course_id": "a3bea6ef-a88a-4275-b111-3b380d092a87",
+    "name": "Hapuna Golf Course",
+    "booking_slug": "hapuna-golf-course",
+    "state": "HI"
+  },
+  {
+    "course_id": "4a5ea417-c8bd-4a4a-aeec-ea54cae24ba8",
+    "name": "The Plantation Course",
+    "booking_slug": "kapalua-resort",
+    "state": "HI"
+  },
+  {
+    "course_id": "5ce406bb-45aa-412f-ab5a-820b2eb27eca",
+    "name": "Bay View",
+    "booking_slug": "bay-view-golf-park",
+    "state": "HI"
+  },
+  {
+    "course_id": "cee1506f-0308-4f75-ad86-2769cbb86994",
+    "name": "Kaneohe Klipper",
+    "booking_slug": "kaneohe-klipper-golf-course",
+    "state": "HI"
+  },
+  {
+    "course_id": "fc821fe5-3597-4334-9f99-338e86fcaa74",
+    "name": "CAP",
+    "booking_slug": "sandals-cap-estate",
+    "state": "GR"
+  },
+  {
+    "course_id": "5b6ebf54-1c0d-4a75-92c9-127ba92f8f1e",
+    "name": "Makaha Valley",
+    "booking_slug": "makaha-valley-country-club",
+    "state": "HI"
+  },
+  {
+    "course_id": "9f0e65a6-a6c6-4ef4-929e-beb525776405",
+    "name": "Puakea",
+    "booking_slug": "puakea-golf-club",
+    "state": "HI"
+  },
+  {
+    "course_id": "cce9bee9-8a57-4960-b5e8-9ff70386d823",
+    "name": "Rockley Golf Club",
+    "booking_slug": "rockley-golf-country-club",
+    "state": "CH"
+  },
+  {
+    "course_id": "336d180e-3bba-4a79-969d-38cbc13b35b4",
+    "name": "Dromoland",
+    "booking_slug": "dromoland-castle-golf-club",
+    "state": "CL"
+  },
+  {
+    "course_id": "bbdfa420-f9a5-40dd-932b-51dbec5cfc7b",
+    "name": "Ring of Kerry",
+    "booking_slug": "ring-of-kerry-golf-club",
+    "state": "KE"
+  }
+]

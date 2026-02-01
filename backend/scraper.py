@@ -2,6 +2,10 @@ import httpx
 import re
 from datetime import datetime
 
+from courses_chronogolf import CHRONOGOLF_COURSES
+from courses_membersports import MEMBERSPORTS_COURSES
+from courses_golfnow import GOLFNOW_COURSES
+
 # MemberSports config
 MEMBERSPORTS_API_URL = "https://api.membersports.com/api/v1/golfclubs/onlineBookingTeeTimes"
 NGSW_URL = "https://app.membersports.com/ngsw.json"
@@ -10,36 +14,24 @@ APP_BASE_URL = "https://app.membersports.com"
 # Chronogolf config
 CHRONOGOLF_API_URL = "https://www.chronogolf.com/marketplace/v2/teetimes"
 
+# GolfNow config
+GOLFNOW_BASE_URL = "https://www.golfnow.com"
+GOLFNOW_API_URL = "https://www.golfnow.com/api/tee-times/tee-time-results"
+_golfnow_token = None
+
 # Mutable API key for MemberSports (can be refreshed)
 _api_key = "A9814038-9E19-4683-B171-5A06B39147FC"
 
+# Build unified COURSES list with provider tags
 COURSES = [
-    # Denver Municipal (MemberSports)
-    {"provider": "membersports", "club_id": 3660, "course_id": 4711, "name": "City Park", "config_type": 1, "group_id": 1},
-    {"provider": "membersports", "club_id": 3691, "course_id": 4756, "name": "Evergreen", "config_type": 1, "group_id": 1},
-    {"provider": "membersports", "club_id": 3713, "course_id": 4781, "name": "Harvard Gulch", "config_type": 0, "group_id": 1},
-    {"provider": "membersports", "club_id": 3629, "course_id": 20573, "name": "Kennedy", "config_type": 1, "group_id": 1},
-    {"provider": "membersports", "club_id": 3755, "course_id": 4827, "name": "Overland Park", "config_type": 1, "group_id": 1},
-    {"provider": "membersports", "club_id": 3831, "course_id": 4928, "name": "Wellshire", "config_type": 1, "group_id": 1},
-    {"provider": "membersports", "club_id": 3833, "course_id": 4932, "name": "Willis Case", "config_type": 1, "group_id": 1},
-    # Foothills (MemberSports)
-    {"provider": "membersports", "club_id": 3697, "course_id": 4758, "name": "Foothills Executive 9", "config_type": 0, "group_id": 3},
-    {"provider": "membersports", "club_id": 3697, "course_id": 4757, "name": "Foothills Par 3", "config_type": 0, "group_id": 3},
-    # Fox Hollow / Homestead (MemberSports)
-    {"provider": "membersports", "club_id": 3703, "course_id": 20589, "name": "Fox Hollow", "config_type": 0, "group_id": 7},
-    {"provider": "membersports", "club_id": 3703, "course_id": 4902, "name": "Homestead", "config_type": 0, "group_id": 7},
-    # South Suburban (Chronogolf)
-    {"provider": "chronogolf", "course_id": "482fb33a-fa4a-48fb-85e1-e0492fe39d1a", "name": "SSG 18 Hole Course", "booking_slug": "south-suburban-golf-club"},
-    {"provider": "chronogolf", "course_id": "68c1a9d5-f402-4d54-a1c5-991363899bc8", "name": "SSG 9 Hole Par 3", "booking_slug": "south-suburban-golf-club"},
-    # Lone Tree (Chronogolf)
-    {"provider": "chronogolf", "course_id": "001a7f2d-2c20-4bd9-8f91-3df9d051f737", "name": "Lone Tree 18 Hole", "booking_slug": "lone-tree-golf-club-hotel"},
-    # Littleton (Chronogolf)
-    {"provider": "chronogolf", "course_id": "6a1ad175-7c4f-4692-a58f-7879e72ed9e9", "name": "Littleton Golf & Tennis", "booking_slug": "littleton-golf-tennis-club"},
-    # Family Sports (Chronogolf)
-    {"provider": "chronogolf", "course_id": "34b44f75-a475-4ec1-b5d3-e3089b66cf86", "name": "Family Sports 9 Hole", "booking_slug": "family-sports-golf-course"},
+    {**course, "provider": "chronogolf", "id": f"cg:{course['course_id']}"} for course in CHRONOGOLF_COURSES
+] + [
+    {**course, "provider": "membersports", "id": f"ms:{course['club_id']}:{course['course_id']}"} for course in MEMBERSPORTS_COURSES
+] + [
+    {**course, "provider": "golfnow", "id": f"gn:{course['facility_id']}"} for course in GOLFNOW_COURSES
 ]
 
-def get_headers():
+def get_membersports_headers():
     return {
         "Accept": "application/json",
         "Content-Type": "application/json",
@@ -57,7 +49,15 @@ async def refresh_api_key():
             ngsw = resp.json()
             
             # Find main-*.js file
-            main_js = next((url for url in ngsw.get("assetGroups", [{}])[0].get("urls", []) if url.startswith("/main-")), None)
+            main_js = None
+            for group in ngsw.get("assetGroups", []):
+                for url in group.get("urls", []):
+                    if url.startswith("/main-"):
+                        main_js = url
+                        break
+                if main_js:
+                    break
+            
             if not main_js:
                 print("Could not find main.js in ngsw.json")
                 return False
@@ -66,15 +66,17 @@ async def refresh_api_key():
             js_resp = await client.get(f"{APP_BASE_URL}{main_js}")
             js_content = js_resp.text
             
-            # Find UUID pattern (API key)
+            # Find UUID pattern (API key) - skip dummy/placeholder UUIDs
             matches = re.findall(r'[A-F0-9]{8}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{12}', js_content, re.IGNORECASE)
-            if matches:
-                _api_key = matches[0]
+            for match in matches:
+                if match.lower().startswith('00000000'):
+                    continue
+                _api_key = match
                 print(f"API key refreshed: {_api_key}")
                 return True
-            else:
-                print("Could not find API key in main.js")
-                return False
+            
+            print("Could not find valid API key in main.js")
+            return False
     except Exception as e:
         print(f"Error refreshing API key: {e}")
         return False
@@ -89,6 +91,13 @@ def minutes_to_time(minutes: int) -> str:
         hours = 12
     return f"{hours}:{mins:02d} {period}"
 
+def parse_time_to_minutes(time_str: str) -> int:
+    """Convert time string like '9:35' or '14:30' to minutes from midnight."""
+    parts = time_str.split(':')
+    hours = int(parts[0])
+    mins = int(parts[1]) if len(parts) > 1 else 0
+    return hours * 60 + mins
+
 async def fetch_membersports_tee_times(club_id: int, course_id: int, date: str, config_type: int = 1, group_id: int = 1, retry: bool = True):
     payload = {
         "configurationTypeId": config_type,
@@ -99,7 +108,7 @@ async def fetch_membersports_tee_times(club_id: int, course_id: int, date: str, 
         "groupSheetTypeId": 0
     }
     async with httpx.AsyncClient() as client:
-        resp = await client.post(MEMBERSPORTS_API_URL, json=payload, headers=get_headers())
+        resp = await client.post(MEMBERSPORTS_API_URL, json=payload, headers=get_membersports_headers())
         
         # If auth failed, try refreshing the key
         if resp.status_code in (401, 403) and retry:
@@ -110,32 +119,143 @@ async def fetch_membersports_tee_times(club_id: int, course_id: int, date: str, 
         return resp.json()
 
 async def fetch_chronogolf_tee_times(course_id: str, date: str):
-    params = {
-        "start_date": date,
-        "course_ids": course_id,
-        "page": 1
-    }
+    """Fetch all pages of tee times for a Chronogolf course."""
+    all_teetimes = []
+    page = 1
+    
     async with httpx.AsyncClient() as client:
-        resp = await client.get(CHRONOGOLF_API_URL, params=params)
-        return resp.json()
+        while True:
+            params = {
+                "start_date": date,
+                "course_ids": course_id,
+                "page": page
+            }
+            resp = await client.get(CHRONOGOLF_API_URL, params=params)
+            data = resp.json()
+            
+            teetimes = data.get("teetimes", []) if isinstance(data, dict) else []
+            if not teetimes:
+                break
+            
+            all_teetimes.extend(teetimes)
+            
+            # Stop if we got fewer than a full page (typically ~24)
+            if len(teetimes) < 20:
+                break
+            
+            page += 1
+            # Safety limit
+            if page > 10:
+                break
+    
+    return {"teetimes": all_teetimes, "status": "ok"}
 
-def parse_time_to_minutes(time_str: str) -> int:
-    """Convert time string like '9:35' or '14:30' to minutes from midnight."""
-    parts = time_str.split(':')
-    hours = int(parts[0])
-    mins = int(parts[1]) if len(parts) > 1 else 0
-    return hours * 60 + mins
+async def get_golfnow_token():
+    """Fetch CSRF token from GolfNow page."""
+    global _golfnow_token
+    try:
+        async with httpx.AsyncClient() as client:
+            resp = await client.get(f"{GOLFNOW_BASE_URL}/tee-times/search", timeout=10.0)
+            html = resp.text
+            # Find token: <input name="__RequestVerificationToken" type="hidden" value="...">
+            match = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', html)
+            if match:
+                _golfnow_token = match.group(1)
+                print(f"GolfNow token acquired: {_golfnow_token[:30]}...")
+                return True
+            print("Could not find GolfNow verification token")
+            return False
+    except Exception as e:
+        print(f"Error getting GolfNow token: {e}")
+        return False
+
+async def fetch_golfnow_tee_times(facility_id: int, date: str, retry: bool = True):
+    """Fetch tee times from GolfNow for a specific facility."""
+    global _golfnow_token
+    
+    # Get token if we don't have one
+    if not _golfnow_token:
+        if not await get_golfnow_token():
+            return {"ttResults": {"teeTimes": []}}
+    
+    # Format date as "Feb 02 2026"
+    try:
+        dt = datetime.strptime(date, "%Y-%m-%d")
+        formatted_date = dt.strftime("%b %d %Y")
+        current_date = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    except:
+        formatted_date = date
+        current_date = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    
+    payload = {
+        "FacilityId": facility_id,
+        "Date": formatted_date,
+        "SearchType": 1,
+        "Radius": 35,
+        "Latitude": 39.7,  # Denver area default
+        "Longitude": -104.9,
+        "Players": "1",
+        "Holes": "3",
+        "TimePeriod": 3,
+        "RateType": "all",
+        "TimeMin": "10",
+        "TimeMax": "42",
+        "PriceMin": "0",
+        "PriceMax": "10000",
+        "PageSize": 30,
+        "PageNumber": 0,
+        "View": "Grouping",
+        "SortBy": "Date",
+        "SortDirection": 0,
+        "SortByRollup": "Date.MinDate",
+        "BestDealsOnly": False,
+        "FacilityType": 0,
+        "ExcludeFeaturedFacilities": True,
+        "TeeTimeCount": 20,
+        "Q": "denver",
+        "QC": "GeoLocation",
+        "CurrentClientDate": current_date,
+    }
+    
+    headers = {
+        "Content-Type": "application/json; charset=UTF-8",
+        "Accept": "application/json",
+        "__requestverificationtoken": _golfnow_token,
+        "X-Requested-With": "XMLHttpRequest",
+        "Origin": GOLFNOW_BASE_URL,
+        "Referer": f"{GOLFNOW_BASE_URL}/tee-times/facility/{facility_id}/search",
+    }
+    
+    try:
+        async with httpx.AsyncClient() as client:
+            resp = await client.post(GOLFNOW_API_URL, json=payload, headers=headers, timeout=15.0)
+            
+            # If auth failed, try refreshing the token
+            if resp.status_code in (401, 403) and retry:
+                print(f"GolfNow auth failed ({resp.status_code}), refreshing token...")
+                _golfnow_token = None
+                if await get_golfnow_token():
+                    return await fetch_golfnow_tee_times(facility_id, date, retry=False)
+            
+            if resp.status_code >= 400:
+                print(f"GolfNow error ({resp.status_code}): {resp.text[:200]}")
+                return {"ttResults": {"teeTimes": []}}
+            
+            return resp.json()
+    except Exception as e:
+        print(f"GolfNow fetch error: {e}")
+        return {"ttResults": {"teeTimes": []}}
 
 async def get_available_times(course: dict, date: str):
     """Unified function to get available times from any provider."""
-    provider = course.get("provider", "membersports")
+    provider = course.get("provider", "chronogolf")
     
     if provider == "membersports":
         return await get_membersports_times(course, date)
-    elif provider == "chronogolf":
-        return await get_chronogolf_times(course, date)
+    elif provider == "golfnow":
+        return await get_golfnow_times(course, date)
     else:
-        return []
+        return await get_chronogolf_times(course, date)
 
 async def get_membersports_times(course: dict, date: str):
     data = await fetch_membersports_tee_times(
@@ -152,12 +272,11 @@ async def get_membersports_times(course: dict, date: str):
         for item in slot.get("items", []):
             if item.get("golfCourseId") == course["course_id"] and item.get("playerCount", 4) < 4:
                 spots_left = 4 - item.get("playerCount", 0)
-                # holesRequirementTypeId: 1 = 9 holes, 2 = 18 holes
                 holes_type = item.get("holesRequirementTypeId", 2)
                 holes = 9 if holes_type == 1 else 18
                 available.append({
                     "course_id": course["course_id"],
-                    "course_name": item.get("name", course["name"]),
+                    "course_name": course["name"],
                     "date": date,
                     "time_minutes": slot["teeTime"],
                     "time_display": minutes_to_time(slot["teeTime"]),
@@ -174,7 +293,6 @@ async def get_chronogolf_times(course: dict, date: str):
     if not isinstance(data, dict) or "teetimes" not in data:
         return available
     for tt in data["teetimes"]:
-        # Only include times for this specific course
         if tt.get("course", {}).get("uuid") != course["course_id"]:
             continue
         time_minutes = parse_time_to_minutes(tt["start_time"])
@@ -189,4 +307,51 @@ async def get_chronogolf_times(course: dict, date: str):
             "holes": tt.get("course", {}).get("holes", 18),
             "scraped_at": datetime.utcnow().isoformat()
         })
+    return available
+
+async def get_golfnow_times(course: dict, date: str):
+    """Parse GolfNow API response into standard format."""
+    data = await fetch_golfnow_tee_times(course["facility_id"], date)
+    available = []
+    
+    tee_times = data.get("ttResults", {}).get("teeTimes", [])
+    if not tee_times:
+        return available
+    
+    for tt in tee_times:
+        # Parse time from ISO format: "2026-02-02T10:10:00"
+        time_str = tt.get("time", "")
+        try:
+            dt = datetime.fromisoformat(time_str.replace("Z", "+00:00"))
+            time_minutes = dt.hour * 60 + dt.minute
+        except:
+            continue
+        
+        # Get rate info from teeTimeRates
+        rates = tt.get("teeTimeRates", [])
+        price = 0
+        holes = 18
+        player_rule = 15  # Default to 4 spots
+        if rates:
+            rate = rates[0]
+            holes = rate.get("holeCount", 18)
+            price_info = rate.get("singlePlayerPrice", {}).get("greensFees", {})
+            price = price_info.get("value", 0)
+            player_rule = rate.get("playerRule", 15)
+        
+        # Player availability from playerRule bitmask (15 = 1111 = 1-4 players available)
+        spots = bin(player_rule).count('1')  # Count available player slots
+        
+        available.append({
+            "course_id": str(course["facility_id"]),
+            "course_name": course["name"],
+            "date": date,
+            "time_minutes": time_minutes,
+            "time_display": minutes_to_time(time_minutes),
+            "spots_available": spots,
+            "price": price,
+            "holes": holes,
+            "scraped_at": datetime.utcnow().isoformat()
+        })
+    
     return available

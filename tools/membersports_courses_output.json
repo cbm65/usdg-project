@@ -1,0 +1,482 @@
+[
+  {
+    "club_id": 2000,
+    "course_id": 2571,
+    "name": "Bambuas",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2001,
+    "course_id": 2572,
+    "name": "Flamboyan",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2001,
+    "course_id": 2573,
+    "name": "Palm",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2002,
+    "course_id": 2574,
+    "name": "Royal Isabela",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2002,
+    "course_id": 2575,
+    "name": "Royal Isabela (Alternate Tees)",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2003,
+    "course_id": 2576,
+    "name": "El Conquistador",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2004,
+    "course_id": 2579,
+    "name": "Island",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2004,
+    "course_id": 2578,
+    "name": "Osprey",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2004,
+    "course_id": 2577,
+    "name": "Tarpon",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2005,
+    "course_id": 2580,
+    "name": "Punta Borinquen",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2006,
+    "course_id": 2581,
+    "name": "Bahia Beach",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2007,
+    "course_id": 2582,
+    "name": "Berwind",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2008,
+    "course_id": 2583,
+    "name": "Ocean",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2008,
+    "course_id": 2584,
+    "name": "River",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2009,
+    "course_id": 2586,
+    "name": "Championship",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2009,
+    "course_id": 2585,
+    "name": "International",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2010,
+    "course_id": 2587,
+    "name": "Anchorage",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2011,
+    "course_id": 2588,
+    "name": "Bear Valley",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2012,
+    "course_id": 2589,
+    "name": "Birch Ridge",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2013,
+    "course_id": 2591,
+    "name": "Chena Bend",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2014,
+    "course_id": 2592,
+    "name": "Fairbanks",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2015,
+    "course_id": 2593,
+    "name": "Kenai",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2016,
+    "course_id": 2594,
+    "name": "Creek",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2016,
+    "course_id": 2595,
+    "name": "Hill",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2017,
+    "course_id": 2596,
+    "name": "Mount Fairweather",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2018,
+    "course_id": 2597,
+    "name": "Muskeg Meadows",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2019,
+    "course_id": 2598,
+    "name": "North Star",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2020,
+    "course_id": 2599,
+    "name": "Palmer",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2021,
+    "course_id": 2600,
+    "name": "Settlers Bay",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2022,
+    "course_id": 2601,
+    "name": "Fox Hollow",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2023,
+    "course_id": 2602,
+    "name": "Bird Homestead",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2024,
+    "course_id": 2603,
+    "name": "Black Diamond",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2025,
+    "course_id": 2604,
+    "name": "Fishhook",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2026,
+    "course_id": 2606,
+    "name": "Valley of the Eagles",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2027,
+    "course_id": 2607,
+    "name": "Russian Jack Springs",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2028,
+    "course_id": 2608,
+    "name": "Sea Mountain",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2029,
+    "course_id": 2610,
+    "name": "Sleepy Hollow",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2030,
+    "course_id": 2611,
+    "name": "Homer",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2031,
+    "course_id": 2612,
+    "name": "Mendenhall",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2032,
+    "course_id": 2613,
+    "name": "Big Spring Lake",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2033,
+    "course_id": 2614,
+    "name": "Alpine Bay",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2034,
+    "course_id": 2615,
+    "name": "Anniston",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2035,
+    "course_id": 2616,
+    "name": "Anniston Municipal",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2036,
+    "course_id": 2617,
+    "name": "Arrowhead",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2037,
+    "course_id": 2618,
+    "name": "Bear Branch",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2038,
+    "course_id": 2619,
+    "name": "Atmore",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2039,
+    "course_id": 2620,
+    "name": "Auburn at Mill Creek",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2040,
+    "course_id": 2621,
+    "name": "Auburn University",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2041,
+    "course_id": 2622,
+    "name": "Azalea City",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2042,
+    "course_id": 2623,
+    "name": "Ballantrae",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2043,
+    "course_id": 2624,
+    "name": "Silver King",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2044,
+    "course_id": 2625,
+    "name": "Huntsville Muni",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2045,
+    "course_id": 2629,
+    "name": "Brook/Graveyard",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2045,
+    "course_id": 2631,
+    "name": "Brook/Windmill",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2045,
+    "course_id": 2630,
+    "name": "Graveyard/Windmill",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2046,
+    "course_id": 2632,
+    "name": "Blackberry Trail",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2047,
+    "course_id": 2633,
+    "name": "Boaz",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2048,
+    "course_id": 2634,
+    "name": "Briarmeade",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2049,
+    "course_id": 2635,
+    "name": "Broken Arrow",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  },
+  {
+    "club_id": 2050,
+    "course_id": 2636,
+    "name": "Brookside",
+    "config_type": 0,
+    "group_id": 1,
+    "state": "XX"
+  }
+]

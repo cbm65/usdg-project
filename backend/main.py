@@ -40,18 +40,18 @@ async def check_alerts():
         alerts = db.query(Alert).filter(Alert.active == True, Alert.notified_at == None, Alert.date >= date.today().isoformat()).all()
         print(f"Found {len(alerts)} active alerts")
         for alert in alerts:
-            # Find course by name (works for both providers)
-            course = next((c for c in COURSES if c["name"] == alert.course_name), None)
+            # Find course by id
+            course = next((c for c in COURSES if c["id"] == alert.course_id), None)
             if not course:
                 print(f"Course not found for alert {alert.id}")
                 continue
-            print(f"Checking alert {alert.id} for {alert.course_name} on {alert.date}")
+            print(f"Checking alert {alert.id} for {course['name']} on {alert.date}")
             times = await get_available_times(course, alert.date)
             matching = [t for t in times if alert.time_start <= t["time_minutes"] <= alert.time_end and t["spots_available"] >= alert.min_spots]
             print(f"Found {len(matching)} matching times")
             if matching:
                 time_list = ", ".join([t["time_display"] for t in matching[:5]])
-                msg = f"⛳ Tee times available at {alert.course_name} on {alert.date}: {time_list}"
+                msg = f"⛳ Tee times available at {course['name']} on {alert.date}: {time_list}"
                 if send_sms(alert.phone, msg):
                     alert.notified_at = datetime.utcnow()
                     db.commit()
@@ -101,8 +101,7 @@ app.add_middleware(
 # Pydantic models
 class AlertCreate(BaseModel):
     phone: str
-    club_id: int = 0  # Optional, for backward compatibility
-    course_name: str
+    course_id: str
     date: str
     time_start: int
     time_end: int
@@ -113,9 +112,9 @@ class AlertCreate(BaseModel):
 async def get_courses():
     return COURSES
 
-@app.get("/api/tee-times/{course_name}/{date_str}")
-async def get_tee_times(course_name: str, date_str: str):
-    course = next((c for c in COURSES if c["name"] == course_name), None)
+@app.get("/api/tee-times/{course_id}/{date_str}")
+async def get_tee_times(course_id: str, date_str: str):
+    course = next((c for c in COURSES if c["id"] == course_id), None)
     if not course:
         raise HTTPException(status_code=404, detail="Course not found")
     return await get_available_times(course, date_str)
@@ -125,22 +124,24 @@ async def create_alert(alert: AlertCreate, db = Depends(get_db)):
     digits = ''.join(c for c in alert.phone if c.isdigit())
     if len(digits) < 10 or len(digits) > 11:
         raise HTTPException(status_code=400, detail="Invalid phone number")
+    
+    # Normalize phone to +1XXXXXXXXXX format
+    if len(digits) == 10:
+        normalized_phone = f"+1{digits}"
+    else:
+        normalized_phone = f"+{digits}"
 
-    # Check for duplicate alert
+    # Check for existing active alert for this phone (not expired)
     existing = db.query(Alert).filter(
-        Alert.phone == alert.phone,
-        Alert.course_name == alert.course_name,
-        Alert.date == alert.date,
-        Alert.time_start == alert.time_start,
-        Alert.time_end == alert.time_end,
-        Alert.min_spots == alert.min_spots,
-        Alert.active == True
+        Alert.phone == normalized_phone,
+        Alert.active == True,
+        Alert.date >= date.today().isoformat()
     ).first()
     if existing:
-        raise HTTPException(status_code=400, detail="You already have an alert for this exact request")
+        raise HTTPException(status_code=400, detail="You already have an active alert. You can create a new one after it triggers or expires.")
 
     # Check if matching tee times already exist
-    course = next((c for c in COURSES if c["name"] == alert.course_name), None)
+    course = next((c for c in COURSES if c["id"] == alert.course_id), None)
     if course:
         times = await get_available_times(course, alert.date)
         matching = [t for t in times if alert.time_start <= t["time_minutes"] <= alert.time_end and t["spots_available"] >= alert.min_spots]
@@ -148,9 +149,8 @@ async def create_alert(alert: AlertCreate, db = Depends(get_db)):
             raise HTTPException(status_code=400, detail="There are already tee time(s) that match this request")
 
     db_alert = Alert(
-        phone=alert.phone,
-        club_id=alert.club_id,
-        course_name=alert.course_name,
+        phone=normalized_phone,
+        course_id=alert.course_id,
         date=alert.date,
         time_start=alert.time_start,
         time_end=alert.time_end,
@@ -164,7 +164,7 @@ async def create_alert(alert: AlertCreate, db = Depends(get_db)):
 @app.get("/api/alerts/{phone}")
 async def get_alerts(phone: str, db = Depends(get_db)):
     alerts = db.query(Alert).filter(Alert.phone == phone, Alert.active == True).all()
-    return [{"id": a.id, "course_name": a.course_name, "date": a.date, "time_start": a.time_start, "time_end": a.time_end} for a in alerts]
+    return [{"id": a.id, "course_id": a.course_id, "date": a.date, "time_start": a.time_start, "time_end": a.time_end} for a in alerts]
 
 @app.delete("/api/alerts/{alert_id}")
 async def delete_alert(alert_id: int, db = Depends(get_db)):

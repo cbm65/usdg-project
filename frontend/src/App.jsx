@@ -24,6 +24,7 @@ function App() {
   const [courses, setCourses] = useState([])
   const [teeTimes, setTeeTimes] = useState([])
   const [loading, setLoading] = useState(false)
+  const [selectedState, setSelectedState] = useState('')
   const [selectedCourse, setSelectedCourse] = useState(null)
   const [date, setDate] = useState(new Date().toISOString().split('T')[0])
 
@@ -34,6 +35,9 @@ function App() {
   const [alertMinSpots, setAlertMinSpots] = useState(1)
   const [alertStatus, setAlertStatus] = useState('')
   const [refreshKey, setRefreshKey] = useState(0)
+
+  const states = [...new Set(courses.map(c => c.state))].sort()
+  const filteredCourses = courses.filter(c => c.state === selectedState)
 
   const createAlert = async () => {
     const digits = alertPhone.replace(/\D/g, '')
@@ -51,14 +55,14 @@ function App() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           phone: alertPhone.startsWith('+') ? alertPhone : `+1${alertPhone.replace(/\D/g, '')}`,
-          club_id: selectedCourse.club_id || 0,
-          course_name: selectedCourse.name,
+          course_id: selectedCourse.id,
           date: date,
           time_start: alertTimeStart,
           time_end: alertTimeEnd,
           min_spots: alertMinSpots
         })
       })
+      const data = await res.json()
       if (res.ok) {
         setAlertStatus('✓ Alert created! You\'ll get a text when times open up.')
         setTimeout(() => {
@@ -66,23 +70,29 @@ function App() {
           setAlertStatus('')
         }, 3000)
       } else {
-        const err = await res.json()
-        setAlertStatus(err.detail || 'Error creating alert')
+        setAlertStatus(data.detail || 'Error creating alert')
       }
-    } catch {
+    } catch (e) {
+      console.error(e)
       setAlertStatus('Error creating alert')
     }
   }
 
   const openBooking = () => {
-    if (selectedCourse.provider === 'chronogolf') {
+    if (selectedCourse.provider === 'membersports') {
       window.open(
-        `https://www.chronogolf.com/club/${selectedCourse.booking_slug}?date=${date}`,
+        `https://app.membersports.com/tee-times/${selectedCourse.club_id}/${selectedCourse.course_id}/${selectedCourse.config_type}/${selectedCourse.group_id}/0`,
+        '_blank'
+      )
+    } else if (selectedCourse.provider === 'golfnow') {
+      const slug = selectedCourse.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-+$/, '')
+      window.open(
+        `https://www.golfnow.com/tee-times/facility/${selectedCourse.facility_id}-${slug}/search#date=${date}`,
         '_blank'
       )
     } else {
       window.open(
-        `https://app.membersports.com/tee-times/${selectedCourse.club_id}/${selectedCourse.course_id}/0/1/0`,
+        `https://www.chronogolf.com/club/${selectedCourse.booking_slug}?date=${date}`,
         '_blank'
       )
     }
@@ -91,16 +101,23 @@ function App() {
   useEffect(() => {
     fetch(`${API_URL}/api/courses`).then(r => r.json()).then(data => {
       setCourses(data)
-      setSelectedCourse(data[3]) // Kennedy as default
+      const stateList = [...new Set(data.map(c => c.state))].sort()
+      if (stateList.length > 0) setSelectedState(stateList[0])
     })
   }, [])
+
+  useEffect(() => {
+    if (filteredCourses.length > 0 && (!selectedCourse || !filteredCourses.includes(selectedCourse))) {
+      setSelectedCourse(filteredCourses[0])
+    }
+  }, [filteredCourses, selectedCourse])
 
   useEffect(() => {
     if (!selectedCourse) return
     const fetchTimes = async () => {
       setLoading(true)
       try {
-        const res = await fetch(`${API_URL}/api/tee-times/${encodeURIComponent(selectedCourse.name)}/${date}`)
+        const res = await fetch(`${API_URL}/api/tee-times/${encodeURIComponent(selectedCourse.id)}/${date}`)
         setTeeTimes(await res.json())
       } catch (e) {
         console.error(e)
@@ -117,10 +134,19 @@ function App() {
 
       <div className="controls">
         <select
-          value={selectedCourse?.name || ''}
-          onChange={(e) => setSelectedCourse(courses.find(c => c.name === e.target.value))}
+          value={selectedState}
+          onChange={(e) => setSelectedState(e.target.value)}
         >
-          {courses.map(c => (
+          {states.map(s => (
+            <option key={s} value={s}>{s}</option>
+          ))}
+        </select>
+
+        <select
+          value={selectedCourse?.name || ''}
+          onChange={(e) => setSelectedCourse(filteredCourses.find(c => c.name === e.target.value))}
+        >
+          {filteredCourses.map(c => (
             <option key={c.name} value={c.name}>{c.name}</option>
           ))}
         </select>
