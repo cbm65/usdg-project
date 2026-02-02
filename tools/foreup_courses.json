@@ -1,0 +1,5842 @@
+[
+  {
+    "course_id": 1,
+    "name": "Crane Field Golf Course",
+    "schedule_id": 1,
+    "booking_class": 11345,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 34
+  },
+  {
+    "course_id": 796,
+    "name": "Deer Run Golf Course (Duplicate)",
+    "schedule_id": 262,
+    "booking_class": 0,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 68,
+    "sample_price": 0
+  },
+  {
+    "course_id": 3742,
+    "name": "Laurel Hill Golf Course",
+    "schedule_id": 67,
+    "booking_class": 14847,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 28
+  },
+  {
+    "course_id": 3749,
+    "name": "Forest Hills Golf Course",
+    "schedule_id": 246,
+    "booking_class": 49374,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 58
+  },
+  {
+    "course_id": 6238,
+    "name": "Remuda Golf Course",
+    "schedule_id": 44,
+    "booking_class": 8993,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 38
+  },
+  {
+    "course_id": 10642,
+    "name": "Tahoe Paradise Golf Course",
+    "schedule_id": 270,
+    "booking_class": 0,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 61,
+    "sample_price": 0
+  },
+  {
+    "course_id": 11593,
+    "name": "Kiahuna Golf Club",
+    "schedule_id": 327,
+    "booking_class": 14506,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 43,
+    "sample_price": 163
+  },
+  {
+    "course_id": 12657,
+    "name": "Montpelier Golf Course",
+    "schedule_id": 978,
+    "booking_class": 14849,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 23.58
+  },
+  {
+    "course_id": 18653,
+    "name": "Golf Anytime",
+    "schedule_id": 28,
+    "booking_class": 0,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 18,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18698,
+    "name": "Tamarack Resort",
+    "schedule_id": 274,
+    "booking_class": 0,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 55,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18726,
+    "name": "Tapps Island Golf Course",
+    "schedule_id": 337,
+    "booking_class": 14080,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 32,
+    "sample_price": 41
+  },
+  {
+    "course_id": 18747,
+    "name": "Hermitage Golf Course",
+    "schedule_id": 356,
+    "booking_class": 156,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 45,
+    "sample_price": 81
+  },
+  {
+    "course_id": 18754,
+    "name": "San Clemente Municipal Golf Course",
+    "schedule_id": 413,
+    "booking_class": 5925,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 39
+  },
+  {
+    "course_id": 18755,
+    "name": "Pinecrest Country Club",
+    "schedule_id": 379,
+    "booking_class": 38,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 4,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18768,
+    "name": "The Falls Golf Club",
+    "schedule_id": 401,
+    "booking_class": 0,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 87,
+    "sample_price": 9
+  },
+  {
+    "course_id": 18778,
+    "name": "Shadow Hills Golf Club",
+    "schedule_id": 400,
+    "booking_class": 0,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 87,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18787,
+    "name": "Mountain Vista Golf Course",
+    "schedule_id": 412,
+    "booking_class": 4220,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 21,
+    "sample_price": 25
+  },
+  {
+    "course_id": 18809,
+    "name": "Hillandale Golf Course",
+    "schedule_id": 440,
+    "booking_class": 4255,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 29
+  },
+  {
+    "course_id": 18814,
+    "name": "Crosswoods Golf Course",
+    "schedule_id": 10421,
+    "booking_class": 48850,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 15,
+    "sample_price": 12.5
+  },
+  {
+    "course_id": 18840,
+    "name": "Chesapeake Bay Golf Course at North East",
+    "schedule_id": 474,
+    "booking_class": 152,
+    "state": "MD",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 65,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18853,
+    "name": "White Lake Country Club",
+    "schedule_id": 497,
+    "booking_class": 0,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 71,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18857,
+    "name": "Mistwood Golf Club",
+    "schedule_id": 500,
+    "booking_class": 368,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18877,
+    "name": "Tofield Golf Course",
+    "schedule_id": 526,
+    "booking_class": 5116,
+    "state": "AB",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 11,
+    "sample_price": 28
+  },
+  {
+    "course_id": 18882,
+    "name": "Colonial Ridge Golf",
+    "schedule_id": 571,
+    "booking_class": 0,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18894,
+    "name": "Branson Bay Golf Course",
+    "schedule_id": 579,
+    "booking_class": 0,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18903,
+    "name": "CANCeLLEDDominion Meadows Golf Club",
+    "schedule_id": 605,
+    "booking_class": 791,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18910,
+    "name": "Bandon Crossings Golf Course",
+    "schedule_id": 619,
+    "booking_class": 1260,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 70
+  },
+  {
+    "course_id": 18927,
+    "name": "High Cedars Golf Club",
+    "schedule_id": 639,
+    "booking_class": 5125,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 79,
+    "sample_price": 55
+  },
+  {
+    "course_id": 18943,
+    "name": "The Links at Cotton Valley (OLD)",
+    "schedule_id": 732,
+    "booking_class": 0,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 7.47
+  },
+  {
+    "course_id": 18974,
+    "name": "Moss Hill Golf Course",
+    "schedule_id": 709,
+    "booking_class": 475,
+    "state": "KY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 51,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18993,
+    "name": "The Woodlands Golf Club",
+    "schedule_id": 763,
+    "booking_class": 1364,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 34
+  },
+  {
+    "course_id": 18996,
+    "name": "Kebo Valley Golf Club",
+    "schedule_id": 11850,
+    "booking_class": 50794,
+    "state": "ME",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 4,
+    "sample_price": 60
+  },
+  {
+    "course_id": 19033,
+    "name": "National Golf Links",
+    "schedule_id": 822,
+    "booking_class": 277,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19047,
+    "name": "Gray Eagle Golf Club",
+    "schedule_id": 828,
+    "booking_class": 451,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 81,
+    "sample_price": 44
+  },
+  {
+    "course_id": 19058,
+    "name": "Wild Horse Golf Club (Not Active)",
+    "schedule_id": 838,
+    "booking_class": 0,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 49,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19059,
+    "name": "Charlevoix Golf Club (Old)",
+    "schedule_id": 854,
+    "booking_class": 0,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19079,
+    "name": "Lewiston Golf & Country Club (old)",
+    "schedule_id": 901,
+    "booking_class": 413,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 67,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19081,
+    "name": "Deercroft Golf Club",
+    "schedule_id": 910,
+    "booking_class": 621,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 58
+  },
+  {
+    "course_id": 19087,
+    "name": "Papio Greens Golf Center",
+    "schedule_id": 924,
+    "booking_class": 550,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 68,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19101,
+    "name": "Greenlea Golf Course",
+    "schedule_id": 976,
+    "booking_class": 48880,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 36,
+    "sample_price": 17
+  },
+  {
+    "course_id": 19103,
+    "name": "Menifee Lakes Country Club ",
+    "schedule_id": 968,
+    "booking_class": 13222,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 50,
+    "sample_price": 69
+  },
+  {
+    "course_id": 19129,
+    "name": "Salmon Run Golf Course",
+    "schedule_id": 1117,
+    "booking_class": 1918,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 35
+  },
+  {
+    "course_id": 19170,
+    "name": "Hartwell Golf Club",
+    "schedule_id": 1214,
+    "booking_class": 11942,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 40
+  },
+  {
+    "course_id": 19175,
+    "name": "Mesa Del Sol Golf Club",
+    "schedule_id": 1223,
+    "booking_class": 1165,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 37,
+    "sample_price": 75
+  },
+  {
+    "course_id": 19214,
+    "name": "TimberStone Golf Course",
+    "schedule_id": 1289,
+    "booking_class": 6506,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 49,
+    "sample_price": 58
+  },
+  {
+    "course_id": 19216,
+    "name": "Glen Brook Golf Club",
+    "schedule_id": 1290,
+    "booking_class": 0,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 93,
+    "sample_price": 48.7
+  },
+  {
+    "course_id": 19221,
+    "name": "The Chief Golf Course",
+    "schedule_id": 1731,
+    "booking_class": 0,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 25
+  },
+  {
+    "course_id": 19228,
+    "name": "Bridgton Highlands Country Club",
+    "schedule_id": 9112,
+    "booking_class": 50831,
+    "state": "ME",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 50
+  },
+  {
+    "course_id": 19269,
+    "name": "Gus Wortham Park Golf Course",
+    "schedule_id": 1369,
+    "booking_class": 3025,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 15,
+    "sample_price": 43
+  },
+  {
+    "course_id": 19287,
+    "name": "Black Swan Country Club",
+    "schedule_id": 1384,
+    "booking_class": 2543,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 86,
+    "sample_price": 75
+  },
+  {
+    "course_id": 19288,
+    "name": "Cape May National Golf Club",
+    "schedule_id": 1385,
+    "booking_class": 1031,
+    "state": "NJ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 60
+  },
+  {
+    "course_id": 19291,
+    "name": "Briggs Woods Golf Course",
+    "schedule_id": 12768,
+    "booking_class": 52324,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 7,
+    "sample_price": 40
+  },
+  {
+    "course_id": 19296,
+    "name": "Settlers Crossing Golf Course",
+    "schedule_id": 1396,
+    "booking_class": 5226,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 63,
+    "sample_price": 35
+  },
+  {
+    "course_id": 19300,
+    "name": "White Mountain Golf Course",
+    "schedule_id": 1407,
+    "booking_class": 50619,
+    "state": "WY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 93,
+    "sample_price": 39
+  },
+  {
+    "course_id": 19306,
+    "name": "Vail Golf Club",
+    "schedule_id": 1406,
+    "booking_class": 0,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 70,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19308,
+    "name": "Prairie du Chien Country Club",
+    "schedule_id": 1416,
+    "booking_class": 4811,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19321,
+    "name": "Blackhawk Golf Club",
+    "schedule_id": 1428,
+    "booking_class": 2478,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 7.48
+  },
+  {
+    "course_id": 19338,
+    "name": "Renwood Golf Course",
+    "schedule_id": 1456,
+    "booking_class": 0,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19349,
+    "name": "The Links Country Club",
+    "schedule_id": 1474,
+    "booking_class": 0,
+    "state": "NJ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 104,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19396,
+    "name": "The Links at Sleepy Ridge",
+    "schedule_id": 1726,
+    "booking_class": 3412,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 22
+  },
+  {
+    "course_id": 19401,
+    "name": "Westlake Golf Course",
+    "schedule_id": 1570,
+    "booking_class": 1018,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 28,
+    "sample_price": 51
+  },
+  {
+    "course_id": 19417,
+    "name": "Birdie Ranch At Silver Creek (AZ)",
+    "schedule_id": 1595,
+    "booking_class": 14439,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 64
+  },
+  {
+    "course_id": 19419,
+    "name": "Birdie Ranch At Silver Creek (AZ)",
+    "schedule_id": 1595,
+    "booking_class": 14439,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 64
+  },
+  {
+    "course_id": 19430,
+    "name": "Manitou Passage Golf Club",
+    "schedule_id": 1608,
+    "booking_class": 14870,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 70
+  },
+  {
+    "course_id": 19433,
+    "name": "The 500 Club",
+    "schedule_id": 1612,
+    "booking_class": 1097,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 25,
+    "sample_price": 119
+  },
+  {
+    "course_id": 19434,
+    "name": "Storm King Golf Club",
+    "schedule_id": 1614,
+    "booking_class": 1063,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19458,
+    "name": "The Champions Course at Weeks Park",
+    "schedule_id": 1669,
+    "booking_class": 14873,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 32
+  },
+  {
+    "course_id": 19461,
+    "name": "Menifee Lakes Country Club ",
+    "schedule_id": 968,
+    "booking_class": 13222,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 50,
+    "sample_price": 69
+  },
+  {
+    "course_id": 19468,
+    "name": "Locust Hills Golf Club",
+    "schedule_id": 1702,
+    "booking_class": 0,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 93,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19475,
+    "name": "Plentywood Golf Club",
+    "schedule_id": 1711,
+    "booking_class": 14875,
+    "state": "MT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 105,
+    "sample_price": 35
+  },
+  {
+    "course_id": 19483,
+    "name": "Glen Ivy Golf Club",
+    "schedule_id": 1727,
+    "booking_class": 6017,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 87,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19485,
+    "name": "St. Andrews Golf Club (Old)",
+    "schedule_id": 1733,
+    "booking_class": 9142,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 67,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19495,
+    "name": "Western Lakes Golf Club",
+    "schedule_id": 1744,
+    "booking_class": 1354,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 120,
+    "sample_price": 33
+  },
+  {
+    "course_id": 19522,
+    "name": "Legacy Hills",
+    "schedule_id": 1782,
+    "booking_class": 12619,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 39
+  },
+  {
+    "course_id": 19532,
+    "name": "Pine Dunes Resort",
+    "schedule_id": 1794,
+    "booking_class": 1258,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 68,
+    "sample_price": 119
+  },
+  {
+    "course_id": 19534,
+    "name": "Coyote Creek Golf Course",
+    "schedule_id": 1798,
+    "booking_class": 0,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 113,
+    "sample_price": 10
+  },
+  {
+    "course_id": 19538,
+    "name": "Purple Sage Golf Course (ID)",
+    "schedule_id": 1801,
+    "booking_class": 14951,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 37,
+    "sample_price": 25
+  },
+  {
+    "course_id": 19549,
+    "name": "Cedar Creek Golf Club",
+    "schedule_id": 1818,
+    "booking_class": 0,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 87,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19550,
+    "name": "Ivy Hill Golf Club",
+    "schedule_id": 1819,
+    "booking_class": 1461,
+    "state": "VA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 15
+  },
+  {
+    "course_id": 19562,
+    "name": "Cedar Valley Golf Course",
+    "schedule_id": 1836,
+    "booking_class": 1310,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 42
+  },
+  {
+    "course_id": 19574,
+    "name": "BVU Golf Course at Lake Creek",
+    "schedule_id": 1853,
+    "booking_class": 1455,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 38
+  },
+  {
+    "course_id": 19604,
+    "name": "Stone Ridge at Elliot Lake",
+    "schedule_id": 1918,
+    "booking_class": 1445,
+    "state": "ON",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 54
+  },
+  {
+    "course_id": 19620,
+    "name": "Soule Park Golf Course",
+    "schedule_id": 1945,
+    "booking_class": 4718,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 38,
+    "sample_price": 53
+  },
+  {
+    "course_id": 19621,
+    "name": "Heritage Links Golf Club",
+    "schedule_id": 1946,
+    "booking_class": 1551,
+    "state": "NJ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 92,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19625,
+    "name": "Demo 50",
+    "schedule_id": 1955,
+    "booking_class": 2924,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19642,
+    "name": "Sleepy Hollow Golf Club",
+    "schedule_id": 2025,
+    "booking_class": 3105,
+    "state": "WV",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 85,
+    "sample_price": 52
+  },
+  {
+    "course_id": 19651,
+    "name": "Lawrenceburg Golf & Country Club",
+    "schedule_id": 2074,
+    "booking_class": 0,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 98,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19661,
+    "name": "Go Golf, LLC",
+    "schedule_id": 2220,
+    "booking_class": 1703,
+    "state": "NJ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19670,
+    "name": "Cypress Links Golf Course",
+    "schedule_id": 2146,
+    "booking_class": 14988,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 19
+  },
+  {
+    "course_id": 19671,
+    "name": "Mangrove Bay Golf Course",
+    "schedule_id": 2149,
+    "booking_class": 12239,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 37.5
+  },
+  {
+    "course_id": 19672,
+    "name": "Twin Brooks Golf Course",
+    "schedule_id": 2148,
+    "booking_class": 14987,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 19
+  },
+  {
+    "course_id": 19680,
+    "name": "Cedar Ridge Golf Course",
+    "schedule_id": 2165,
+    "booking_class": 49361,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 19
+  },
+  {
+    "course_id": 19715,
+    "name": "Inshalla Country Club",
+    "schedule_id": 11698,
+    "booking_class": 50744,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 5,
+    "sample_price": 50
+  },
+  {
+    "course_id": 19716,
+    "name": "Gearhart Golf Links",
+    "schedule_id": 2252,
+    "booking_class": 3020,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 35,
+    "sample_price": 85
+  },
+  {
+    "course_id": 19722,
+    "name": "Coos Golf Club",
+    "schedule_id": 2275,
+    "booking_class": 2698,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 50
+  },
+  {
+    "course_id": 19727,
+    "name": "Kilmarlic Golf Club",
+    "schedule_id": 2312,
+    "booking_class": 2186,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 65
+  },
+  {
+    "course_id": 19730,
+    "name": "Peninsula Golf Course",
+    "schedule_id": 2314,
+    "booking_class": 50833,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 59,
+    "sample_price": 48
+  },
+  {
+    "course_id": 19757,
+    "name": "James Baird State Park",
+    "schedule_id": 2440,
+    "booking_class": 14755,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 67,
+    "sample_price": 40
+  },
+  {
+    "course_id": 19768,
+    "name": "Buzzcity",
+    "schedule_id": 2456,
+    "booking_class": 2723,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19804,
+    "name": "La Contenta Golf Course",
+    "schedule_id": 2508,
+    "booking_class": 0,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19813,
+    "name": "",
+    "schedule_id": 2528,
+    "booking_class": 2127,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19819,
+    "name": "Point Roberts Golf & Country Club",
+    "schedule_id": 2544,
+    "booking_class": 12310,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 35
+  },
+  {
+    "course_id": 19832,
+    "name": "Rolling Fields Golf Club (OLD)",
+    "schedule_id": 2586,
+    "booking_class": 0,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 96,
+    "sample_price": 5
+  },
+  {
+    "course_id": 19833,
+    "name": "Redwood Falls Golf Club",
+    "schedule_id": 2587,
+    "booking_class": 49444,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 69,
+    "sample_price": 35
+  },
+  {
+    "course_id": 19835,
+    "name": "Bulle Rock Golf Course",
+    "schedule_id": 2598,
+    "booking_class": 2557,
+    "state": "MD",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 1,
+    "sample_price": 75
+  },
+  {
+    "course_id": 19836,
+    "name": "Lake Osiris Country Club",
+    "schedule_id": 2599,
+    "booking_class": 0,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 98,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19837,
+    "name": "K's Creek Golf Club",
+    "schedule_id": 6423,
+    "booking_class": 11500,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 71,
+    "sample_price": 16
+  },
+  {
+    "course_id": 19841,
+    "name": "(old)Arrowhead Golf Club",
+    "schedule_id": 2615,
+    "booking_class": 0,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 94,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19844,
+    "name": "El Rio Golf Club",
+    "schedule_id": 2640,
+    "booking_class": 10344,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 106,
+    "sample_price": 55
+  },
+  {
+    "course_id": 19848,
+    "name": "Grand Ridge Country Club",
+    "schedule_id": 2648,
+    "booking_class": 14885,
+    "state": "LA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 25,
+    "sample_price": 70
+  },
+  {
+    "course_id": 19851,
+    "name": "Rooster Run Golf Club",
+    "schedule_id": 2677,
+    "booking_class": 2426,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 75
+  },
+  {
+    "course_id": 19864,
+    "name": "Golf Club at Eagle Pointe",
+    "schedule_id": 2732,
+    "booking_class": 8129,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 40
+  },
+  {
+    "course_id": 19869,
+    "name": "Olomana Golf Links",
+    "schedule_id": 2778,
+    "booking_class": 3864,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 40,
+    "sample_price": 105
+  },
+  {
+    "course_id": 19875,
+    "name": "Crystal Lake Golf Club",
+    "schedule_id": 2802,
+    "booking_class": 2491,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 76,
+    "sample_price": 10
+  },
+  {
+    "course_id": 19899,
+    "name": "Eagle Hills Golf Course",
+    "schedule_id": 2867,
+    "booking_class": 3100,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 38
+  },
+  {
+    "course_id": 19908,
+    "name": "Putting Edge - Corp",
+    "schedule_id": 2899,
+    "booking_class": 2714,
+    "state": null,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 179,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19909,
+    "name": "Putting Edge - Ottawa",
+    "schedule_id": 2900,
+    "booking_class": 2715,
+    "state": "ON",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 179,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19911,
+    "name": "Putting Edge - Vaughan",
+    "schedule_id": 2902,
+    "booking_class": 2718,
+    "state": "ON",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 149,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19912,
+    "name": "Putting Edge - Whitby",
+    "schedule_id": 2903,
+    "booking_class": 2717,
+    "state": null,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 179,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19913,
+    "name": "Putting Edge - Norridge",
+    "schedule_id": 2904,
+    "booking_class": 2721,
+    "state": null,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 139,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19915,
+    "name": "Putting Edge - Orlando",
+    "schedule_id": 2906,
+    "booking_class": 2722,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 167,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19916,
+    "name": "Sea Pines Golf Resort",
+    "schedule_id": 2911,
+    "booking_class": 14550,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 30
+  },
+  {
+    "course_id": 19946,
+    "name": "P.B. Dye Championship Indoor Golf ",
+    "schedule_id": 6266,
+    "booking_class": 10335,
+    "state": "MD",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 4,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19947,
+    "name": "American Lake Veterans Golf Course",
+    "schedule_id": 3042,
+    "booking_class": 3249,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 17,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19965,
+    "name": "Sahm Golf Course",
+    "schedule_id": 3101,
+    "booking_class": 2776,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 53,
+    "sample_price": 22
+  },
+  {
+    "course_id": 19966,
+    "name": "Blueberry Hill Golf Club",
+    "schedule_id": 3100,
+    "booking_class": 2759,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 97,
+    "sample_price": 20
+  },
+  {
+    "course_id": 19967,
+    "name": "Miami Shores Golf Course",
+    "schedule_id": 3091,
+    "booking_class": 4246,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 20,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19971,
+    "name": "Sunday River Country Club",
+    "schedule_id": 3229,
+    "booking_class": 3015,
+    "state": "ME",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 0
+  },
+  {
+    "course_id": 19972,
+    "name": "Stow Acres Country Club",
+    "schedule_id": 3226,
+    "booking_class": 2961,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 81,
+    "sample_price": 59
+  },
+  {
+    "course_id": 19990,
+    "name": "King's Grant Golf & Country Club",
+    "schedule_id": 3177,
+    "booking_class": 0,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 61,
+    "sample_price": 30
+  },
+  {
+    "course_id": 19991,
+    "name": "Madrona Links Golf Course",
+    "schedule_id": 3192,
+    "booking_class": 6270,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 42
+  },
+  {
+    "course_id": 20002,
+    "name": "Wolf Hollow Golf Club",
+    "schedule_id": 3206,
+    "booking_class": 48601,
+    "state": "MS",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 51,
+    "sample_price": 30
+  },
+  {
+    "course_id": 20014,
+    "name": "POS Accounting 12 - Demo Delete",
+    "schedule_id": 3223,
+    "booking_class": 0,
+    "state": null,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 112,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20024,
+    "name": "Whitetail Golf Resort",
+    "schedule_id": 3251,
+    "booking_class": 2862,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20032,
+    "name": "Arrowood Golf Course",
+    "schedule_id": 3276,
+    "booking_class": 3459,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 32,
+    "sample_price": 120
+  },
+  {
+    "course_id": 20037,
+    "name": "Simulator Demo Account",
+    "schedule_id": 7488,
+    "booking_class": 13551,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 17,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20041,
+    "name": "Wandering Creek Golf Course",
+    "schedule_id": 6327,
+    "booking_class": 7340,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 10,
+    "sample_price": 37
+  },
+  {
+    "course_id": 20063,
+    "name": "Eagle Springs Golf and Recreation Center",
+    "schedule_id": 3362,
+    "booking_class": 13639,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 35,
+    "sample_price": 63
+  },
+  {
+    "course_id": 20092,
+    "name": "Blythe Golf Course",
+    "schedule_id": 3575,
+    "booking_class": 14833,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 37.47
+  },
+  {
+    "course_id": 20096,
+    "name": "Mile Square Golf Course",
+    "schedule_id": 3759,
+    "booking_class": 11094,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 26,
+    "sample_price": 73
+  },
+  {
+    "course_id": 20101,
+    "name": "River Ridge Golf Club",
+    "schedule_id": 3588,
+    "booking_class": 3142,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 62,
+    "sample_price": 50
+  },
+  {
+    "course_id": 20103,
+    "name": "Brackenridge Park Golf Course",
+    "schedule_id": 3564,
+    "booking_class": 3272,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 68
+  },
+  {
+    "course_id": 20104,
+    "name": "Brackenridge Park Golf Course",
+    "schedule_id": 3564,
+    "booking_class": 3272,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 68
+  },
+  {
+    "course_id": 20105,
+    "name": "Brackenridge Park Golf Course",
+    "schedule_id": 3564,
+    "booking_class": 3272,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 68
+  },
+  {
+    "course_id": 20106,
+    "name": "Brackenridge Park Golf Course",
+    "schedule_id": 3564,
+    "booking_class": 3272,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 68
+  },
+  {
+    "course_id": 20107,
+    "name": "Brackenridge Park Golf Course",
+    "schedule_id": 3564,
+    "booking_class": 3272,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 68
+  },
+  {
+    "course_id": 20108,
+    "name": "Brackenridge Park Golf Course",
+    "schedule_id": 3564,
+    "booking_class": 3272,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 68
+  },
+  {
+    "course_id": 20109,
+    "name": "Brackenridge Park Golf Course",
+    "schedule_id": 3564,
+    "booking_class": 3272,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 68
+  },
+  {
+    "course_id": 20110,
+    "name": "Brackenridge Park Golf Course",
+    "schedule_id": 3564,
+    "booking_class": 3272,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 68
+  },
+  {
+    "course_id": 20120,
+    "name": "Abacoa Golf Club",
+    "schedule_id": 3710,
+    "booking_class": 3367,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 100
+  },
+  {
+    "course_id": 20134,
+    "name": "Lake Norman Yacht Club",
+    "schedule_id": 3687,
+    "booking_class": 3198,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 1,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20135,
+    "name": "Las Vegas National Golf Club",
+    "schedule_id": 3692,
+    "booking_class": 3425,
+    "state": "NV",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 38,
+    "sample_price": 179
+  },
+  {
+    "course_id": 20139,
+    "name": "Saint Joseph Bay Golf Club ",
+    "schedule_id": 3699,
+    "booking_class": 49272,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 31,
+    "sample_price": 28.03
+  },
+  {
+    "course_id": 20144,
+    "name": "Missing Links Indoor Golf",
+    "schedule_id": 3803,
+    "booking_class": 3417,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20183,
+    "name": "New England Patriot National Golf Club",
+    "schedule_id": 6409,
+    "booking_class": 7499,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 82,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20185,
+    "name": "Brookside Golf Course",
+    "schedule_id": 3948,
+    "booking_class": 4944,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 71,
+    "sample_price": 25
+  },
+  {
+    "course_id": 20188,
+    "name": "The Links at Stono Ferry",
+    "schedule_id": 3903,
+    "booking_class": 3511,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 35,
+    "sample_price": 145
+  },
+  {
+    "course_id": 20192,
+    "name": "Blackhawk Golf Club (TX)",
+    "schedule_id": 3922,
+    "booking_class": 0,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 80,
+    "sample_price": 56
+  },
+  {
+    "course_id": 20219,
+    "name": "Cherokee Valley Golf Club",
+    "schedule_id": 4014,
+    "booking_class": 5833,
+    "state": "MS",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 63,
+    "sample_price": 65
+  },
+  {
+    "course_id": 20220,
+    "name": "Athens Country Club",
+    "schedule_id": 4210,
+    "booking_class": 9711,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 65,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20224,
+    "name": "Braedemo Test",
+    "schedule_id": 7515,
+    "booking_class": 12685,
+    "state": "ND",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 9
+  },
+  {
+    "course_id": 20245,
+    "name": "Carriage Greens Country Club",
+    "schedule_id": 4156,
+    "booking_class": 4115,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 96,
+    "sample_price": 80
+  },
+  {
+    "course_id": 20255,
+    "name": "Braedemo Test",
+    "schedule_id": 7515,
+    "booking_class": 12685,
+    "state": "ND",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 9
+  },
+  {
+    "course_id": 20258,
+    "name": "Wawenock Golf Club",
+    "schedule_id": 4129,
+    "booking_class": 5282,
+    "state": "ME",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 45
+  },
+  {
+    "course_id": 20263,
+    "name": "[Demo] Goat Golf Club",
+    "schedule_id": 5457,
+    "booking_class": 51,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 2
+  },
+  {
+    "course_id": 20266,
+    "name": "Copper Rock Golf Course",
+    "schedule_id": 4154,
+    "booking_class": 6142,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 23,
+    "sample_price": 155
+  },
+  {
+    "course_id": 20267,
+    "name": "Lake Forest Golf Club",
+    "schedule_id": 4159,
+    "booking_class": 4089,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 40
+  },
+  {
+    "course_id": 20291,
+    "name": "Homestead Golf Club",
+    "schedule_id": 4315,
+    "booking_class": 4641,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 75,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20298,
+    "name": "Bear Trace at Tims Ford",
+    "schedule_id": 4219,
+    "booking_class": 3790,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 40
+  },
+  {
+    "course_id": 20299,
+    "name": "Bear Trace at Harrison Bay",
+    "schedule_id": 4220,
+    "booking_class": 14055,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 48
+  },
+  {
+    "course_id": 20306,
+    "name": "Monarch Bay Golf Club",
+    "schedule_id": 4334,
+    "booking_class": 3770,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 50,
+    "sample_price": 18
+  },
+  {
+    "course_id": 20308,
+    "name": "Schifferdecker Golf Course",
+    "schedule_id": 4245,
+    "booking_class": 4263,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 36,
+    "sample_price": 25
+  },
+  {
+    "course_id": 20309,
+    "name": "Bear Trace Cumberland Mountain",
+    "schedule_id": 4230,
+    "booking_class": 6155,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 29
+  },
+  {
+    "course_id": 20312,
+    "name": "Bunker Hills Simulator",
+    "schedule_id": 4237,
+    "booking_class": 13125,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 7,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20322,
+    "name": "Diamond Bar Golf Course",
+    "schedule_id": 4479,
+    "booking_class": 3968,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 16,
+    "sample_price": 30
+  },
+  {
+    "course_id": 20323,
+    "name": "Knollwood Country Club",
+    "schedule_id": 4513,
+    "booking_class": 4002,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 16,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20326,
+    "name": "Mountain Meadows Golf Course",
+    "schedule_id": 4456,
+    "booking_class": 3952,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 11,
+    "sample_price": 23
+  },
+  {
+    "course_id": 20328,
+    "name": "Whittier Narrows Golf Course",
+    "schedule_id": 4473,
+    "booking_class": 3962,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 82,
+    "sample_price": 36.25
+  },
+  {
+    "course_id": 20329,
+    "name": "Chester Washington Golf Club",
+    "schedule_id": 4512,
+    "booking_class": 3997,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 83,
+    "sample_price": 29
+  },
+  {
+    "course_id": 20330,
+    "name": "Los Verdes Golf Course",
+    "schedule_id": 4503,
+    "booking_class": 3981,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 13,
+    "sample_price": 20
+  },
+  {
+    "course_id": 20335,
+    "name": "Muskego Lakes Country Club",
+    "schedule_id": 4274,
+    "booking_class": 4540,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 24
+  },
+  {
+    "course_id": 20341,
+    "name": "Clearview Park Golf Course",
+    "schedule_id": 4566,
+    "booking_class": 6233,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 16,
+    "sample_price": 28
+  },
+  {
+    "course_id": 20342,
+    "name": "Pelham Bay & Split Rock",
+    "schedule_id": 4570,
+    "booking_class": 4043,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 62
+  },
+  {
+    "course_id": 20343,
+    "name": "Dyker Beach Golf Course",
+    "schedule_id": 4582,
+    "booking_class": 6237,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 12,
+    "sample_price": 25
+  },
+  {
+    "course_id": 20360,
+    "name": "Terrace Hills Golf Course",
+    "schedule_id": 4405,
+    "booking_class": 4224,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 28
+  },
+  {
+    "course_id": 20383,
+    "name": "Fall Creek Falls Golf Course",
+    "schedule_id": 4449,
+    "booking_class": 6097,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 11,
+    "sample_price": 12.5
+  },
+  {
+    "course_id": 20396,
+    "name": "Eagle Knoll Golf Club",
+    "schedule_id": 4588,
+    "booking_class": 51015,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 26,
+    "sample_price": 49.07
+  },
+  {
+    "course_id": 20466,
+    "name": "Eagle Knoll Golf Club",
+    "schedule_id": 4588,
+    "booking_class": 51015,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 26,
+    "sample_price": 49.07
+  },
+  {
+    "course_id": 20467,
+    "name": "Eagle Knoll Golf Club",
+    "schedule_id": 4588,
+    "booking_class": 51015,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 26,
+    "sample_price": 49.07
+  },
+  {
+    "course_id": 20468,
+    "name": "Eagle Knoll Golf Club",
+    "schedule_id": 4588,
+    "booking_class": 51015,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 26,
+    "sample_price": 49.07
+  },
+  {
+    "course_id": 20471,
+    "name": "Hamilton Mill Country Club",
+    "schedule_id": 4639,
+    "booking_class": 9303,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 25
+  },
+  {
+    "course_id": 20480,
+    "name": "Schenectady Municipal Golf Course",
+    "schedule_id": 4899,
+    "booking_class": 8737,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 76,
+    "sample_price": 41
+  },
+  {
+    "course_id": 20484,
+    "name": "Towa Golf Resort",
+    "schedule_id": 4776,
+    "booking_class": 5107,
+    "state": "NM",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 18,
+    "sample_price": 46
+  },
+  {
+    "course_id": 20493,
+    "name": "Hillcrest Country Club",
+    "schedule_id": 4893,
+    "booking_class": 4592,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 64,
+    "sample_price": 55
+  },
+  {
+    "course_id": 20494,
+    "name": "MAPLE HILL GOLF",
+    "schedule_id": 4734,
+    "booking_class": 0,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 104,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20495,
+    "name": "Maple Hill Golf",
+    "schedule_id": 4732,
+    "booking_class": 0,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20554,
+    "name": "McCanless Golf Club",
+    "schedule_id": 4834,
+    "booking_class": 5193,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 44,
+    "sample_price": 23
+  },
+  {
+    "course_id": 20575,
+    "name": "Falcon Crest Golf Club",
+    "schedule_id": 4939,
+    "booking_class": 5335,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 47,
+    "sample_price": 65
+  },
+  {
+    "course_id": 20579,
+    "name": "Oakbrook Golf Club (WA)",
+    "schedule_id": 4985,
+    "booking_class": 5491,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 28,
+    "sample_price": 49
+  },
+  {
+    "course_id": 20599,
+    "name": "The Golf Club at Camelot",
+    "schedule_id": 5149,
+    "booking_class": 5468,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 49,
+    "sample_price": 28
+  },
+  {
+    "course_id": 20661,
+    "name": "Fairways of Canton",
+    "schedule_id": 5334,
+    "booking_class": 5793,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 26,
+    "sample_price": 80
+  },
+  {
+    "course_id": 20662,
+    "name": "Rock Hill Golf & Country Club",
+    "schedule_id": 5270,
+    "booking_class": 5743,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 59,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20664,
+    "name": "Mainlands Golf Course",
+    "schedule_id": 5278,
+    "booking_class": 5784,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 84,
+    "sample_price": 500
+  },
+  {
+    "course_id": 20665,
+    "name": "Divots Golf Walla Walla",
+    "schedule_id": 5282,
+    "booking_class": 0,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 25,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20671,
+    "name": "The Oaks Golf Club",
+    "schedule_id": 5329,
+    "booking_class": 6277,
+    "state": "MS",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 89
+  },
+  {
+    "course_id": 20704,
+    "name": "The Eagles Golf Club",
+    "schedule_id": 5472,
+    "booking_class": 49521,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 84,
+    "sample_price": 89
+  },
+  {
+    "course_id": 20705,
+    "name": "Coldwater Golf Club (AZ)",
+    "schedule_id": 5483,
+    "booking_class": 6355,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 63,
+    "sample_price": 125
+  },
+  {
+    "course_id": 20711,
+    "name": "Rouge Park Golf Course",
+    "schedule_id": 5543,
+    "booking_class": 6333,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 100,
+    "sample_price": 36
+  },
+  {
+    "course_id": 20715,
+    "name": "Butterfield Trail Golf Club",
+    "schedule_id": 5496,
+    "booking_class": 6076,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 71,
+    "sample_price": 49.95
+  },
+  {
+    "course_id": 20716,
+    "name": "St. James Bay Golf Club",
+    "schedule_id": 5520,
+    "booking_class": 6152,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 55
+  },
+  {
+    "course_id": 20723,
+    "name": "Pebble Creek Golf Club",
+    "schedule_id": 5533,
+    "booking_class": 6257,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 88,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20729,
+    "name": "LOZ Golf Lounge",
+    "schedule_id": 5559,
+    "booking_class": 11799,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20737,
+    "name": "Deer Run Golf Club (TX)",
+    "schedule_id": 5584,
+    "booking_class": 9197,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 48
+  },
+  {
+    "course_id": 20739,
+    "name": "Wanaki Golf Course",
+    "schedule_id": 12460,
+    "booking_class": 0,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 43,
+    "sample_price": 15
+  },
+  {
+    "course_id": 20742,
+    "name": "Desert Lakes Golf Course",
+    "schedule_id": 5618,
+    "booking_class": 6364,
+    "state": "NM",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 19,
+    "sample_price": 26
+  },
+  {
+    "course_id": 20837,
+    "name": "Swing 365 Indoor Golf Lounge",
+    "schedule_id": 5780,
+    "booking_class": 6335,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 9,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20840,
+    "name": "Kettle Brook Golf Club",
+    "schedule_id": 5788,
+    "booking_class": 7361,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 84,
+    "sample_price": 85
+  },
+  {
+    "course_id": 20851,
+    "name": "Airway Hills Golf Center SIM",
+    "schedule_id": 5884,
+    "booking_class": 6436,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 10,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20857,
+    "name": "National Golf Club of Louisiana",
+    "schedule_id": 5931,
+    "booking_class": 6507,
+    "state": "LA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 65.01
+  },
+  {
+    "course_id": 20873,
+    "name": "Houston Oaks Golf Course",
+    "schedule_id": 5953,
+    "booking_class": 7179,
+    "state": "KY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 50
+  },
+  {
+    "course_id": 20876,
+    "name": "Portland Golf Course",
+    "schedule_id": 6158,
+    "booking_class": 7233,
+    "state": "CT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 44,
+    "sample_price": 35
+  },
+  {
+    "course_id": 20878,
+    "name": "Lake Powell National Golf Course",
+    "schedule_id": 5966,
+    "booking_class": 14795,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 6,
+    "sample_price": 69
+  },
+  {
+    "course_id": 20879,
+    "name": "Lakeview Golf Course (ID)",
+    "schedule_id": 5971,
+    "booking_class": 6524,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 32,
+    "sample_price": 40
+  },
+  {
+    "course_id": 20885,
+    "name": "Bardstown Country Club",
+    "schedule_id": 6130,
+    "booking_class": 9139,
+    "state": "KY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 63,
+    "sample_price": 30
+  },
+  {
+    "course_id": 20887,
+    "name": "Hidden Creek Golf Course",
+    "schedule_id": 6097,
+    "booking_class": 7204,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 56
+  },
+  {
+    "course_id": 20893,
+    "name": "Pickering Valley Golf Club",
+    "schedule_id": 6182,
+    "booking_class": 8293,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 52
+  },
+  {
+    "course_id": 20903,
+    "name": "Phoenix Finix Test",
+    "schedule_id": 6149,
+    "booking_class": 13246,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 45,
+    "sample_price": 60
+  },
+  {
+    "course_id": 20918,
+    "name": "Wildwood Golf Course (OR)",
+    "schedule_id": 6203,
+    "booking_class": 7562,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 53,
+    "sample_price": 46
+  },
+  {
+    "course_id": 20922,
+    "name": "LaFortune Park Golf Course",
+    "schedule_id": 6194,
+    "booking_class": 7762,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 43,
+    "sample_price": 33
+  },
+  {
+    "course_id": 20923,
+    "name": "South Lakes Golf Course",
+    "schedule_id": 6195,
+    "booking_class": 7780,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 33
+  },
+  {
+    "course_id": 20929,
+    "name": "Hillcrest Golf Club Simulator",
+    "schedule_id": 11794,
+    "booking_class": 50900,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 17,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20957,
+    "name": "Newport Golf Club",
+    "schedule_id": 10334,
+    "booking_class": 14066,
+    "state": "NH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 21,
+    "sample_price": 50
+  },
+  {
+    "course_id": 20964,
+    "name": "Meadowbrook Golf Club",
+    "schedule_id": 6343,
+    "booking_class": 7650,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 49,
+    "sample_price": 44
+  },
+  {
+    "course_id": 20968,
+    "name": "Community First Champion Center",
+    "schedule_id": 6336,
+    "booking_class": 7403,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 26,
+    "sample_price": 0
+  },
+  {
+    "course_id": 20982,
+    "name": "The Falcon Golf Course",
+    "schedule_id": 6368,
+    "booking_class": 8933,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 20
+  },
+  {
+    "course_id": 20983,
+    "name": "The Carolina Country Club",
+    "schedule_id": 6370,
+    "booking_class": 14906,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 84
+  },
+  {
+    "course_id": 20984,
+    "name": "Heron Lakes Country Club",
+    "schedule_id": 6377,
+    "booking_class": 7902,
+    "state": "AL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 55,
+    "sample_price": 65
+  },
+  {
+    "course_id": 21011,
+    "name": "foreUP Office Simulator",
+    "schedule_id": 6447,
+    "booking_class": 0,
+    "state": null,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 40,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21012,
+    "name": "Stillwater Valley Golf Club",
+    "schedule_id": 6448,
+    "booking_class": 7865,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 96,
+    "sample_price": 28
+  },
+  {
+    "course_id": 21014,
+    "name": "Big River Golf Course",
+    "schedule_id": 12010,
+    "booking_class": 51038,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 33.75
+  },
+  {
+    "course_id": 21018,
+    "name": "The Luxury Box LLC",
+    "schedule_id": 6477,
+    "booking_class": 9969,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 20,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21019,
+    "name": "Bayonet at Puppy Creek",
+    "schedule_id": 6482,
+    "booking_class": 7908,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 60.42
+  },
+  {
+    "course_id": 21024,
+    "name": "Raspberry Falls Golf & Hunt Club",
+    "schedule_id": 6644,
+    "booking_class": 8099,
+    "state": "VA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 61,
+    "sample_price": 98
+  },
+  {
+    "course_id": 21025,
+    "name": "Augustine Golf Club",
+    "schedule_id": 6845,
+    "booking_class": 8316,
+    "state": "VA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 65
+  },
+  {
+    "course_id": 21041,
+    "name": "Bull Run Golf Club",
+    "schedule_id": 6650,
+    "booking_class": 8028,
+    "state": "VA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 89
+  },
+  {
+    "course_id": 21044,
+    "name": "The Country Club of Arkansas",
+    "schedule_id": 6608,
+    "booking_class": 8112,
+    "state": "AR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 54
+  },
+  {
+    "course_id": 21062,
+    "name": "Teton Reserve",
+    "schedule_id": 8363,
+    "booking_class": 13111,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 50
+  },
+  {
+    "course_id": 21077,
+    "name": "Divots Golf - Moses Lake",
+    "schedule_id": 6760,
+    "booking_class": 0,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 22,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21086,
+    "name": "Royal Lakes Country Club",
+    "schedule_id": 6800,
+    "booking_class": 8466,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 85
+  },
+  {
+    "course_id": 21089,
+    "name": "Sagamore Spring Golf Club",
+    "schedule_id": 6834,
+    "booking_class": 51702,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 119,
+    "sample_price": 67
+  },
+  {
+    "course_id": 21094,
+    "name": "Great Cove Golf Club",
+    "schedule_id": 6933,
+    "booking_class": 8380,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 53,
+    "sample_price": 25
+  },
+  {
+    "course_id": 21100,
+    "name": "Quail Creek Golf Club",
+    "schedule_id": 6969,
+    "booking_class": 8561,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 40,
+    "sample_price": 34
+  },
+  {
+    "course_id": 21106,
+    "name": "Reedy Creek Golf Course",
+    "schedule_id": 6955,
+    "booking_class": 8572,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 79,
+    "sample_price": 70
+  },
+  {
+    "course_id": 21124,
+    "name": "ONEONTA COUNTRY CLUB",
+    "schedule_id": 7005,
+    "booking_class": 8615,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 41,
+    "sample_price": 60
+  },
+  {
+    "course_id": 21134,
+    "name": "Dogwood Hills Golf Resort & Gardens",
+    "schedule_id": 7021,
+    "booking_class": 8432,
+    "state": "AL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 45
+  },
+  {
+    "course_id": 21136,
+    "name": "Elmwood Country Club",
+    "schedule_id": 10980,
+    "booking_class": 49110,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 35
+  },
+  {
+    "course_id": 21143,
+    "name": "Midland Golf HQ",
+    "schedule_id": 7167,
+    "booking_class": 0,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 11,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21163,
+    "name": "Melrose Country Club",
+    "schedule_id": 7147,
+    "booking_class": 8584,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 84,
+    "sample_price": 39
+  },
+  {
+    "course_id": 21187,
+    "name": "Shamrock Heights Golf & Supper Club",
+    "schedule_id": 7230,
+    "booking_class": 9033,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 80,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21188,
+    "name": "Cherokee Hills Golf Club",
+    "schedule_id": 7193,
+    "booking_class": 9501,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 31,
+    "sample_price": 40
+  },
+  {
+    "course_id": 21198,
+    "name": "Oak Knoll Country Club",
+    "schedule_id": 7226,
+    "booking_class": 8976,
+    "state": "LA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 79
+  },
+  {
+    "course_id": 21207,
+    "name": "Red Bridge Golf Club",
+    "schedule_id": 7256,
+    "booking_class": 9187,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 9,
+    "sample_price": 64
+  },
+  {
+    "course_id": 21208,
+    "name": "[Demo] QA TriPOS ",
+    "schedule_id": 7261,
+    "booking_class": 8952,
+    "state": null,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 1.69
+  },
+  {
+    "course_id": 21220,
+    "name": "Golf Cove",
+    "schedule_id": 7266,
+    "booking_class": 9267,
+    "state": "CT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 65
+  },
+  {
+    "course_id": 21223,
+    "name": "Cherokee Nation Demo",
+    "schedule_id": 7279,
+    "booking_class": 9102,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 60
+  },
+  {
+    "course_id": 21232,
+    "name": "Buffalo Rock Golf & Event Center",
+    "schedule_id": 7525,
+    "booking_class": 9498,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 36,
+    "sample_price": 31
+  },
+  {
+    "course_id": 21237,
+    "name": "laurademo",
+    "schedule_id": 7350,
+    "booking_class": 9176,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 44,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21238,
+    "name": "Clark County Country Club",
+    "schedule_id": 9890,
+    "booking_class": 13211,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 36
+  },
+  {
+    "course_id": 21239,
+    "name": "Blake View Simulator",
+    "schedule_id": 7347,
+    "booking_class": 10192,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21246,
+    "name": "Game Time Indoor Golf",
+    "schedule_id": 7410,
+    "booking_class": 9228,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 143,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21254,
+    "name": "Woussickett Golf Course, Inc.",
+    "schedule_id": 7420,
+    "booking_class": 9370,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 43
+  },
+  {
+    "course_id": 21261,
+    "name": "Southwinds Golf Course",
+    "schedule_id": 7476,
+    "booking_class": 94,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 21,
+    "sample_price": 28.04
+  },
+  {
+    "course_id": 21262,
+    "name": "Osprey Point Golf Course",
+    "schedule_id": 7481,
+    "booking_class": 94,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 19,
+    "sample_price": 50.47
+  },
+  {
+    "course_id": 21263,
+    "name": "Okeeheelee Golf Course",
+    "schedule_id": 7480,
+    "booking_class": 94,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 45.69
+  },
+  {
+    "course_id": 21265,
+    "name": "Park Ridge Golf Course",
+    "schedule_id": 7483,
+    "booking_class": 94,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 15,
+    "sample_price": 76.5
+  },
+  {
+    "course_id": 21267,
+    "name": "Twisted Oaks Golf Club",
+    "schedule_id": 7545,
+    "booking_class": 9564,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 63,
+    "sample_price": 50
+  },
+  {
+    "course_id": 21271,
+    "name": "Simi Hills Golf Course",
+    "schedule_id": 7461,
+    "booking_class": 9436,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 51,
+    "sample_price": 56
+  },
+  {
+    "course_id": 21380,
+    "name": "Sim Golf",
+    "schedule_id": 7689,
+    "booking_class": 10393,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21381,
+    "name": "Tee Box Virtual Golf",
+    "schedule_id": 7528,
+    "booking_class": 9738,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 10,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21388,
+    "name": "The Club at Brookstone",
+    "schedule_id": 7516,
+    "booking_class": 9507,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 27
+  },
+  {
+    "course_id": 21392,
+    "name": "Columbus Country Club",
+    "schedule_id": 7510,
+    "booking_class": 9513,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 43,
+    "sample_price": 26.5
+  },
+  {
+    "course_id": 21394,
+    "name": "Crystal Highlands Golf Course",
+    "schedule_id": 7642,
+    "booking_class": 9598,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 45,
+    "sample_price": 47.27
+  },
+  {
+    "course_id": 21403,
+    "name": "Golf Island - Coeur d' Alene",
+    "schedule_id": 7588,
+    "booking_class": 9568,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 20,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21407,
+    "name": "The Windsor at Walhalla ",
+    "schedule_id": 8143,
+    "booking_class": 12581,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 120,
+    "sample_price": 45
+  },
+  {
+    "course_id": 21412,
+    "name": "Divots Golf Richland",
+    "schedule_id": 7651,
+    "booking_class": 0,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 29,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21413,
+    "name": "Divots Golf Lewiston",
+    "schedule_id": 7731,
+    "booking_class": 0,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 28,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21419,
+    "name": "The Village Golf Club",
+    "schedule_id": 7648,
+    "booking_class": 9638,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 13,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21420,
+    "name": "Allegheny Hills Golf Course",
+    "schedule_id": 7716,
+    "booking_class": 9926,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 28
+  },
+  {
+    "course_id": 21429,
+    "name": "Port Townsend Golf",
+    "schedule_id": 7705,
+    "booking_class": 9720,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21436,
+    "name": "Divots Golf Anchorage",
+    "schedule_id": 7735,
+    "booking_class": 0,
+    "state": "AK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21442,
+    "name": "Boca Greens Country Club",
+    "schedule_id": 7765,
+    "booking_class": 10047,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 84,
+    "sample_price": 42.06
+  },
+  {
+    "course_id": 21451,
+    "name": "Oaksridge Golf Course",
+    "schedule_id": 7906,
+    "booking_class": 10574,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 25
+  },
+  {
+    "course_id": 21455,
+    "name": "Scothurst Golf Course",
+    "schedule_id": 7797,
+    "booking_class": 9933,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 96,
+    "sample_price": 38
+  },
+  {
+    "course_id": 21460,
+    "name": "Northdale Golf & Tennis Club",
+    "schedule_id": 7799,
+    "booking_class": 9850,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 59,
+    "sample_price": 42
+  },
+  {
+    "course_id": 21461,
+    "name": "World of Golf",
+    "schedule_id": 7810,
+    "booking_class": 10118,
+    "state": "KY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 45,
+    "sample_price": 30
+  },
+  {
+    "course_id": 21469,
+    "name": "Riverside Golf Course (Austin)",
+    "schedule_id": 7880,
+    "booking_class": 9963,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 36,
+    "sample_price": 52
+  },
+  {
+    "course_id": 21480,
+    "name": "Linfield National Golf Club",
+    "schedule_id": 9066,
+    "booking_class": 11809,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 60
+  },
+  {
+    "course_id": 21484,
+    "name": "Sugar Maple Golf Club",
+    "schedule_id": 8054,
+    "booking_class": 10218,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 50
+  },
+  {
+    "course_id": 21488,
+    "name": "Orange Tree Golf Resort",
+    "schedule_id": 7972,
+    "booking_class": 0,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 260
+  },
+  {
+    "course_id": 21502,
+    "name": "Fore Stagione Golf Simulator",
+    "schedule_id": 8042,
+    "booking_class": 10162,
+    "state": "ON",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21509,
+    "name": "Georgia Indoor Swing - Demo",
+    "schedule_id": 8087,
+    "booking_class": 11160,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 12,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21511,
+    "name": "Homestead Golf Course",
+    "schedule_id": 8091,
+    "booking_class": 12641,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 25
+  },
+  {
+    "course_id": 21538,
+    "name": "The Links at Gettysburg",
+    "schedule_id": 8239,
+    "booking_class": 10557,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 35
+  },
+  {
+    "course_id": 21540,
+    "name": "Oak Crest Golf Course",
+    "schedule_id": 8159,
+    "booking_class": 10470,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 80,
+    "sample_price": 49
+  },
+  {
+    "course_id": 21552,
+    "name": "Jackson Valley Golf Course",
+    "schedule_id": 8346,
+    "booking_class": 10871,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 40
+  },
+  {
+    "course_id": 21561,
+    "name": "Legend Trail Golf Club",
+    "schedule_id": 8260,
+    "booking_class": 10566,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 44,
+    "sample_price": 260
+  },
+  {
+    "course_id": 21566,
+    "name": "Fairway Village Golf Course",
+    "schedule_id": 8245,
+    "booking_class": 10564,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 17
+  },
+  {
+    "course_id": 21567,
+    "name": "Rancho Del Sol Golf Club",
+    "schedule_id": 8261,
+    "booking_class": 10544,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 95
+  },
+  {
+    "course_id": 21573,
+    "name": "The Golf Club at Yankee Trace",
+    "schedule_id": 8439,
+    "booking_class": 12805,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 109,
+    "sample_price": 42
+  },
+  {
+    "course_id": 21575,
+    "name": "Sports Box Aiea",
+    "schedule_id": 8290,
+    "booking_class": 10480,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21595,
+    "name": "Dix Hills Golf Course",
+    "schedule_id": 8315,
+    "booking_class": 10925,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 20
+  },
+  {
+    "course_id": 21598,
+    "name": "Tournament Club of Iowa - Simulator",
+    "schedule_id": 8317,
+    "booking_class": 10510,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 5,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21599,
+    "name": "Amana Colonies - Simulator",
+    "schedule_id": 8319,
+    "booking_class": 10511,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21600,
+    "name": "Sleepy Hollow",
+    "schedule_id": 8382,
+    "booking_class": 10720,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 63,
+    "sample_price": 26
+  },
+  {
+    "course_id": 21609,
+    "name": "Meadowlake Club",
+    "schedule_id": 8341,
+    "booking_class": 10655,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 94,
+    "sample_price": 18
+  },
+  {
+    "course_id": 21622,
+    "name": "Mission Hills Golf Course",
+    "schedule_id": 8372,
+    "booking_class": 10881,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 29
+  },
+  {
+    "course_id": 21628,
+    "name": "Bar Run Golf",
+    "schedule_id": 8389,
+    "booking_class": 10860,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 45
+  },
+  {
+    "course_id": 21649,
+    "name": "Sunset Hills Golf Course",
+    "schedule_id": 8448,
+    "booking_class": 11012,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 75,
+    "sample_price": 24
+  },
+  {
+    "course_id": 21660,
+    "name": "Saddle Back Ridge Golf Course",
+    "schedule_id": 8497,
+    "booking_class": 11266,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 36
+  },
+  {
+    "course_id": 21669,
+    "name": "King Ranch",
+    "schedule_id": 8515,
+    "booking_class": 11005,
+    "state": "MT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 86,
+    "sample_price": 35
+  },
+  {
+    "course_id": 21690,
+    "name": "Kimball Creek Simulator",
+    "schedule_id": 8601,
+    "booking_class": 12688,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 45
+  },
+  {
+    "course_id": 21700,
+    "name": "Granite Springs Golf Club",
+    "schedule_id": 8682,
+    "booking_class": 11008,
+    "state": "NS",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 58,
+    "sample_price": 55
+  },
+  {
+    "course_id": 21704,
+    "name": "Old Union Golf Course",
+    "schedule_id": 8644,
+    "booking_class": 11099,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 75
+  },
+  {
+    "course_id": 21713,
+    "name": "The Clubhouse Indoor Golf (TX)",
+    "schedule_id": 8689,
+    "booking_class": 13524,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 20,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21717,
+    "name": "Sticks Golf Lounge",
+    "schedule_id": 8687,
+    "booking_class": 11082,
+    "state": null,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 12,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21723,
+    "name": "Heather Downs Country Club",
+    "schedule_id": 8717,
+    "booking_class": 50421,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 41,
+    "sample_price": 53
+  },
+  {
+    "course_id": 21724,
+    "name": "Space Coast Golf Club",
+    "schedule_id": 8703,
+    "booking_class": 11102,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 68,
+    "sample_price": 59.95
+  },
+  {
+    "course_id": 21729,
+    "name": "Devils Lake Golf Course",
+    "schedule_id": 8712,
+    "booking_class": 11231,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 40
+  },
+  {
+    "course_id": 21734,
+    "name": "Hartington Golf Club",
+    "schedule_id": 8727,
+    "booking_class": 11965,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 1,
+    "sample_price": 32
+  },
+  {
+    "course_id": 21744,
+    "name": "Lake Monterey Golf Course OLD",
+    "schedule_id": 8756,
+    "booking_class": 11422,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 144,
+    "sample_price": 24
+  },
+  {
+    "course_id": 21754,
+    "name": "Marine Park Golf Course",
+    "schedule_id": 9739,
+    "booking_class": 13652,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21758,
+    "name": "Rolling Fields Golf Club",
+    "schedule_id": 8835,
+    "booking_class": 11371,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 1,
+    "sample_price": 15
+  },
+  {
+    "course_id": 21759,
+    "name": "Wild Horse Golf Club Lodging",
+    "schedule_id": 8804,
+    "booking_class": 11454,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 1,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21760,
+    "name": "Pine Oaks Golf Course",
+    "schedule_id": 8810,
+    "booking_class": 11185,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 36,
+    "sample_price": 25
+  },
+  {
+    "course_id": 21773,
+    "name": "Waterchase Golf Club",
+    "schedule_id": 8938,
+    "booking_class": 11618,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 28,
+    "sample_price": 83
+  },
+  {
+    "course_id": 21780,
+    "name": "Redwood City Parks & Recreation",
+    "schedule_id": 8844,
+    "booking_class": 0,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21784,
+    "name": "The Home Course",
+    "schedule_id": 8863,
+    "booking_class": 12080,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 47,
+    "sample_price": 64
+  },
+  {
+    "course_id": 21801,
+    "name": "Birdies Only Indoor Golf",
+    "schedule_id": 8952,
+    "booking_class": 11463,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 96,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21804,
+    "name": "North Country Indoor Golf",
+    "schedule_id": 8943,
+    "booking_class": 11479,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 11,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21813,
+    "name": "Cabinet View Golf Club",
+    "schedule_id": 11236,
+    "booking_class": 50664,
+    "state": "MT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 1,
+    "sample_price": 35
+  },
+  {
+    "course_id": 21814,
+    "name": "Rose Creek Golf Club",
+    "schedule_id": 8971,
+    "booking_class": 0,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 69,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21818,
+    "name": "K's Creek Golf Club",
+    "schedule_id": 6423,
+    "booking_class": 11500,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 71,
+    "sample_price": 16
+  },
+  {
+    "course_id": 21819,
+    "name": "Litchfield Golf Course",
+    "schedule_id": 9008,
+    "booking_class": 11655,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 46.56
+  },
+  {
+    "course_id": 21820,
+    "name": "Rolling Fields Golf Club-Not Live",
+    "schedule_id": 8987,
+    "booking_class": 11524,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 32
+  },
+  {
+    "course_id": 21821,
+    "name": "Brookshire GC Simulator",
+    "schedule_id": 8992,
+    "booking_class": 11787,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21822,
+    "name": "Brookshire GC Simulator",
+    "schedule_id": 8992,
+    "booking_class": 11787,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21823,
+    "name": "Deer Creek Golf Course",
+    "schedule_id": 8994,
+    "booking_class": 11698,
+    "state": null,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 20
+  },
+  {
+    "course_id": 21826,
+    "name": "Different Strokes - Louisville",
+    "schedule_id": 10548,
+    "booking_class": 14604,
+    "state": "KY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 20,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21828,
+    "name": "Spring Hill Country Club",
+    "schedule_id": 9007,
+    "booking_class": 11643,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 50
+  },
+  {
+    "course_id": 21844,
+    "name": "Lake Marion Golf Course",
+    "schedule_id": 9102,
+    "booking_class": 12203,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 67,
+    "sample_price": 60
+  },
+  {
+    "course_id": 21845,
+    "name": "Lake Marion Golf Course",
+    "schedule_id": 9102,
+    "booking_class": 12203,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 67,
+    "sample_price": 60
+  },
+  {
+    "course_id": 21851,
+    "name": "Sports Box Aiea",
+    "schedule_id": 8290,
+    "booking_class": 10480,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21854,
+    "name": "Churubusco Disc Golf - Demo",
+    "schedule_id": 9115,
+    "booking_class": 11972,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 162,
+    "sample_price": 20
+  },
+  {
+    "course_id": 21855,
+    "name": "Royal Oaks Golf Club",
+    "schedule_id": 9139,
+    "booking_class": 12104,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 75,
+    "sample_price": 63
+  },
+  {
+    "course_id": 21865,
+    "name": "Elk Ridge Golf Course",
+    "schedule_id": 9129,
+    "booking_class": 12107,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 41,
+    "sample_price": 45
+  },
+  {
+    "course_id": 21867,
+    "name": "McMenamins Edgefield",
+    "schedule_id": 9164,
+    "booking_class": 12268,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 5.5
+  },
+  {
+    "course_id": 21868,
+    "name": "Off Par Golf & Social",
+    "schedule_id": 9148,
+    "booking_class": 49058,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 11,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21870,
+    "name": "Mallard Creek Golf & RV Resort",
+    "schedule_id": 9151,
+    "booking_class": 13338,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 45
+  },
+  {
+    "course_id": 21873,
+    "name": "Pin High Indoor Golf",
+    "schedule_id": 9435,
+    "booking_class": 12586,
+    "state": "KS",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 7,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21878,
+    "name": "Live Oak Country Club",
+    "schedule_id": 9167,
+    "booking_class": 12241,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 28
+  },
+  {
+    "course_id": 21885,
+    "name": "EKH Demo",
+    "schedule_id": 9198,
+    "booking_class": 12199,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 200
+  },
+  {
+    "course_id": 21888,
+    "name": "Cardinal Country Club",
+    "schedule_id": 9209,
+    "booking_class": 12302,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 31,
+    "sample_price": 45
+  },
+  {
+    "course_id": 21890,
+    "name": "Lake Cushman Golf Course",
+    "schedule_id": 9341,
+    "booking_class": 49274,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 84,
+    "sample_price": 45
+  },
+  {
+    "course_id": 21895,
+    "name": "St. Johns Golf Club",
+    "schedule_id": 9250,
+    "booking_class": 12353,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 44,
+    "sample_price": 30.5
+  },
+  {
+    "course_id": 21903,
+    "name": "Rustic Canyon Golf Course",
+    "schedule_id": 9285,
+    "booking_class": 12401,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 29,
+    "sample_price": 55
+  },
+  {
+    "course_id": 21908,
+    "name": "Emily Greens Golf Course",
+    "schedule_id": 9293,
+    "booking_class": 12370,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 81,
+    "sample_price": 23
+  },
+  {
+    "course_id": 21915,
+    "name": "Dunder Mifflin Golf Course",
+    "schedule_id": 9311,
+    "booking_class": 12384,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 55,
+    "sample_price": 85
+  },
+  {
+    "course_id": 21930,
+    "name": "AZ Demo Golf Course",
+    "schedule_id": 9371,
+    "booking_class": 12456,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 144,
+    "sample_price": 30
+  },
+  {
+    "course_id": 21938,
+    "name": "Shell Landing Golf Club",
+    "schedule_id": 9378,
+    "booking_class": 12575,
+    "state": "MS",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 45,
+    "sample_price": 109
+  },
+  {
+    "course_id": 21942,
+    "name": "Captain America Golf Course",
+    "schedule_id": 9384,
+    "booking_class": 12489,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 96,
+    "sample_price": 75
+  },
+  {
+    "course_id": 21944,
+    "name": "Scottsdale Silverado Golf Club",
+    "schedule_id": 9387,
+    "booking_class": 12675,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 0
+  },
+  {
+    "course_id": 21945,
+    "name": "Chickasaw Pointe",
+    "schedule_id": 9389,
+    "booking_class": 12567,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 65,
+    "sample_price": 79
+  },
+  {
+    "course_id": 21948,
+    "name": "Mill Creek Country Club",
+    "schedule_id": 9419,
+    "booking_class": 12559,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 18,
+    "sample_price": 55
+  },
+  {
+    "course_id": 21951,
+    "name": "Magnolia Point Golf & Country Club",
+    "schedule_id": 9433,
+    "booking_class": 12583,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 45,
+    "sample_price": 55
+  },
+  {
+    "course_id": 21952,
+    "name": "Hawks Creek Golf Club",
+    "schedule_id": 9440,
+    "booking_class": 12804,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 31,
+    "sample_price": 79
+  },
+  {
+    "course_id": 21953,
+    "name": "Hillcrest Golf Club (AZ)",
+    "schedule_id": 9442,
+    "booking_class": 12677,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 53,
+    "sample_price": 103
+  },
+  {
+    "course_id": 21954,
+    "name": "Painted Mountain Golf Resort",
+    "schedule_id": 9443,
+    "booking_class": 12668,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 53,
+    "sample_price": 87
+  },
+  {
+    "course_id": 21958,
+    "name": "TESTIM OCO OFF (WP)",
+    "schedule_id": 9550,
+    "booking_class": 12731,
+    "state": "NV",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 194,
+    "sample_price": 20
+  },
+  {
+    "course_id": 21961,
+    "name": "Windridge Country Club",
+    "schedule_id": 9456,
+    "booking_class": 12656,
+    "state": "KY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 32
+  },
+  {
+    "course_id": 21985,
+    "name": "Lone Tree Golf Club",
+    "schedule_id": 9516,
+    "booking_class": 12762,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 12,
+    "sample_price": 132
+  },
+  {
+    "course_id": 21987,
+    "name": "Agate Beach Golf Course",
+    "schedule_id": 9520,
+    "booking_class": 48782,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 94,
+    "sample_price": 32
+  },
+  {
+    "course_id": 21988,
+    "name": "Pioneer Hills Golf Course",
+    "schedule_id": 9527,
+    "booking_class": 12799,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 25
+  },
+  {
+    "course_id": 21991,
+    "name": "The Village Course at Waikoloa",
+    "schedule_id": 9585,
+    "booking_class": 12844,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 58
+  },
+  {
+    "course_id": 22004,
+    "name": "Callahan Golf Links",
+    "schedule_id": 9579,
+    "booking_class": 12974,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 67
+  },
+  {
+    "course_id": 22017,
+    "name": "Golf District",
+    "schedule_id": 9598,
+    "booking_class": 12906,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22019,
+    "name": "Chesapeake Hills Golf Course",
+    "schedule_id": 9615,
+    "booking_class": 13442,
+    "state": "MD",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 38,
+    "sample_price": 31
+  },
+  {
+    "course_id": 22025,
+    "name": "River Falls Plantation",
+    "schedule_id": 9622,
+    "booking_class": 13235,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 70
+  },
+  {
+    "course_id": 22031,
+    "name": "Sou Wester in The City ",
+    "schedule_id": 9638,
+    "booking_class": 49967,
+    "state": "NS",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22032,
+    "name": "Linfield National Golf Club",
+    "schedule_id": 9066,
+    "booking_class": 11809,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 60
+  },
+  {
+    "course_id": 22051,
+    "name": "Eastwood Golf Course",
+    "schedule_id": 9709,
+    "booking_class": 12977,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 25,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22052,
+    "name": "Fort Myers Country Club",
+    "schedule_id": 9710,
+    "booking_class": 13137,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 22,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22071,
+    "name": "Breezy Point Resort Simulator Course",
+    "schedule_id": 9761,
+    "booking_class": 13167,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22077,
+    "name": "Hillside Country Club",
+    "schedule_id": 10417,
+    "booking_class": 14222,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 61,
+    "sample_price": 33
+  },
+  {
+    "course_id": 22093,
+    "name": "Highlands Golf Course",
+    "schedule_id": 9814,
+    "booking_class": 13393,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 43
+  },
+  {
+    "course_id": 22094,
+    "name": "Highlands Golf Course",
+    "schedule_id": 9814,
+    "booking_class": 13393,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 43
+  },
+  {
+    "course_id": 22095,
+    "name": "Highlands Golf Course",
+    "schedule_id": 9814,
+    "booking_class": 13393,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 43
+  },
+  {
+    "course_id": 22096,
+    "name": "Highlands Golf Course",
+    "schedule_id": 9814,
+    "booking_class": 13393,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 43
+  },
+  {
+    "course_id": 22097,
+    "name": "Highlands Golf Course",
+    "schedule_id": 9814,
+    "booking_class": 13393,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 43
+  },
+  {
+    "course_id": 22098,
+    "name": "Highlands Golf Course",
+    "schedule_id": 9814,
+    "booking_class": 13393,
+    "state": "NE",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 43
+  },
+  {
+    "course_id": 22101,
+    "name": "Marshall Canyon Golf Course",
+    "schedule_id": 9985,
+    "booking_class": 50068,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 23
+  },
+  {
+    "course_id": 22103,
+    "name": "Alondra Park Golf Course",
+    "schedule_id": 9986,
+    "booking_class": 13427,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 36
+  },
+  {
+    "course_id": 22107,
+    "name": "Lake of the Woods Golf Course",
+    "schedule_id": 9860,
+    "booking_class": 13260,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 21
+  },
+  {
+    "course_id": 22109,
+    "name": "Fair Oaks Golf Club (TN)",
+    "schedule_id": 9869,
+    "booking_class": 13361,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 48
+  },
+  {
+    "course_id": 22114,
+    "name": "Wine Valley Golf Club",
+    "schedule_id": 9895,
+    "booking_class": 13350,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 33,
+    "sample_price": 100
+  },
+  {
+    "course_id": 22115,
+    "name": "Miller Memorial Golf Course",
+    "schedule_id": 9845,
+    "booking_class": 13223,
+    "state": "KY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 23,
+    "sample_price": 23
+  },
+  {
+    "course_id": 22120,
+    "name": "The Clubhouse Indoor Golf",
+    "schedule_id": 9918,
+    "booking_class": 13294,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22131,
+    "name": "The Ridge Golf Club",
+    "schedule_id": 9898,
+    "booking_class": 49471,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 20,
+    "sample_price": 55
+  },
+  {
+    "course_id": 22132,
+    "name": "Pearland Golf Club",
+    "schedule_id": 9900,
+    "booking_class": 13430,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 44,
+    "sample_price": 78
+  },
+  {
+    "course_id": 22137,
+    "name": "The Screenskeeper",
+    "schedule_id": 10003,
+    "booking_class": 0,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 28,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22142,
+    "name": "Mount Jensen Golf Club (TEST)",
+    "schedule_id": 9938,
+    "booking_class": 52320,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 132,
+    "sample_price": 100
+  },
+  {
+    "course_id": 22146,
+    "name": "Harvest Hill Golf Course",
+    "schedule_id": 9965,
+    "booking_class": 13605,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 76,
+    "sample_price": 68
+  },
+  {
+    "course_id": 22154,
+    "name": "Salem Country Club",
+    "schedule_id": 10082,
+    "booking_class": 13609,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 10
+  },
+  {
+    "course_id": 22161,
+    "name": "Todd Creek Golf Club",
+    "schedule_id": 10005,
+    "booking_class": 13521,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 25,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22168,
+    "name": "The Courses at Watters Creek",
+    "schedule_id": 10027,
+    "booking_class": 13795,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 17,
+    "sample_price": 49
+  },
+  {
+    "course_id": 22179,
+    "name": "Virginia Beach National Golf Club",
+    "schedule_id": 10135,
+    "booking_class": 13821,
+    "state": "VA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 67
+  },
+  {
+    "course_id": 22180,
+    "name": "Heron Ridge Golf Club",
+    "schedule_id": 10137,
+    "booking_class": 13823,
+    "state": "VA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 38,
+    "sample_price": 39
+  },
+  {
+    "course_id": 22186,
+    "name": "Lakeside Golf Course (OH)",
+    "schedule_id": 10123,
+    "booking_class": 13865,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 51,
+    "sample_price": 23
+  },
+  {
+    "course_id": 22188,
+    "name": "Tee 18 Golf",
+    "schedule_id": 10168,
+    "booking_class": 48760,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 13,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22190,
+    "name": "Lakes of Taylor Golf Club",
+    "schedule_id": 10088,
+    "booking_class": 13735,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 104,
+    "sample_price": 34
+  },
+  {
+    "course_id": 22191,
+    "name": "Lakes of Taylor Golf Club",
+    "schedule_id": 10088,
+    "booking_class": 13735,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 104,
+    "sample_price": 34
+  },
+  {
+    "course_id": 22198,
+    "name": "Golf Club of Alexandria",
+    "schedule_id": 10113,
+    "booking_class": 14656,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 27
+  },
+  {
+    "course_id": 22215,
+    "name": "Trackman Simulators at Eagle Hills",
+    "schedule_id": 10125,
+    "booking_class": 0,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 13,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22237,
+    "name": "Winagamie Golf Course",
+    "schedule_id": 10250,
+    "booking_class": 13923,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 14
+  },
+  {
+    "course_id": 22242,
+    "name": "Pine Crest Golf Course (WI)",
+    "schedule_id": 10241,
+    "booking_class": 14064,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 44
+  },
+  {
+    "course_id": 22244,
+    "name": "Roseville-Cedarholm Golf Club",
+    "schedule_id": 10216,
+    "booking_class": 13870,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 108,
+    "sample_price": 13.5
+  },
+  {
+    "course_id": 22256,
+    "name": "Fox Hollow Golf Course (WI)",
+    "schedule_id": 10387,
+    "booking_class": 14094,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 9,
+    "sample_price": 60
+  },
+  {
+    "course_id": 22267,
+    "name": " Ironwood Golf Course (NY)",
+    "schedule_id": 10267,
+    "booking_class": 14164,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 93,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22268,
+    "name": "The Meadows (IA) Simulator",
+    "schedule_id": 10268,
+    "booking_class": 0,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22272,
+    "name": "Ben Hawes Golf Course",
+    "schedule_id": 10298,
+    "booking_class": 14057,
+    "state": "KY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 40
+  },
+  {
+    "course_id": 22276,
+    "name": "Griffin Golf Course",
+    "schedule_id": 10310,
+    "booking_class": 14144,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 23
+  },
+  {
+    "course_id": 22278,
+    "name": "Pine Valley Golf Course",
+    "schedule_id": 10318,
+    "booking_class": 14033,
+    "state": "NH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 75,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22282,
+    "name": "Houndslake Country Club",
+    "schedule_id": 10300,
+    "booking_class": 14199,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 25
+  },
+  {
+    "course_id": 22284,
+    "name": "Hammock Creek Golf Club",
+    "schedule_id": 10303,
+    "booking_class": 14224,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 65,
+    "sample_price": 159.95
+  },
+  {
+    "course_id": 22287,
+    "name": "Vineyard Golf at White Lake",
+    "schedule_id": 10322,
+    "booking_class": 14217,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22297,
+    "name": "Rock Creek Golf Course (OK)",
+    "schedule_id": 10340,
+    "booking_class": 49103,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 68,
+    "sample_price": 26
+  },
+  {
+    "course_id": 22305,
+    "name": "The General at Joe Wheeler State Park",
+    "schedule_id": 10354,
+    "booking_class": 14406,
+    "state": "AL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 27
+  },
+  {
+    "course_id": 22306,
+    "name": "The Eagle's Nest Golf Course at Lake Guntersville State Park",
+    "schedule_id": 10355,
+    "booking_class": 14407,
+    "state": "AL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 47,
+    "sample_price": 40
+  },
+  {
+    "course_id": 22312,
+    "name": "Copper Mill Golf Club",
+    "schedule_id": 10425,
+    "booking_class": 14654,
+    "state": "LA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 18,
+    "sample_price": 54
+  },
+  {
+    "course_id": 22313,
+    "name": "Stalker Lake Golf Course",
+    "schedule_id": 10383,
+    "booking_class": 14211,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 32
+  },
+  {
+    "course_id": 22314,
+    "name": "Cliffwatch Caves",
+    "schedule_id": 10360,
+    "booking_class": 14051,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 79,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22317,
+    "name": "DeGray Lake Resort Golf Course",
+    "schedule_id": 10371,
+    "booking_class": 14115,
+    "state": "AR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 44,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22324,
+    "name": "Eagle Ridge GC of Glennie",
+    "schedule_id": 10402,
+    "booking_class": 14309,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 55
+  },
+  {
+    "course_id": 22327,
+    "name": "Hillside Country Club",
+    "schedule_id": 10417,
+    "booking_class": 14222,
+    "state": "MA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 61,
+    "sample_price": 33
+  },
+  {
+    "course_id": 22328,
+    "name": "Coral Creek Golf Course",
+    "schedule_id": 10446,
+    "booking_class": 14548,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 31,
+    "sample_price": 80
+  },
+  {
+    "course_id": 22338,
+    "name": "Eureka Municipal Golf Course",
+    "schedule_id": 10480,
+    "booking_class": 14484,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 82,
+    "sample_price": 35
+  },
+  {
+    "course_id": 22344,
+    "name": "Vanity Fair Golf & Tennis Club",
+    "schedule_id": 10582,
+    "booking_class": 49688,
+    "state": "AL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 70
+  },
+  {
+    "course_id": 22357,
+    "name": "Hyrule Greens Golf Course",
+    "schedule_id": 10493,
+    "booking_class": 14532,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 71,
+    "sample_price": 110
+  },
+  {
+    "course_id": 22361,
+    "name": "Grand Oaks Golf Club",
+    "schedule_id": 10508,
+    "booking_class": 48998,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 97,
+    "sample_price": 39
+  },
+  {
+    "course_id": 22365,
+    "name": "Olivia Golf Club Inc.",
+    "schedule_id": 10654,
+    "booking_class": 14730,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 69,
+    "sample_price": 29
+  },
+  {
+    "course_id": 22371,
+    "name": "Shandin Hills Golf Club",
+    "schedule_id": 10543,
+    "booking_class": 14567,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 55,
+    "sample_price": 69
+  },
+  {
+    "course_id": 22372,
+    "name": "Black Squirrel Golf Club",
+    "schedule_id": 11271,
+    "booking_class": 14558,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 11,
+    "sample_price": 45
+  },
+  {
+    "course_id": 22375,
+    "name": "Royal St. Cloud Golf Links",
+    "schedule_id": 10645,
+    "booking_class": 14719,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 33,
+    "sample_price": 80
+  },
+  {
+    "course_id": 22381,
+    "name": "Juday Creek Golf Course",
+    "schedule_id": 10590,
+    "booking_class": 14651,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 114,
+    "sample_price": 54
+  },
+  {
+    "course_id": 22382,
+    "name": "Dry Creek Ranch Golf Course",
+    "schedule_id": 10594,
+    "booking_class": 48613,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22383,
+    "name": "Twin Hickory Golf Club",
+    "schedule_id": 10596,
+    "booking_class": 14636,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 49,
+    "sample_price": 21
+  },
+  {
+    "course_id": 22385,
+    "name": "Santa Ana Golf Club",
+    "schedule_id": 10629,
+    "booking_class": 14647,
+    "state": "NM",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 52
+  },
+  {
+    "course_id": 22386,
+    "name": "Twin Warriors Golf Club",
+    "schedule_id": 10619,
+    "booking_class": 48752,
+    "state": "NM",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 23,
+    "sample_price": 129.66
+  },
+  {
+    "course_id": 22388,
+    "name": "Hawaii Country Club",
+    "schedule_id": 10634,
+    "booking_class": 14697,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 65,
+    "sample_price": 45
+  },
+  {
+    "course_id": 22389,
+    "name": "Tot Hill Farm Golf Club",
+    "schedule_id": 10640,
+    "booking_class": 48653,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 25,
+    "sample_price": 100
+  },
+  {
+    "course_id": 22390,
+    "name": "Raincheck Golf LLC",
+    "schedule_id": 10647,
+    "booking_class": 14732,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22392,
+    "name": "The Shire at Underhill Country Club",
+    "schedule_id": 10656,
+    "booking_class": 14712,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 45,
+    "sample_price": 30
+  },
+  {
+    "course_id": 22393,
+    "name": "Bird Homestead Golf Course",
+    "schedule_id": 10657,
+    "booking_class": 14727,
+    "state": "AK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 72
+  },
+  {
+    "course_id": 22395,
+    "name": "Ahwatukee Golf Club",
+    "schedule_id": 10670,
+    "booking_class": 14823,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 141,
+    "sample_price": 125
+  },
+  {
+    "course_id": 22396,
+    "name": "Eagle Lakes Golf Club",
+    "schedule_id": 10671,
+    "booking_class": 14812,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 67,
+    "sample_price": 199
+  },
+  {
+    "course_id": 22400,
+    "name": "Pipestone Indoor Country Club",
+    "schedule_id": 10682,
+    "booking_class": 14774,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 23,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22402,
+    "name": "Cross Timbers Golf Course",
+    "schedule_id": 10691,
+    "booking_class": 14770,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 31,
+    "sample_price": 68
+  },
+  {
+    "course_id": 22405,
+    "name": "Francisco Grande Hotel & Golf Resort",
+    "schedule_id": 10940,
+    "booking_class": 49183,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 67,
+    "sample_price": 63
+  },
+  {
+    "course_id": 22414,
+    "name": "Riverside Country Club",
+    "schedule_id": 10999,
+    "booking_class": 49642,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 69,
+    "sample_price": 35
+  },
+  {
+    "course_id": 22423,
+    "name": "Stonehouse Golf Club",
+    "schedule_id": 10756,
+    "booking_class": 48778,
+    "state": "VA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 51,
+    "sample_price": 104.35
+  },
+  {
+    "course_id": 22424,
+    "name": "Golf Island - Spokane",
+    "schedule_id": 10738,
+    "booking_class": 48688,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22427,
+    "name": "Crane Creek Reserve Golf Course",
+    "schedule_id": 10758,
+    "booking_class": 49518,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 50,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22428,
+    "name": "Crane Creek Reserve Golf Course",
+    "schedule_id": 10758,
+    "booking_class": 49518,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 50,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22434,
+    "name": "Makalei Golf Club",
+    "schedule_id": 10778,
+    "booking_class": 48894,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 109
+  },
+  {
+    "course_id": 22452,
+    "name": "Berkeley Country Club",
+    "schedule_id": 10899,
+    "booking_class": 49319,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 37,
+    "sample_price": 80
+  },
+  {
+    "course_id": 22455,
+    "name": "South Hills Simulator",
+    "schedule_id": 10846,
+    "booking_class": 48910,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 6,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22463,
+    "name": "Aspen Golf Club",
+    "schedule_id": 10920,
+    "booking_class": 49070,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 213
+  },
+  {
+    "course_id": 22465,
+    "name": "Green Haven Simulator",
+    "schedule_id": 10884,
+    "booking_class": 0,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 12,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22469,
+    "name": "MGT Links",
+    "schedule_id": 10903,
+    "booking_class": 48995,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 98,
+    "sample_price": 1
+  },
+  {
+    "course_id": 22476,
+    "name": "Keney Park Golf Course",
+    "schedule_id": 10926,
+    "booking_class": 49935,
+    "state": "CT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 87,
+    "sample_price": 51
+  },
+  {
+    "course_id": 22477,
+    "name": "Cypress Ridge Golf Course (CA)",
+    "schedule_id": 10928,
+    "booking_class": 49231,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 70,
+    "sample_price": 88
+  },
+  {
+    "course_id": 22487,
+    "name": "Cog Hill G&CC;",
+    "schedule_id": 10960,
+    "booking_class": 99,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 57
+  },
+  {
+    "course_id": 22488,
+    "name": "Sun Hills Simulator",
+    "schedule_id": 10968,
+    "booking_class": 49088,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 20,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22490,
+    "name": "Texarkana Golf Ranch",
+    "schedule_id": 10975,
+    "booking_class": 49314,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 80,
+    "sample_price": 45
+  },
+  {
+    "course_id": 22497,
+    "name": "Allenmore Public Golf Course",
+    "schedule_id": 10997,
+    "booking_class": 49357,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 53,
+    "sample_price": 47.7
+  },
+  {
+    "course_id": 22509,
+    "name": "River's Edge Golf Course (OR)",
+    "schedule_id": 11049,
+    "booking_class": 49282,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 6,
+    "sample_price": 30
+  },
+  {
+    "course_id": 22514,
+    "name": "Saddleback Golf Club",
+    "schedule_id": 11048,
+    "booking_class": 49455,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 74,
+    "sample_price": 40.2
+  },
+  {
+    "course_id": 22518,
+    "name": "Westwoods Golf Course",
+    "schedule_id": 11055,
+    "booking_class": 49523,
+    "state": "CT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 59,
+    "sample_price": 31
+  },
+  {
+    "course_id": 22522,
+    "name": "Summer Grove Golf Club",
+    "schedule_id": 11065,
+    "booking_class": 49414,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 78
+  },
+  {
+    "course_id": 22529,
+    "name": "Kings Mountain Country Club",
+    "schedule_id": 11079,
+    "booking_class": 49735,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 38
+  },
+  {
+    "course_id": 22536,
+    "name": "Deer Creek Golf Club (TN)",
+    "schedule_id": 11372,
+    "booking_class": 0,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 36,
+    "sample_price": 35.08
+  },
+  {
+    "course_id": 22538,
+    "name": "Chloe Golf Course (Demo)",
+    "schedule_id": 11100,
+    "booking_class": 49435,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 51,
+    "sample_price": 37
+  },
+  {
+    "course_id": 22542,
+    "name": "Oak Hills Golf & Event Center",
+    "schedule_id": 11137,
+    "booking_class": 49657,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 45
+  },
+  {
+    "course_id": 22552,
+    "name": "QuickBooks Demo",
+    "schedule_id": 11170,
+    "booking_class": 49662,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 79,
+    "sample_price": 73
+  },
+  {
+    "course_id": 22554,
+    "name": "The Barn Hockey Bar",
+    "schedule_id": 11175,
+    "booking_class": 49640,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 13,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22555,
+    "name": "Overlook Golf Course",
+    "schedule_id": 11181,
+    "booking_class": 49779,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 33
+  },
+  {
+    "course_id": 22563,
+    "name": "Timberline Golf Club",
+    "schedule_id": 11218,
+    "booking_class": 49857,
+    "state": "AL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 57,
+    "sample_price": 66.06
+  },
+  {
+    "course_id": 22568,
+    "name": "Bear Creek Golf Course",
+    "schedule_id": 11204,
+    "booking_class": 49852,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 47.5
+  },
+  {
+    "course_id": 22569,
+    "name": "Pine Lake Golf Course",
+    "schedule_id": 11206,
+    "booking_class": 49819,
+    "state": "SC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 85,
+    "sample_price": 31
+  },
+  {
+    "course_id": 22571,
+    "name": "Barbara Worth Resort and Country Club",
+    "schedule_id": 11212,
+    "booking_class": 49901,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 63,
+    "sample_price": 50
+  },
+  {
+    "course_id": 22575,
+    "name": "Riverside Golf Club",
+    "schedule_id": 11220,
+    "booking_class": 49794,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 90,
+    "sample_price": 27
+  },
+  {
+    "course_id": 22580,
+    "name": "Willow Wood Golf Club",
+    "schedule_id": 11231,
+    "booking_class": 49859,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 49,
+    "sample_price": 20
+  },
+  {
+    "course_id": 22581,
+    "name": "Mingo Springs Golf Course",
+    "schedule_id": 11241,
+    "booking_class": 49936,
+    "state": "ME",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 48
+  },
+  {
+    "course_id": 22598,
+    "name": "Red Wolf Golf Resort",
+    "schedule_id": 11287,
+    "booking_class": 49977,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 55,
+    "sample_price": 51
+  },
+  {
+    "course_id": 22606,
+    "name": "Timber Ridge Golf Club (NY)",
+    "schedule_id": 11784,
+    "booking_class": 49952,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 44,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22626,
+    "name": "Peak Athletics Ashburn",
+    "schedule_id": 11392,
+    "booking_class": 50107,
+    "state": "VA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 12,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22630,
+    "name": "Lake Winds Golf Course",
+    "schedule_id": 11481,
+    "booking_class": 50394,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 28,
+    "sample_price": 45
+  },
+  {
+    "course_id": 22648,
+    "name": "Dunedin Golf Club",
+    "schedule_id": 11487,
+    "booking_class": 50519,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 36,
+    "sample_price": 140
+  },
+  {
+    "course_id": 22653,
+    "name": "Seascape Golf Club",
+    "schedule_id": 11535,
+    "booking_class": 50436,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 39,
+    "sample_price": 102
+  },
+  {
+    "course_id": 22669,
+    "name": "The Golf Club of Oregon",
+    "schedule_id": 11565,
+    "booking_class": 50413,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 120,
+    "sample_price": 32
+  },
+  {
+    "course_id": 22670,
+    "name": "Strawberry Farms Golf Club",
+    "schedule_id": 11576,
+    "booking_class": 50591,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 47,
+    "sample_price": 185
+  },
+  {
+    "course_id": 22678,
+    "name": "The 500 Club (NC)",
+    "schedule_id": 11602,
+    "booking_class": 50433,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 34,
+    "sample_price": 78
+  },
+  {
+    "course_id": 22687,
+    "name": "Golf Club of Jupiter",
+    "schedule_id": 11624,
+    "booking_class": 50489,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 50,
+    "sample_price": 119
+  },
+  {
+    "course_id": 22694,
+    "name": "Redhawk Golf Course",
+    "schedule_id": 11655,
+    "booking_class": 50675,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 52,
+    "sample_price": 125
+  },
+  {
+    "course_id": 22702,
+    "name": "Stamford Golf Club",
+    "schedule_id": 11721,
+    "booking_class": 50894,
+    "state": "NY",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 30
+  },
+  {
+    "course_id": 22714,
+    "name": "La Purisima Golf Course",
+    "schedule_id": 11691,
+    "booking_class": 51080,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 56,
+    "sample_price": 88
+  },
+  {
+    "course_id": 22715,
+    "name": "Mission Club Golf Course",
+    "schedule_id": 11692,
+    "booking_class": 50693,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 47,
+    "sample_price": 88
+  },
+  {
+    "course_id": 22717,
+    "name": "Antrim Dells Golf Course",
+    "schedule_id": 11707,
+    "booking_class": 51178,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 49
+  },
+  {
+    "course_id": 22732,
+    "name": "Antrim Dells Golf Course",
+    "schedule_id": 11707,
+    "booking_class": 51178,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 49
+  },
+  {
+    "course_id": 22733,
+    "name": "Antrim Dells Golf Course",
+    "schedule_id": 11707,
+    "booking_class": 51178,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 49
+  },
+  {
+    "course_id": 22750,
+    "name": "Sky Mountain Golf Course",
+    "schedule_id": 11805,
+    "booking_class": 50871,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 14,
+    "sample_price": 88
+  },
+  {
+    "course_id": 22757,
+    "name": "Echo Hills Golf Course (OR)",
+    "schedule_id": 11855,
+    "booking_class": 50866,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 26
+  },
+  {
+    "course_id": 22772,
+    "name": "Beta Production Course - ODIN",
+    "schedule_id": 11869,
+    "booking_class": 51949,
+    "state": "UT",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 97,
+    "sample_price": 2
+  },
+  {
+    "course_id": 22779,
+    "name": "Different Strokes - New Albany",
+    "schedule_id": 11922,
+    "booking_class": 51746,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 20,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22790,
+    "name": "Red Oak Country Club",
+    "schedule_id": 11937,
+    "booking_class": 51091,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 52
+  },
+  {
+    "course_id": 22791,
+    "name": "Chennault Park Golf Course ",
+    "schedule_id": 11974,
+    "booking_class": 51122,
+    "state": "LA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 19
+  },
+  {
+    "course_id": 22798,
+    "name": "Bristol Golf Park",
+    "schedule_id": 11960,
+    "booking_class": 50953,
+    "state": "RI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 21
+  },
+  {
+    "course_id": 22799,
+    "name": "Bristol Golf Park",
+    "schedule_id": 11960,
+    "booking_class": 50953,
+    "state": "RI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 21
+  },
+  {
+    "course_id": 22800,
+    "name": "Bristol Golf Park",
+    "schedule_id": 11960,
+    "booking_class": 50953,
+    "state": "RI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 21
+  },
+  {
+    "course_id": 22801,
+    "name": "Bristol Golf Park",
+    "schedule_id": 11960,
+    "booking_class": 50953,
+    "state": "RI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 21
+  },
+  {
+    "course_id": 22807,
+    "name": "Links at Wildcat Creek",
+    "schedule_id": 12013,
+    "booking_class": 51429,
+    "state": "KS",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 63,
+    "sample_price": 75
+  },
+  {
+    "course_id": 22808,
+    "name": "The Falls Golf Club (MO)",
+    "schedule_id": 12014,
+    "booking_class": 51137,
+    "state": "MO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 60
+  },
+  {
+    "course_id": 22812,
+    "name": "Great Eagle Golf Club",
+    "schedule_id": 12044,
+    "booking_class": 51191,
+    "state": "AZ",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 44.5
+  },
+  {
+    "course_id": 22825,
+    "name": "Mount Adams Golf Club ",
+    "schedule_id": 12117,
+    "booking_class": 51489,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 27,
+    "sample_price": 44
+  },
+  {
+    "course_id": 22829,
+    "name": "The Miners 9",
+    "schedule_id": 12083,
+    "booking_class": 51354,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 60
+  },
+  {
+    "course_id": 22841,
+    "name": "Mohawk Park Golf Course (OK)",
+    "schedule_id": 12127,
+    "booking_class": 51334,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 27
+  },
+  {
+    "course_id": 22842,
+    "name": "Page Belcher Golf Course",
+    "schedule_id": 12126,
+    "booking_class": 51304,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 41,
+    "sample_price": 33.5
+  },
+  {
+    "course_id": 22849,
+    "name": "Boise Ranch Golf Course",
+    "schedule_id": 12151,
+    "booking_class": 51374,
+    "state": "ID",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 43,
+    "sample_price": 56
+  },
+  {
+    "course_id": 22852,
+    "name": "The Greens at Redmond ",
+    "schedule_id": 12164,
+    "booking_class": 51494,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 28,
+    "sample_price": 32
+  },
+  {
+    "course_id": 22858,
+    "name": "Sah-Hah-Lee Golf Course",
+    "schedule_id": 12142,
+    "booking_class": 51308,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 38,
+    "sample_price": 32
+  },
+  {
+    "course_id": 22860,
+    "name": "Florida Keys Country Club ",
+    "schedule_id": 12204,
+    "booking_class": 51404,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 42,
+    "sample_price": 80
+  },
+  {
+    "course_id": 22871,
+    "name": "Tulsa City DEMO Course",
+    "schedule_id": 12170,
+    "booking_class": 51799,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 78,
+    "sample_price": 31
+  },
+  {
+    "course_id": 22876,
+    "name": "Shuksan Golf Club",
+    "schedule_id": 12179,
+    "booking_class": 51486,
+    "state": "WA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 33,
+    "sample_price": 35
+  },
+  {
+    "course_id": 22877,
+    "name": "Crystal Lake Golf Course (MN)",
+    "schedule_id": 12220,
+    "booking_class": 51537,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 59,
+    "sample_price": 59
+  },
+  {
+    "course_id": 22891,
+    "name": "Wolf Creek Golf Club (GA)",
+    "schedule_id": 12241,
+    "booking_class": 51527,
+    "state": "GA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 46,
+    "sample_price": 70
+  },
+  {
+    "course_id": 22892,
+    "name": "Pheasant Country Golf Course",
+    "schedule_id": 12225,
+    "booking_class": 51466,
+    "state": "ND",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 1,
+    "sample_price": 15
+  },
+  {
+    "course_id": 22897,
+    "name": "Lake Oswego Public Golf Course",
+    "schedule_id": 12238,
+    "booking_class": 51492,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 43,
+    "sample_price": 48
+  },
+  {
+    "course_id": 22909,
+    "name": "Next Shot Golf",
+    "schedule_id": 12301,
+    "booking_class": 51670,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 2,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22910,
+    "name": "American Legion Country Club",
+    "schedule_id": 12302,
+    "booking_class": 51667,
+    "state": "PA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 26
+  },
+  {
+    "course_id": 22911,
+    "name": "Wilson Golf Group DEMO",
+    "schedule_id": 12304,
+    "booking_class": 51669,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 61,
+    "sample_price": 45
+  },
+  {
+    "course_id": 22912,
+    "name": "Bay Valley Resort",
+    "schedule_id": 12309,
+    "booking_class": 51696,
+    "state": "MI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 66,
+    "sample_price": 35
+  },
+  {
+    "course_id": 22913,
+    "name": "Pin High Sports Bar",
+    "schedule_id": 12310,
+    "booking_class": 51816,
+    "state": "IA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 13,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22925,
+    "name": "Boots Hollow Golf Club",
+    "schedule_id": 12338,
+    "booking_class": 51716,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 47,
+    "sample_price": 52
+  },
+  {
+    "course_id": 22930,
+    "name": "Genoa Golf Club",
+    "schedule_id": 12353,
+    "booking_class": 51742,
+    "state": "NV",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 31,
+    "sample_price": 65
+  },
+  {
+    "course_id": 22934,
+    "name": "Parfit Coconut Creek",
+    "schedule_id": 12438,
+    "booking_class": 51938,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 23,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22935,
+    "name": "Parfit Naples",
+    "schedule_id": 12386,
+    "booking_class": 51871,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 32,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22945,
+    "name": "Stoneybrook Golf Club (FL)",
+    "schedule_id": 12387,
+    "booking_class": 51822,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 54,
+    "sample_price": 179
+  },
+  {
+    "course_id": 22954,
+    "name": "Lamesa Municipal Golf Course",
+    "schedule_id": 12403,
+    "booking_class": 51833,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 71,
+    "sample_price": 25
+  },
+  {
+    "course_id": 22959,
+    "name": "Eagle Glen Golf Club (IN)",
+    "schedule_id": 12412,
+    "booking_class": 51856,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 86,
+    "sample_price": 59
+  },
+  {
+    "course_id": 22964,
+    "name": "WGG Training Facility",
+    "schedule_id": 12504,
+    "booking_class": 51996,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 93,
+    "sample_price": 40
+  },
+  {
+    "course_id": 22967,
+    "name": "Sinaloa ODIN Test",
+    "schedule_id": 12462,
+    "booking_class": 51950,
+    "state": "AL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 97,
+    "sample_price": 20
+  },
+  {
+    "course_id": 22969,
+    "name": "BLVD Golf",
+    "schedule_id": 12473,
+    "booking_class": 51892,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22972,
+    "name": "Eagle Chase Golf Club (NC)",
+    "schedule_id": 12497,
+    "booking_class": 52004,
+    "state": "NC",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 40,
+    "sample_price": 81
+  },
+  {
+    "course_id": 22979,
+    "name": "Adobe Creek National Golf Course",
+    "schedule_id": 12592,
+    "booking_class": 52140,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 49,
+    "sample_price": 62
+  },
+  {
+    "course_id": 22981,
+    "name": "Chipeta Golf Course (CO)",
+    "schedule_id": 12509,
+    "booking_class": 52141,
+    "state": "CO",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 96,
+    "sample_price": 19
+  },
+  {
+    "course_id": 22984,
+    "name": "North Links Golf Course (MN)",
+    "schedule_id": 12513,
+    "booking_class": 52227,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 108,
+    "sample_price": 40
+  },
+  {
+    "course_id": 22994,
+    "name": "Llano River Golf Course",
+    "schedule_id": 12519,
+    "booking_class": 52132,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 29
+  },
+  {
+    "course_id": 22997,
+    "name": "Swings N' Wings",
+    "schedule_id": 12547,
+    "booking_class": 51976,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 24,
+    "sample_price": 0
+  },
+  {
+    "course_id": 22998,
+    "name": "Edgewater Beach Resort",
+    "schedule_id": 12682,
+    "booking_class": 52165,
+    "state": "FL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 40
+  },
+  {
+    "course_id": 23006,
+    "name": "Hog Neck Golf Course",
+    "schedule_id": 12558,
+    "booking_class": 52144,
+    "state": "MD",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 90
+  },
+  {
+    "course_id": 23009,
+    "name": "Bailey Ranch Golf Club",
+    "schedule_id": 12599,
+    "booking_class": 52102,
+    "state": "OK",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 30,
+    "sample_price": 45
+  },
+  {
+    "course_id": 23015,
+    "name": "Elbel Park Golf Course",
+    "schedule_id": 12573,
+    "booking_class": 52153,
+    "state": "IN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 97,
+    "sample_price": 34
+  },
+  {
+    "course_id": 23018,
+    "name": "Spider Lake Golf Resort, WI",
+    "schedule_id": 12580,
+    "booking_class": 52200,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 70,
+    "sample_price": 35
+  },
+  {
+    "course_id": 23030,
+    "name": "TimberCreek Golf Club",
+    "schedule_id": 12645,
+    "booking_class": 52168,
+    "state": "AL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 12,
+    "sample_price": 59
+  },
+  {
+    "course_id": 23031,
+    "name": "Falconhead Golf Club (New)",
+    "schedule_id": 10177,
+    "booking_class": 14336,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 51,
+    "sample_price": 153
+  },
+  {
+    "course_id": 23032,
+    "name": "Avery Ranch Golf Club (New)",
+    "schedule_id": 10175,
+    "booking_class": 14268,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 47,
+    "sample_price": 160
+  },
+  {
+    "course_id": 23033,
+    "name": "Teravista Golf Club (New)",
+    "schedule_id": 10176,
+    "booking_class": 14332,
+    "state": "TX",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 77,
+    "sample_price": 127
+  },
+  {
+    "course_id": 23034,
+    "name": "Emerald Valley Golf and Resort",
+    "schedule_id": 12620,
+    "booking_class": 52192,
+    "state": "OR",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 72
+  },
+  {
+    "course_id": 23035,
+    "name": "Trempealeau Mountain Simulator",
+    "schedule_id": 12621,
+    "booking_class": 52075,
+    "state": "WI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 8,
+    "sample_price": 0
+  },
+  {
+    "course_id": 23036,
+    "name": "Pine Hills Simulators (OH)",
+    "schedule_id": 12632,
+    "booking_class": 52085,
+    "state": "OH",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 4,
+    "sample_price": 0
+  },
+  {
+    "course_id": 23039,
+    "name": "Mililani Golf Club",
+    "schedule_id": 12634,
+    "booking_class": 52385,
+    "state": "HI",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 59,
+    "sample_price": 160
+  },
+  {
+    "course_id": 23057,
+    "name": "Byron Hills Golf Course",
+    "schedule_id": 12677,
+    "booking_class": 52239,
+    "state": "IL",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 11,
+    "sample_price": 45
+  },
+  {
+    "course_id": 23063,
+    "name": "Brooktrails Golf Course",
+    "schedule_id": 12721,
+    "booking_class": 52268,
+    "state": "CA",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 60,
+    "sample_price": 15
+  },
+  {
+    "course_id": 23071,
+    "name": "BLVD SIM DEMO",
+    "schedule_id": 12712,
+    "booking_class": 52234,
+    "state": "TN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 23,
+    "sample_price": 35
+  },
+  {
+    "course_id": 23092,
+    "name": "CW Demo Golf Club",
+    "schedule_id": 12766,
+    "booking_class": 52331,
+    "state": "MN",
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 69,
+    "sample_price": 45
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "course_id": 18653,
+    "name": "Golf Anytime",
+    "schedule_id": 28,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 18,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18698,
+    "name": "Tamarack Resort",
+    "schedule_id": 274,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 55,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18738,
+    "name": "Riverview Country Club",
+    "schedule_id": 380,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 51,
+    "sample_price": 60
+  },
+  {
+    "course_id": 18747,
+    "name": "Hermitage Golf Course",
+    "schedule_id": 356,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 48,
+    "sample_price": 81
+  },
+  {
+    "course_id": 18754,
+    "name": "San Clemente Municipal Golf Course",
+    "schedule_id": 413,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 9,
+    "sample_price": 39
+  },
+  {
+    "course_id": 18768,
+    "name": "The Falls Golf Club",
+    "schedule_id": 401,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 87,
+    "sample_price": 9
+  },
+  {
+    "course_id": 18778,
+    "name": "Shadow Hills Golf Club",
+    "schedule_id": 400,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 87,
+    "sample_price": 0
+  },
+  {
+    "course_id": 18814,
+    "name": "Crosswoods Golf Course",
+    "schedule_id": 10421,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 15,
+    "sample_price": 12.5
+  },
+  {
+    "course_id": 18851,
+    "name": "Stewart Park Golf Course",
+    "schedule_id": 535,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 72,
+    "sample_price": 28
+  },
+  {
+    "course_id": 18853,
+    "name": "White Lake Country Club",
+    "schedule_id": 497,
+    "booking_class": 0,
+    "domain": "https://foreupsoftware.com",
+    "tee_times": 71,
+    "sample_price": 0
+  }
+]

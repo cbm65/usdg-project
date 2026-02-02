@@ -1,0 +1,344 @@
+[
+  {
+    "subdomain": "sandyburr",
+    "course_id": 471,
+    "name": "Sandy Burr Country Club",
+    "state": "MA",
+    "city": "Wayland",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "golfpagosa",
+    "course_id": 339,
+    "name": "Pagosa Springs Golf Club",
+    "state": "CO",
+    "city": "Pagosa Springs",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "foxhollowpa",
+    "course_id": 1099,
+    "name": "Fox Hollow Golf Club, PA",
+    "state": "PA",
+    "city": "Quakertown",
+    "tee_times": 40,
+    "sample_price": 40.0
+  },
+  {
+    "subdomain": "eaglecreekgolfclub",
+    "course_id": 1070,
+    "name": "Eagle Creek Golf Club - Sycamore",
+    "state": "IN",
+    "city": "Indianapolis",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "eaglecreekgolfclub",
+    "course_id": 1076,
+    "name": "Eagle Creek Golf Club - Pines",
+    "state": "IN",
+    "city": "Indianapolis",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "lakehavasu",
+    "course_id": 307,
+    "name": "Lake Havasu Golf Club - West",
+    "state": "AZ",
+    "city": "Lake Havasu City",
+    "tee_times": 53,
+    "sample_price": 64.13
+  },
+  {
+    "subdomain": "lakehavasu",
+    "course_id": 308,
+    "name": "Lake Havasu Golf Club - East",
+    "state": "AZ",
+    "city": "Lake Havasu City",
+    "tee_times": 78,
+    "sample_price": 52.97
+  },
+  {
+    "subdomain": "stoneridgegc",
+    "course_id": 1320,
+    "name": "StoneRidge Golf Course",
+    "state": "AZ",
+    "city": "Prescott Valley",
+    "tee_times": 30,
+    "sample_price": 70.0
+  },
+  {
+    "subdomain": "golfedmond",
+    "course_id": 92,
+    "name": "Golf Club of Edmond",
+    "state": "OK",
+    "city": "Edmond",
+    "tee_times": 77,
+    "sample_price": 60.0
+  },
+  {
+    "subdomain": "marshfieldccwi",
+    "course_id": 1494,
+    "name": "Marshfield Country Club, WI",
+    "state": "WI",
+    "city": "Marshfield",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "willowcreekgolfclub",
+    "course_id": 1219,
+    "name": "Willowcreek Golf Club - Willowcreek Golf Club",
+    "state": "NY",
+    "city": "Big Flats",
+    "tee_times": 75,
+    "sample_price": 30.0
+  },
+  {
+    "subdomain": "willowcreekgolfclub",
+    "course_id": 1313,
+    "name": "Willowcreek Golf Club - Willows | 9 Hole Course Only",
+    "state": "NY",
+    "city": "Big Flats",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "bartramtrail",
+    "course_id": 1405,
+    "name": "Bartram Trail Golf Club",
+    "state": "GA",
+    "city": "Evans",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "healdsburg",
+    "course_id": 20,
+    "name": "Healdsburg Golf Club",
+    "state": "CA",
+    "city": "Healdsburg",
+    "tee_times": 57,
+    "sample_price": 36.0
+  },
+  {
+    "subdomain": "territorygc",
+    "course_id": 807,
+    "name": "Territory Golf Club",
+    "state": "MN",
+    "city": "St. Cloud",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "sewanee",
+    "course_id": 1283,
+    "name": "Course at Sewanee",
+    "state": "TN",
+    "city": "Sewanee",
+    "tee_times": 39,
+    "sample_price": 80.0
+  },
+  {
+    "subdomain": "pointgolfclub",
+    "course_id": 620,
+    "name": "Point University Golf Club",
+    "state": "Alabama",
+    "city": "Lanett",
+    "tee_times": 71,
+    "sample_price": 27.28
+  },
+  {
+    "subdomain": "palmergc",
+    "course_id": 1631,
+    "name": "Palmer Municipal GC, AK",
+    "state": "AK",
+    "city": "Palmer",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "bowdengolfcourse",
+    "course_id": 1511,
+    "name": "Bowden Golf Course, GA",
+    "state": "GA",
+    "city": "Macon",
+    "tee_times": 68,
+    "sample_price": 13.0
+  },
+  {
+    "subdomain": "hinckleyhillsgolf",
+    "course_id": 1021,
+    "name": "Hinckley Hills Golf Course",
+    "state": "Ohio",
+    "city": "Hinckley",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "cityofmadisongolf",
+    "course_id": 659,
+    "name": "City of Madison - Simulator",
+    "state": "WI",
+    "city": "Madison",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "cityofmadisongolf",
+    "course_id": 808,
+    "name": "City of Madison - Odana Hills Golf Course",
+    "state": "WI",
+    "city": "Madison",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "cityofmadisongolf",
+    "course_id": 809,
+    "name": "City of Madison - Yahara Hills East",
+    "state": "WI",
+    "city": "Madison",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "cityofmadisongolf",
+    "course_id": 810,
+    "name": "City of Madison - Yahara Hills West",
+    "state": "WI",
+    "city": "Madison",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "cityofmadisongolf",
+    "course_id": 811,
+    "name": "City of Madison - The Glen Golf Park",
+    "state": "WI",
+    "city": "Madison",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "cityofmadisongolf",
+    "course_id": 812,
+    "name": "City of Madison - Monona Golf Course",
+    "state": "WI",
+    "city": "Madison",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "sunsetridge",
+    "course_id": 232,
+    "name": "Sunset Ridge - Sunset Ridge",
+    "state": "ME",
+    "city": "Westbrook",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "sunsetridge",
+    "course_id": 647,
+    "name": "Sunset Ridge - Sunset Ridge Den SIM",
+    "state": "ME",
+    "city": "Westbrook",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "sunsetridge",
+    "course_id": 1157,
+    "name": "Sunset Ridge - DISC GOLF",
+    "state": "ME",
+    "city": "Westbrook",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "coffingolf",
+    "course_id": 1104,
+    "name": "Coffin Golf Course - Coffin Golf Course",
+    "state": "IN",
+    "city": "Indianapolis",
+    "tee_times": 60,
+    "sample_price": 39.0
+  },
+  {
+    "subdomain": "coffingolf",
+    "course_id": 1245,
+    "name": "Coffin Golf Course - Teaching Lessons Only",
+    "state": "IN",
+    "city": "Indianapolis",
+    "tee_times": 12,
+    "sample_price": 0.0
+  },
+  {
+    "subdomain": "coffingolf",
+    "course_id": 1748,
+    "name": "Coffin Golf Course - Riverside Golf Academy",
+    "state": "IN",
+    "city": "Indianapolis",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "hiddengreensnorthgc",
+    "course_id": 1514,
+    "name": "Hidden Greens North Golf Course, WI",
+    "state": "WI",
+    "city": "Solon Springs",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "heartofthevalley",
+    "course_id": 1523,
+    "name": "Heart of the Valley Golf Club, MN - Heart of the Valley Golf Club",
+    "state": "MN",
+    "city": "Ada",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "heartofthevalley",
+    "course_id": 1533,
+    "name": "Heart of the Valley Golf Club, MN - Simulator",
+    "state": "MN",
+    "city": "Ada",
+    "tee_times": 13,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "dandefarmsgolf",
+    "course_id": 833,
+    "name": "Dande Farms Golf Course",
+    "state": "NY",
+    "city": "Akron",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "arrowheadwny",
+    "course_id": 913,
+    "name": "Arrowhead Golf Course Akron, NY",
+    "state": "New York",
+    "city": "Akron",
+    "tee_times": 0,
+    "sample_price": 0
+  },
+  {
+    "subdomain": "meadowview",
+    "course_id": 46,
+    "name": "Meadowview Golf Course",
+    "state": "IL",
+    "city": "Mattoon",
+    "tee_times": 40,
+    "sample_price": 34.0
+  }
+]

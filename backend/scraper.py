@@ -1,10 +1,14 @@
 import httpx
 import re
+import asyncio
+import time
 from datetime import datetime
 
 from courses_chronogolf import CHRONOGOLF_COURSES
 from courses_membersports import MEMBERSPORTS_COURSES
 from courses_golfnow import GOLFNOW_COURSES
+from courses_foreup import FOREUP_COURSES
+from courses_teesnap import TEESNAP_COURSES
 
 # MemberSports config
 MEMBERSPORTS_API_URL = "https://api.membersports.com/api/v1/golfclubs/onlineBookingTeeTimes"
@@ -19,6 +23,12 @@ GOLFNOW_BASE_URL = "https://www.golfnow.com"
 GOLFNOW_API_URL = "https://www.golfnow.com/api/tee-times/tee-time-results"
 _golfnow_token = None
 
+# ForeUP config
+FOREUP_API_URL = "https://foreupsoftware.com/index.php/api/booking/times"
+
+# Teesnap config
+# (no global state needed — each request gets a fresh session)
+
 # Mutable API key for MemberSports (can be refreshed)
 _api_key = "A9814038-9E19-4683-B171-5A06B39147FC"
 
@@ -29,6 +39,10 @@ COURSES = [
     {**course, "provider": "membersports", "id": f"ms:{course['club_id']}:{course['course_id']}"} for course in MEMBERSPORTS_COURSES
 ] + [
     {**course, "provider": "golfnow", "id": f"gn:{course['facility_id']}"} for course in GOLFNOW_COURSES
+] + [
+    {**course, "provider": "foreup", "id": f"fu:{course['course_id']}"} for course in FOREUP_COURSES
+] + [
+    {**course, "provider": "teesnap", "id": f"ts:{course['subdomain']}:{course['course_id']}"} for course in TEESNAP_COURSES
 ]
 
 def get_membersports_headers():
@@ -192,16 +206,15 @@ async def fetch_golfnow_tee_times(facility_id: int, date: str, retry: bool = Tru
         "Date": formatted_date,
         "SearchType": 1,
         "Radius": 35,
-        "Latitude": 39.7,  # Denver area default
+        "Latitude": 39.7,
         "Longitude": -104.9,
-        "Players": "1",
-        "Holes": "3",
-        "TimePeriod": 3,
+        "Players": 0,
+        "Holes": 3,
         "RateType": "all",
-        "TimeMin": "10",
-        "TimeMax": "42",
-        "PriceMin": "0",
-        "PriceMax": "10000",
+        "TimeMin": 10,
+        "TimeMax": 42,
+        "PriceMin": 0,
+        "PriceMax": 10000,
         "PageSize": 30,
         "PageNumber": 0,
         "View": "Grouping",
@@ -209,11 +222,10 @@ async def fetch_golfnow_tee_times(facility_id: int, date: str, retry: bool = Tru
         "SortDirection": 0,
         "SortByRollup": "Date.MinDate",
         "BestDealsOnly": False,
+        "PromotedCampaignsOnly": False,
         "FacilityType": 0,
         "ExcludeFeaturedFacilities": True,
         "TeeTimeCount": 20,
-        "Q": "denver",
-        "QC": "GeoLocation",
         "CurrentClientDate": current_date,
     }
     
@@ -246,16 +258,58 @@ async def fetch_golfnow_tee_times(facility_id: int, date: str, retry: bool = Tru
         print(f"GolfNow fetch error: {e}")
         return {"ttResults": {"teeTimes": []}}
 
+async def fetch_foreup_tee_times(course_id: int, schedule_id: int, booking_class: int, date: str):
+    """Fetch tee times from ForeUP for a specific course."""
+    # Format date as MM-DD-YYYY
+    try:
+        dt = datetime.strptime(date, "%Y-%m-%d")
+        formatted_date = dt.strftime("%m-%d-%Y")
+    except:
+        formatted_date = date
+    
+    params = {
+        "time": "all",
+        "date": formatted_date,
+        "holes": "all",
+        "players": 0,
+        "booking_class": booking_class,
+        "schedule_id": schedule_id,
+        "specials_only": 0,
+        "api_key": "no_limits",
+    }
+    
+    try:
+        async with httpx.AsyncClient() as client:
+            resp = await client.get(FOREUP_API_URL, params=params, timeout=15.0)
+            if resp.status_code == 200:
+                return resp.json()
+            return []
+    except Exception as e:
+        print(f"ForeUP fetch error: {e}")
+        return []
+
 async def get_available_times(course: dict, date: str):
     """Unified function to get available times from any provider."""
     provider = course.get("provider", "chronogolf")
     
     if provider == "membersports":
-        return await get_membersports_times(course, date)
+        results = await get_membersports_times(course, date)
     elif provider == "golfnow":
-        return await get_golfnow_times(course, date)
+        results = await get_golfnow_times(course, date)
+    elif provider == "foreup":
+        results = await get_foreup_times(course, date)
+    elif provider == "teesnap":
+        results = await get_teesnap_times(course, date)
     else:
-        return await get_chronogolf_times(course, date)
+        results = await get_chronogolf_times(course, date)
+
+    # Filter out past tee times for today
+    today = datetime.utcnow().strftime("%Y-%m-%d")
+    if date == today:
+        now_minutes = datetime.utcnow().hour * 60 + datetime.utcnow().minute
+        results = [t for t in results if t.get("time_minutes", 0) > now_minutes]
+
+    return results
 
 async def get_membersports_times(course: dict, date: str):
     data = await fetch_membersports_tee_times(
@@ -354,4 +408,165 @@ async def get_golfnow_times(course: dict, date: str):
             "scraped_at": datetime.utcnow().isoformat()
         })
     
+    return available
+
+async def get_foreup_times(course: dict, date: str):
+    """Parse ForeUP API response into standard format."""
+    data = await fetch_foreup_tee_times(
+        course["course_id"],
+        course["schedule_id"],
+        course["booking_class"],
+        date
+    )
+    available = []
+    
+    if not isinstance(data, list):
+        return available
+    
+    for tt in data:
+        # Parse time from "2026-02-01 13:50" format
+        time_str = tt.get("time", "")
+        try:
+            dt = datetime.strptime(time_str, "%Y-%m-%d %H:%M")
+            time_minutes = dt.hour * 60 + dt.minute
+        except:
+            continue
+        
+        available.append({
+            "course_id": str(course["course_id"]),
+            "course_name": tt.get("course_name", course["name"]),
+            "date": date,
+            "time_minutes": time_minutes,
+            "time_display": minutes_to_time(time_minutes),
+            "spots_available": tt.get("available_spots", 4),
+            "price": tt.get("green_fee", 0),
+            "holes": tt.get("teesheet_holes", 18),
+            "scraped_at": datetime.utcnow().isoformat()
+        })
+    
+    return available
+
+_teesnap_sessions = {}  # subdomain -> (decoded_token, cookies_dict, timestamp)
+
+async def fetch_teesnap_tee_times(subdomain: str, course_id: int, date: str):
+    """Fetch tee times from Teesnap, caching session cookies to avoid Cloudflare 403s."""
+    from urllib.parse import unquote
+
+    BROWSER_HEADERS = {
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "Sec-Fetch-Dest": "document",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Site": "none",
+        "Sec-Fetch-User": "?1",
+        "Upgrade-Insecure-Requests": "1",
+    }
+    params = {
+        "course": course_id,
+        "date": date,
+        "players": 4,
+        "holes": 9,
+        "addons": "off",
+    }
+
+    try:
+        # Use cached session if fresh (5 min TTL)
+        cached = _teesnap_sessions.get(subdomain)
+        if not cached or time.time() - cached[2] > 300:
+            async with httpx.AsyncClient(follow_redirects=True, headers=BROWSER_HEADERS) as client:
+                for attempt in range(3):
+                    await client.get(f"https://{subdomain}.teesnap.net/", timeout=15.0)
+                    if client.cookies.get("XSRF-TOKEN"):
+                        break
+                    await asyncio.sleep(1 + attempt)
+                raw_token = client.cookies.get("XSRF-TOKEN")
+                if not raw_token:
+                    print(f"Teesnap: no XSRF token for {subdomain} after 3 attempts")
+                    return {}
+                cached = (unquote(raw_token), dict(client.cookies), time.time())
+                _teesnap_sessions[subdomain] = cached
+
+        token, cookies = cached[0], cached[1]
+        async with httpx.AsyncClient(follow_redirects=True, headers=BROWSER_HEADERS, cookies=cookies) as client:
+            resp = await client.get(
+                f"https://{subdomain}.teesnap.net/customer-api/teetimes-day",
+                params=params, timeout=15.0,
+                headers={"Accept": "application/json", "Referer": f"https://{subdomain}.teesnap.net/", "X-XSRF-TOKEN": token},
+            )
+            if resp.status_code == 200:
+                return resp.json()
+            # Stale session — clear cache and retry once
+            _teesnap_sessions.pop(subdomain, None)
+            async with httpx.AsyncClient(follow_redirects=True, headers=BROWSER_HEADERS) as client2:
+                await client2.get(f"https://{subdomain}.teesnap.net/", timeout=15.0)
+                raw = client2.cookies.get("XSRF-TOKEN")
+                if raw:
+                    t2 = unquote(raw)
+                    _teesnap_sessions[subdomain] = (t2, dict(client2.cookies), time.time())
+                    r2 = await client2.get(
+                        f"https://{subdomain}.teesnap.net/customer-api/teetimes-day",
+                        params=params, timeout=15.0,
+                        headers={"Accept": "application/json", "Referer": f"https://{subdomain}.teesnap.net/", "X-XSRF-TOKEN": t2},
+                    )
+                    if r2.status_code == 200:
+                        return r2.json()
+            return {}
+    except Exception as e:
+        _teesnap_sessions.pop(subdomain, None)
+        print(f"Teesnap fetch error ({subdomain}): {e}")
+        return {}
+
+async def get_teesnap_times(course: dict, date: str):
+    """Parse Teesnap API response into standard format."""
+    data = await fetch_teesnap_tee_times(course["subdomain"], course["course_id"], date)
+    available = []
+
+    tee_times_data = data.get("teeTimes", {})
+    tee_times = tee_times_data.get("teeTimes", [])
+    bookings = tee_times_data.get("bookings", [])
+    booking_golfers = {b["bookingId"]: len(b.get("golfers", [])) for b in bookings}
+
+    for tt in tee_times:
+        # Get 18-hole price (fall back to first price)
+        price = 0
+        for p in tt.get("prices", []):
+            if p.get("roundType") == "EIGHTEEN_HOLE":
+                price = float(p.get("price", 0))
+                break
+        if not price and tt.get("prices"):
+            price = float(tt["prices"][0].get("price", 0))
+
+        # Time is at top level of each entry
+        time_str = tt.get("teeTime", "")
+        try:
+            dt = datetime.fromisoformat(time_str)
+            time_minutes = dt.hour * 60 + dt.minute
+        except:
+            continue
+
+        # Check if held/unavailable
+        sections = tt.get("teeOffSections", [])
+        if sections and sections[0].get("isHeld"):
+            continue
+
+        # Calculate available spots from bookings
+        section_bookings = sections[0].get("bookings", []) if sections else []
+        taken = sum(booking_golfers.get(bid, 0) for bid in section_bookings)
+        spots = 4 - taken
+        if spots <= 0:
+            continue
+
+        available.append({
+            "course_id": str(course["course_id"]),
+            "course_name": course["name"],
+            "date": date,
+            "time_minutes": time_minutes,
+            "time_display": minutes_to_time(time_minutes),
+            "spots_available": spots,
+            "price": price,
+            "holes": 18,
+            "scraped_at": datetime.utcnow().isoformat()
+        })
+
     return available

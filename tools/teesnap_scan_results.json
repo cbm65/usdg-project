@@ -1,0 +1,602 @@
+[
+  {
+    "subdomain": "meadowlakegolf",
+    "status": 200,
+    "title": "Meadow Lake Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Meadow Lake Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "nngolfclub",
+    "status": 200,
+    "title": "Newport News Golf Club at Deer Run, VA | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Newport News Golf Club at Deer Run, VA | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "hudsonohus",
+    "status": 200,
+    "title": "Ellsworth Meadows Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Ellsworth Meadows Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "oceanagolfclub",
+    "status": 200,
+    "title": "Oceana Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Oceana Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "theoaksgolfcourse",
+    "status": 200,
+    "title": "The Oaks | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "The Oaks | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "greenoaksgc",
+    "status": 200,
+    "title": "Green Oaks GC | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Green Oaks GC | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "golfbattleground",
+    "status": 200,
+    "title": "Battleground Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Battleground Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "denisongolfclub",
+    "status": 200,
+    "title": "Denison Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Denison Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "hollydotgolf",
+    "status": 200,
+    "title": "Hollydot Golf Course, CO | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Hollydot Golf Course, CO | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "diablohillsgc",
+    "status": 200,
+    "title": "Diablo Hills Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Diablo Hills Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "worthingtonmanor",
+    "status": 200,
+    "title": "Worthington Manor Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Worthington Manor Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "grinnell",
+    "status": 200,
+    "title": "Grinnell College Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Grinnell College Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "chenangocommons",
+    "status": 200,
+    "title": "Chenango Commons Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Chenango Commons Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "sandymeadows",
+    "status": 200,
+    "title": "Sandy Meadows Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Sandy Meadows Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "greenharborgc",
+    "status": 200,
+    "title": "Green Harbor Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Green Harbor Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "blackwoodgc",
+    "status": 200,
+    "title": "Blackwood GC | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Blackwood GC | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "mandanparks",
+    "status": 200,
+    "title": "Prairie West Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Prairie West Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "chemawagolf",
+    "status": 200,
+    "title": "Chemawa Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Chemawa Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "forsythgc",
+    "status": 200,
+    "title": "Forsyth Golf Club, GA | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Forsyth Golf Club, GA | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "lakeforkgc",
+    "status": 200,
+    "title": "Lake Fork Golf Course, TX | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Lake Fork Golf Course, TX | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "osceolagolfcoursefl",
+    "status": 200,
+    "title": "Osceola Golf Course, FL | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Osceola Golf Course, FL | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "golftheloaf",
+    "status": 200,
+    "title": "Sugar Loaf - The Old Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Sugar Loaf - The Old Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "harborlinksgc",
+    "status": 200,
+    "title": "Harbor Links Golf Club, IN | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Harbor Links Golf Club, IN | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "bransonhillsgolfclub",
+    "status": 200,
+    "title": "Branson Hills Golf Club, MO | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Branson Hills Golf Club, MO | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "thelegendclubs",
+    "status": 200,
+    "title": "Unkown Property",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Unkown Property",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "golfprairiewinds",
+    "status": 200,
+    "title": "Prairie Winds Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Prairie Winds Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "dogwoodlakesgc",
+    "status": 200,
+    "title": "Dogwood Lakes Golf Club, FL | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Dogwood Lakes Golf Club, FL | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "hiddenhillsgc",
+    "status": 200,
+    "title": "Hidden Hills Golf Club, OH | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Hidden Hills Golf Club, OH | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "edmundsongc",
+    "status": 200,
+    "title": "Edmundson Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Edmundson Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "timberlake",
+    "status": 200,
+    "title": "Timberlake Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Timberlake Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "oldcapitalgolf",
+    "status": 200,
+    "title": "Old Capital Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Old Capital Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "shakerrungolfclub",
+    "status": 200,
+    "title": "Shaker Run Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Shaker Run Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "pinespringsgolf",
+    "status": 200,
+    "title": "Pine Springs Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Pine Springs Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "sebringgolfclub",
+    "status": 200,
+    "title": "Sebring Municipal Golf Course, FL | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Sebring Municipal Golf Course, FL | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "livingstonmunicipal",
+    "status": 200,
+    "title": "Livingston Municipal GC | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Livingston Municipal GC | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "adamsmunigolf",
+    "status": 200,
+    "title": "Adam&#039;s Municipal Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Adam&#039;s Municipal Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "proctorgc",
+    "status": 200,
+    "title": "Proctor Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Proctor Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "riversidegolfcourseme",
+    "status": 200,
+    "title": "Riverside Golf Club, ME | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Riverside Golf Club, ME | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "moongolfclub",
+    "status": 200,
+    "title": "Moon Golf Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Moon Golf Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "mccormickcreekgc",
+    "status": 200,
+    "title": "McCormick Creek Municipal Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "McCormick Creek Municipal Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "perumunicipalgolfcourse",
+    "status": 200,
+    "title": "Peru Municipal Golf Course | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Peru Municipal Golf Course | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "antelopevalleycountryclub",
+    "status": 200,
+    "title": "Antelope Valley Country Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Antelope Valley Country Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "countryclubofsebring",
+    "status": 200,
+    "title": "The Country Club of Sebring, FL | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "The Country Club of Sebring, FL | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "wahkonsa",
+    "status": 200,
+    "title": "Wahkonsa Country Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Wahkonsa Country Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "lancastercountryclub",
+    "status": 200,
+    "title": "Lancaster Country Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Lancaster Country Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "orleanscc",
+    "status": 200,
+    "title": "Orleans Country Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Orleans Country Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "sandcanyoncc",
+    "status": 200,
+    "title": "Sand Canyon Country Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Sand Canyon Country Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "parcountryclub",
+    "status": 200,
+    "title": "Par Country Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Par Country Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "pineridgegolf",
+    "status": 200,
+    "title": "Pine Ridge Country Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Pine Ridge Country Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  },
+  {
+    "subdomain": "kerrlakecountryclub",
+    "status": 200,
+    "title": "Kerr Lake Country Club | Teetimes Page",
+    "courses": [
+      {
+        "course_id": 0,
+        "name": "Kerr Lake Country Club | Teetimes Page",
+        "note": "needs_manual_check"
+      }
+    ]
+  }
+]
