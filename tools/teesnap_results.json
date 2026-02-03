@@ -1,0 +1,107 @@
+[
+  {
+    "subdomain": "bartramtrail",
+    "property_name": "Bartram Trail Golf Club",
+    "city": "Evans",
+    "state": "GA",
+    "latitude": "33.5140582",
+    "longitude": "-82.2202719",
+    "courses": [
+      {
+        "course_id": 1405,
+        "name": "Bartram Trail Golf Club",
+        "key": "bartramtrail"
+      }
+    ]
+  },
+  {
+    "subdomain": "bowdengolfcourse",
+    "property_name": "Bowden Golf Course, GA",
+    "city": "Macon",
+    "state": "GA",
+    "latitude": "32.8640562",
+    "longitude": "-83.5702259",
+    "courses": [
+      {
+        "course_id": 1511,
+        "name": "Bowden Golf Course",
+        "key": "bowdengolfcourse"
+      }
+    ]
+  },
+  {
+    "subdomain": "belmontgc",
+    "property_name": "Belmont Golf Club",
+    "city": "Downers Grove",
+    "state": "IL",
+    "latitude": "41.7983342",
+    "longitude": "-88.04172210000002",
+    "courses": [
+      {
+        "course_id": 697,
+        "name": "Belmont Golf Club",
+        "key": "belmontgc"
+      }
+    ]
+  },
+  {
+    "subdomain": "belgradelakesgolf",
+    "property_name": "Belgrade Lakes Golf Club",
+    "city": "Belgrade Lakes",
+    "state": "Maine",
+    "latitude": "32.767340",
+    "longitude": "-96.722120",
+    "courses": [
+      {
+        "course_id": 929,
+        "name": "Belgrade Lakes Golf Club",
+        "key": "belgradelakesgolf"
+      }
+    ]
+  },
+  {
+    "subdomain": "arrowheadwny",
+    "property_name": "Arrowhead Golf Course Akron, NY",
+    "city": "Akron",
+    "state": "New York",
+    "latitude": "43.011738",
+    "longitude": "-78.527023",
+    "courses": [
+      {
+        "course_id": 913,
+        "name": "Arrowhead Golf Course",
+        "key": "arrowheadwny"
+      }
+    ]
+  },
+  {
+    "subdomain": "ashlandgolfclub",
+    "property_name": "Ashland Golf Club",
+    "city": "Ashland",
+    "state": "OH",
+    "latitude": "40.852857",
+    "longitude": "-82.306026",
+    "courses": [
+      {
+        "course_id": 261,
+        "name": "Ashland Golf Club",
+        "key": "ashlandgolfclub"
+      }
+    ]
+  },
+  {
+    "subdomain": "buckskingolfclub",
+    "property_name": "Buckskin Golf Club",
+    "city": "Richland",
+    "state": "WA",
+    "latitude": "46.2960845",
+    "longitude": "-119.30888900000002",
+    "courses": [
+      {
+        "course_id": 571,
+        "name": "Buckskin Golf Club",
+        "key": "golfcourse"
+      }
+    ]
+  }
+]

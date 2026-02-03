@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useTransition } from 'react'
 
 const TIMES = [
   { label: "6:00 AM", minutes: 360 },
@@ -17,7 +17,7 @@ const TIMES = [
 
 function CoursePage({ course, date, setDate, onBack, apiUrl }) {
   const [teeTimes, setTeeTimes] = useState([])
-  const [loading, setLoading] = useState(false)
+  const [isPending, startTransition] = useTransition()
   const [showAlertForm, setShowAlertForm] = useState(false)
   const [alertPhone, setAlertPhone] = useState('')
   const [alertTimeStart, setAlertTimeStart] = useState(420)
@@ -31,13 +31,18 @@ function CoursePage({ course, date, setDate, onBack, apiUrl }) {
   }
 
   useEffect(() => {
-    setLoading(true)
-    fetch(`${apiUrl}/api/tee-times/${encodeURIComponent(course.id)}/${date}`)
-      .then(r => r.json())
-      .then(setTeeTimes)
-      .catch(console.error)
-      .finally(() => setLoading(false))
-  }, [course.id, date])
+    let active = true
+    startTransition(async () => {
+      try {
+        const r = await fetch(`${apiUrl}/api/tee-times/${encodeURIComponent(course.id)}/${date}`)
+        const data = await r.json()
+        if (active) setTeeTimes(data)
+      } catch (e) {
+        console.error(e)
+      }
+    })
+    return () => { active = false }
+  }, [course.id, date, apiUrl])
 
   const createAlert = async () => {
     const digits = alertPhone.replace(/\D/g, '')
@@ -75,7 +80,9 @@ function CoursePage({ course, date, setDate, onBack, apiUrl }) {
   }
 
   const openBooking = () => {
-    if (course.provider === 'membersports') {
+    if (course.booking_url) {
+      window.open(course.booking_url, '_blank')
+    } else if (course.provider === 'membersports') {
       window.open(`https://app.membersports.com/tee-times/${course.club_id}/${course.course_id}/${course.config_type}/${course.group_id}/0`, '_blank')
     } else if (course.provider === 'golfnow') {
       const slug = course.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-+$/, '')
@@ -84,6 +91,8 @@ function CoursePage({ course, date, setDate, onBack, apiUrl }) {
       window.open(`https://foreupsoftware.com/index.php/booking/${course.course_id}#/teetimes`, '_blank')
     } else if (course.provider === 'teesnap') {
       window.open(`https://${course.subdomain}.teesnap.net/?date=${date}`, '_blank')
+    } else if (course.provider === 'ezlinks') {
+      window.open(`https://${course.subdomain}.ezlinksgolf.com/index.html#/search`, '_blank')
     } else {
       window.open(`https://www.chronogolf.com/club/${course.booking_slug}?date=${date}`, '_blank')
     }
@@ -163,7 +172,7 @@ function CoursePage({ course, date, setDate, onBack, apiUrl }) {
           </div>
         )}
 
-        {loading ? (
+        {isPending ? (
           <div className="loading-state">
             <div className="spinner" />
             <p>Finding tee times...</p>
@@ -183,17 +192,18 @@ function CoursePage({ course, date, setDate, onBack, apiUrl }) {
             <div className="tee-times-list">
               {teeTimes.map((t, i) => (
                 <div key={i} className="tee-time-card" onClick={openBooking}>
-                  <div className="tt-time">{t.time_display}</div>
-                  <div className="tt-tags">
-                    <span className="tt-tag holes">{t.holes}h</span>
-                    <span className={`tt-tag spots ${t.spots_available <= 1 ? 'low' : ''}`}>
+                  <div className="tt-left">
+                    <div className="tt-time">{t.time_display}</div>
+                    <span className="tt-holes">{t.holes} holes</span>
+                  </div>
+                  <div className="tt-right">
+                    <div className={`tt-price ${t.price ? '' : 'no-price'}`}>
+                      {t.price ? `$${t.price}` : '—'}
+                    </div>
+                    <span className={`tt-spots ${t.spots_available <= 1 ? 'low' : ''}`}>
                       {t.spots_available} spot{t.spots_available !== 1 ? 's' : ''}
                     </span>
                   </div>
-                  <div className={`tt-price ${t.price ? '' : 'no-price'}`}>
-                    {t.price ? `$${t.price}` : '—'}
-                  </div>
-                  <div className="tt-arrow">›</div>
                 </div>
               ))}
             </div>

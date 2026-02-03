@@ -121,7 +121,6 @@ function App() {
                   const val = e.target.value
                   setQuery(val)
                   setSelectedCourse(null)
-                  if (!val) setSelectedCity(null)
                   setShowDropdown(true)
                 }}
                 onFocus={(e) => {

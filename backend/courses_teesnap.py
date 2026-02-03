@@ -28,5 +28,9 @@ TEESNAP_COURSES = [
     {'subdomain': 'stoneridgegc', 'course_id': 1320, 'name': 'StoneRidge Golf Course', 'state': 'AZ', 'city': 'Prescott Valley'},
     {'subdomain': 'sunsetridge', 'course_id': 232, 'name': 'Sunset Ridge Golf Course', 'state': 'ME', 'city': 'Westbrook'},
     {'subdomain': 'territorygc', 'course_id': 807, 'name': 'Territory Golf Club', 'state': 'MN', 'city': 'St. Cloud'},
-    {'subdomain': 'willowcreekgolfclub', 'course_id': 1219, 'name': 'Willowcreek Golf Club', 'state': 'NY', 'city': 'Big Flats'}
+    {'subdomain': 'willowcreekgolfclub', 'course_id': 1219, 'name': 'Willowcreek Golf Club', 'state': 'NY', 'city': 'Big Flats'},
+    {'subdomain': 'ashlandgolfclub', 'course_id': 261, 'name': 'Ashland Golf Club', 'state': 'OH', 'city': 'Ashland'},
+    {'subdomain': 'belmontgc', 'course_id': 697, 'name': 'Belmont Golf Club', 'state': 'IL', 'city': 'Downers Grove'},
+    {'subdomain': 'belgradelakesgolf', 'course_id': 929, 'name': 'Belgrade Lakes Golf Club', 'state': 'ME', 'city': 'Belgrade Lakes'},
+    {'subdomain': 'buckskingolfclub', 'course_id': 571, 'name': 'Buckskin Golf Club', 'state': 'WA', 'city': 'Richland'},
 ]
