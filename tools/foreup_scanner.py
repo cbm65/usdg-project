@@ -59,19 +59,25 @@ def extract_params_from_page(course_id: int) -> dict | None:
             name_match = re.search(r'<title>([^<]+)</title>', html)
             course_name = name_match.group(1).replace(' - Online Booking', '').strip() if name_match else f"Course {course_id}"
             
-            # Try to extract state from various sources
+            # Try to extract city and state from various sources
             state = None
+            city = None
             
             # Method 1: Look for state in address patterns (City, ST 12345)
-            addr_match = re.search(r'[A-Za-z\s]+,\s*([A-Z]{2})\s+\d{5}', html)
+            addr_match = re.search(r'([A-Za-z\s]+),\s*([A-Z]{2})\s+\d{5}', html)
             if addr_match:
-                state = addr_match.group(1)
+                city = addr_match.group(1).strip()
+                state = addr_match.group(2)
             
-            # Method 2: Look for state in JSON data
+            # Method 2: Look for city/state in JSON data
             if not state:
                 state_match = re.search(r'"state"\s*:\s*"([A-Z]{2})"', html)
                 if state_match:
                     state = state_match.group(1)
+            if not city:
+                city_match = re.search(r'"city"\s*:\s*"([^"]+)"', html)
+                if city_match:
+                    city = city_match.group(1)
             
             # Method 3: Look for state in meta tags or schema markup
             if not state:
@@ -91,6 +97,7 @@ def extract_params_from_page(course_id: int) -> dict | None:
                     "name": course_name,
                     "schedule_id": int(schedule_match.group(1)),
                     "booking_class": int(booking_class_match.group(1)) if booking_class_match else 0,
+                    "city": city,
                     "state": state,
                     "domain": base_url.split('/index.php')[0],
                 }
@@ -135,12 +142,8 @@ def test_tee_times(params: dict, date: str) -> dict | None:
 
 
 def scan_course(course_id: int, date: str) -> dict | None:
-    """Full scan: extract params then test tee times."""
-    params = extract_params_from_page(course_id)
-    if not params:
-        return None
-    
-    return test_tee_times(params, date)
+    """Full scan: extract params from booking page."""
+    return extract_params_from_page(course_id)
 
 
 def scan_range(start_id: int, end_id: int, date: str, workers: int = 10) -> list:
@@ -163,7 +166,7 @@ def scan_range(start_id: int, end_id: int, date: str, workers: int = 10) -> list
                 result = future.result()
                 if result:
                     found.append(result)
-                    print(f"[{checked}/{total}] ✓ {result['name']} (ID: {cid}, {result['tee_times']} times, ${result['sample_price']})")
+                    print(f"[{checked}/{total}] ✓ {result['name']} (ID: {cid}, {result.get('city', '?')}, {result.get('state', '?')})")
                 elif checked % 100 == 0:
                     print(f"[{checked}/{total}] Scanning... ({len(found)} found so far)")
             except Exception as e:
@@ -217,11 +220,9 @@ def main():
     print("FOREUP_COURSES = [")
     for c in found:
         name = c['name'].replace('"', '\\"')
+        city = c.get('city') or ''
         state = c.get('state') or ''
-        if state:
-            print(f'    {{"course_id": {c["course_id"]}, "name": "{name}", "schedule_id": {c["schedule_id"]}, "booking_class": {c["booking_class"]}, "state": "{state}"}},')
-        else:
-            print(f'    {{"course_id": {c["course_id"]}, "name": "{name}", "schedule_id": {c["schedule_id"]}, "booking_class": {c["booking_class"]}}},')
+        print(f'    {{"course_id": {c["course_id"]}, "name": "{name}", "schedule_id": {c["schedule_id"]}, "booking_class": {c["booking_class"]}, "city": "{city}", "state": "{state}"}},')
     print("]")
 
 

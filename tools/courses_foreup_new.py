@@ -1,0 +1,2 @@
+FOREUP_NEW_COURSES = [
+]

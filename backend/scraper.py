@@ -288,20 +288,32 @@ async def fetch_foreup_tee_times(course_id: int, schedule_id: int, booking_class
         print(f"ForeUP fetch error: {e}")
         return []
 
+# Simple in-memory cache: (course_id, date) -> (timestamp, results)
+_cache = {}
+CACHE_TTL = 120  # seconds
+
 async def get_available_times(course: dict, date: str):
     """Unified function to get available times from any provider."""
-    provider = course.get("provider", "chronogolf")
-    
-    if provider == "membersports":
-        results = await get_membersports_times(course, date)
-    elif provider == "golfnow":
-        results = await get_golfnow_times(course, date)
-    elif provider == "foreup":
-        results = await get_foreup_times(course, date)
-    elif provider == "teesnap":
-        results = await get_teesnap_times(course, date)
+    cache_key = (course["id"], date)
+    now = time.time()
+    cached = _cache.get(cache_key)
+    if cached and now - cached[0] < CACHE_TTL:
+        results = cached[1]
     else:
-        results = await get_chronogolf_times(course, date)
+        provider = course.get("provider", "chronogolf")
+        
+        if provider == "membersports":
+            results = await get_membersports_times(course, date)
+        elif provider == "golfnow":
+            results = await get_golfnow_times(course, date)
+        elif provider == "foreup":
+            results = await get_foreup_times(course, date)
+        elif provider == "teesnap":
+            results = await get_teesnap_times(course, date)
+        else:
+            results = await get_chronogolf_times(course, date)
+        
+        _cache[cache_key] = (now, results)
 
     # Filter out past tee times for today
     today = datetime.utcnow().strftime("%Y-%m-%d")
