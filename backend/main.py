@@ -90,8 +90,10 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://localhost:5174",
+        "https://www.freeteetimealerts.com",
+        "https://freeteetimealerts.com",
         "https://www.denvertts303.com",
-        "https://denvertts303.com"
+        "https://denvertts303.com",
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -124,7 +126,7 @@ async def create_alert(alert: AlertCreate, db = Depends(get_db)):
     digits = ''.join(c for c in alert.phone if c.isdigit())
     if len(digits) < 10 or len(digits) > 11:
         raise HTTPException(status_code=400, detail="Invalid phone number")
-    
+
     # Normalize phone to +1XXXXXXXXXX format
     if len(digits) == 10:
         normalized_phone = f"+1{digits}"

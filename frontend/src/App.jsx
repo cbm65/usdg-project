@@ -5,7 +5,7 @@ import LandingPage from './LandingPage'
 import './App.css'
 
 const API_URL = import.meta.env.PROD
-  ? 'https://api.denvertts303.com'
+  ? 'https://api.freeteetimealerts.com'
   : 'http://localhost:8000'
 
 function App() {

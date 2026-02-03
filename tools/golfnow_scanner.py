@@ -1,106 +1,49 @@
 #!/usr/bin/env python3
 """
-GolfNow Course Scanner
-Discovers courses available through GolfNow API by searching geographic areas.
+GolfNow Course Scanner v2
+Discovers ALL GolfNow courses via two methods:
+  1. Sequential facility ID enumeration (primary - catches everything)
+  2. Improved geo search with pagination (fallback/supplement)
+
+Usage:
+  python golfnow_scanner.py                  # Enumerate IDs 1-25000
+  python golfnow_scanner.py --start 5000     # Resume from ID 5000
+  python golfnow_scanner.py --geo            # Run geo search instead
+  python golfnow_scanner.py --geo --dates 5  # Geo search with 5 Saturday dates
 """
 
 import httpx
 import json
 import re
 import time
+import argparse
 from datetime import datetime, timedelta
+from pathlib import Path
 
 BASE_URL = "https://www.golfnow.com"
 API_URL = "https://www.golfnow.com/api/tee-times/tee-time-results"
+CHECKPOINT_FILE = "golfnow_checkpoint.json"
+OUTPUT_FILE = "golfnow_courses.json"
 
-# Major US cities with coordinates for geographic search
-US_CITIES = [
-    # West
-    ("Seattle", 47.6062, -122.3321, "WA"),
-    ("Portland", 45.5152, -122.6784, "OR"),
-    ("San Francisco", 37.7749, -122.4194, "CA"),
-    ("Los Angeles", 34.0522, -118.2437, "CA"),
-    ("San Diego", 32.7157, -117.1611, "CA"),
-    ("Las Vegas", 36.1699, -115.1398, "NV"),
-    ("Phoenix", 33.4484, -112.0740, "AZ"),
-    ("Tucson", 32.2226, -110.9747, "AZ"),
-    ("Salt Lake City", 40.7608, -111.8910, "UT"),
-    ("Denver", 39.7392, -104.9903, "CO"),
-    ("Colorado Springs", 38.8339, -104.8214, "CO"),
-    ("Albuquerque", 35.0844, -106.6504, "NM"),
-    ("Boise", 43.6150, -116.2023, "ID"),
-    # Southwest
-    ("El Paso", 31.7619, -106.4850, "TX"),
-    ("San Antonio", 29.4241, -98.4936, "TX"),
-    ("Austin", 30.2672, -97.7431, "TX"),
-    ("Houston", 29.7604, -95.3698, "TX"),
-    ("Dallas", 32.7767, -96.7970, "TX"),
-    ("Fort Worth", 32.7555, -97.3308, "TX"),
-    ("Oklahoma City", 35.4676, -97.5164, "OK"),
-    ("Tulsa", 36.1540, -95.9928, "OK"),
-    # Midwest
-    ("Kansas City", 39.0997, -94.5786, "MO"),
-    ("St. Louis", 38.6270, -90.1994, "MO"),
-    ("Chicago", 41.8781, -87.6298, "IL"),
-    ("Milwaukee", 43.0389, -87.9065, "WI"),
-    ("Minneapolis", 44.9778, -93.2650, "MN"),
-    ("Des Moines", 41.5868, -93.6250, "IA"),
-    ("Omaha", 41.2565, -95.9345, "NE"),
-    ("Wichita", 37.6872, -97.3301, "KS"),
-    ("Indianapolis", 39.7684, -86.1581, "IN"),
-    ("Columbus", 39.9612, -82.9988, "OH"),
-    ("Cleveland", 41.4993, -81.6944, "OH"),
-    ("Cincinnati", 39.1031, -84.5120, "OH"),
-    ("Detroit", 42.3314, -83.0458, "MI"),
-    ("Grand Rapids", 42.9634, -85.6681, "MI"),
-    # South
-    ("New Orleans", 29.9511, -90.0715, "LA"),
-    ("Baton Rouge", 30.4515, -91.1871, "LA"),
-    ("Memphis", 35.1495, -90.0490, "TN"),
-    ("Nashville", 36.1627, -86.7816, "TN"),
-    ("Louisville", 38.2527, -85.7585, "KY"),
-    ("Birmingham", 33.5207, -86.8025, "AL"),
-    ("Atlanta", 33.7490, -84.3880, "GA"),
-    ("Jacksonville", 30.3322, -81.6557, "FL"),
-    ("Tampa", 27.9506, -82.4572, "FL"),
-    ("Orlando", 28.5383, -81.3792, "FL"),
-    ("Miami", 25.7617, -80.1918, "FL"),
-    ("Charlotte", 35.2271, -80.8431, "NC"),
-    ("Raleigh", 35.7796, -78.6382, "NC"),
-    ("Charleston", 32.7765, -79.9311, "SC"),
-    ("Columbia", 34.0007, -81.0348, "SC"),
-    ("Richmond", 37.5407, -77.4360, "VA"),
-    ("Virginia Beach", 36.8529, -75.9780, "VA"),
-    # Northeast
-    ("Washington DC", 38.9072, -77.0369, "DC"),
-    ("Baltimore", 39.2904, -76.6122, "MD"),
-    ("Philadelphia", 39.9526, -75.1652, "PA"),
-    ("Pittsburgh", 40.4406, -79.9959, "PA"),
-    ("Newark", 40.7357, -74.1724, "NJ"),
-    ("New York", 40.7128, -74.0060, "NY"),
-    ("Albany", 42.6526, -73.7562, "NY"),
-    ("Buffalo", 42.8864, -78.8784, "NY"),
-    ("Boston", 42.3601, -71.0589, "MA"),
-    ("Providence", 41.8240, -71.4128, "RI"),
-    ("Hartford", 41.7658, -72.6734, "CT"),
-    ("Portland ME", 43.6591, -70.2568, "ME"),
-    # Hawaii
-    ("Honolulu", 21.3069, -157.8583, "HI"),
-    ("Maui", 20.7984, -156.3319, "HI"),
-    # Additional coverage
-    ("Scottsdale", 33.4942, -111.9261, "AZ"),
-    ("Palm Springs", 33.8303, -116.5453, "CA"),
-    ("Myrtle Beach", 33.6891, -78.8867, "SC"),
-    ("Hilton Head", 32.2163, -80.7526, "SC"),
-    ("Naples", 26.1420, -81.7948, "FL"),
-    ("Sarasota", 27.3364, -82.5307, "FL"),
-    ("Palm Beach", 26.7056, -80.0364, "FL"),
-]
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+
+US_STATES = {
+    "AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "FL", "GA",
+    "HI", "ID", "IL", "IN", "IA", "KS", "KY", "LA", "ME", "MD",
+    "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH", "NJ",
+    "NM", "NY", "NC", "ND", "OH", "OK", "OR", "PA", "RI", "SC",
+    "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY",
+    "DC",
+}
 
 def get_token():
     """Fetch CSRF token from GolfNow."""
     try:
-        resp = httpx.get(f"{BASE_URL}/tee-times/search", timeout=15.0)
+        resp = httpx.get(f"{BASE_URL}/tee-times/search", headers=HEADERS, timeout=15.0, follow_redirects=True)
         match = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', resp.text)
         if match:
             return match.group(1)
@@ -108,15 +51,169 @@ def get_token():
         print(f"Error getting token: {e}")
     return None
 
-def search_area(token, lat, lon, radius=75):
+
+# ─── Method 1: Facility page enumeration ───
+
+def scan_facility(client, facility_id):
+    """Hit a facility page and extract course info from HTML."""
+    url = f"{BASE_URL}/tee-times/facility/{facility_id}/search"
+    try:
+        resp = client.get(url, timeout=12.0, follow_redirects=True)
+        if resp.status_code == 404:
+            return None
+        if resp.status_code != 200:
+            return "retry"
+
+        html = resp.text
+
+        # Get title — used for both name and not-found detection
+        title = ""
+        m = re.search(r'property="og:title"\s+content="([^"]+)"', html)
+        if m:
+            title = m.group(1).strip()
+        if not title:
+            m = re.search(r'<title[^>]*>([^<]+)</title>', html)
+            if m:
+                title = m.group(1).strip()
+
+        # Filter out not-found and error pages (return 200 but aren't real)
+        if not title or title in ("Page Not Found", "Error"):
+            return None
+
+        # Title format: "Course Name Tee Times - City ST"
+        name, city, state = title, "", ""
+        m = re.match(r'(.+?)\s+Tee Times\s*-\s*(.+?)\s+([A-Z]{2})$', title)
+        if m:
+            name = m.group(1).strip()
+            city = m.group(2).strip()
+            state = m.group(3)
+        else:
+            # Fallback: "Name - City ST" without "Tee Times"
+            name = title.replace(" Tee Times", "").strip()
+            m2 = re.match(r'(.+?)\s+-\s+(.+?)\s+([A-Z]{2})$', name)
+            if m2:
+                name = m2.group(1).strip()
+                city = m2.group(2).strip()
+                state = m2.group(3)
+
+        # Extract the canonical facility ID (in case of redirect)
+        actual_id = facility_id
+        m = re.search(r'/facility/(\d+)-', str(resp.url))
+        if m:
+            actual_id = int(m.group(1))
+
+        return {
+            "facility_id": actual_id,
+            "name": name,
+            "city": city,
+            "state": state,
+        }
+
+    except httpx.TimeoutException:
+        return "retry"
+    except Exception as e:
+        print(f"  Error on ID {facility_id}: {e}")
+        return "retry"
+
+
+def load_checkpoint():
+    """Load checkpoint from previous run."""
+    if Path(CHECKPOINT_FILE).exists():
+        with open(CHECKPOINT_FILE) as f:
+            return json.load(f)
+    return {"last_id": 0, "courses": {}}
+
+
+def save_checkpoint(last_id, courses):
+    """Save progress."""
+    with open(CHECKPOINT_FILE, "w") as f:
+        json.dump({"last_id": last_id, "courses": courses}, f)
+
+
+def run_enumeration(start_id=1, max_id=25000):
+    """Enumerate facility IDs to discover all courses."""
+    checkpoint = load_checkpoint()
+    courses = checkpoint.get("courses", {})
+    if start_id <= 1 and checkpoint.get("last_id", 0) > 0:
+        start_id = checkpoint["last_id"] + 1
+        print(f"Resuming from ID {start_id} ({len(courses)} courses found so far)")
+
+    consecutive_misses = 0
+    batch_found = 0
+
+    with httpx.Client(headers=HEADERS, follow_redirects=True, timeout=12.0) as client:
+        for fid in range(start_id, max_id + 1):
+            result = scan_facility(client, fid)
+
+            if result == "retry":
+                # Retry once after a pause
+                time.sleep(3)
+                result = scan_facility(client, fid)
+                if result == "retry":
+                    print(f"  Skipping ID {fid} after retry failure")
+                    result = None
+
+            if result and result != "retry":
+                key = str(result["facility_id"])
+                if key not in courses:
+                    courses[key] = result
+                    batch_found += 1
+                    consecutive_misses = 0
+                    if batch_found % 10 == 0:
+                        print(f"  [{fid}/{max_id}] Found {batch_found} new ({len(courses)} total): {result['name']} ({result['city']}, {result['state']})")
+                else:
+                    consecutive_misses = 0
+            else:
+                consecutive_misses += 1
+
+            # Progress every 500 IDs
+            if fid % 500 == 0:
+                us_count = sum(1 for c in courses.values() if c.get("state") in US_STATES)
+                print(f"  Progress: ID {fid}/{max_id} | {len(courses)} courses ({us_count} US) | {consecutive_misses} consecutive misses")
+                save_checkpoint(fid, courses)
+
+            # Rate limit
+            if result and result != "retry":
+                time.sleep(0.5)
+            else:
+                time.sleep(0.2)
+
+    save_checkpoint(max_id, courses)
+    return courses
+
+
+# ─── Method 2: Improved geo search ───
+
+# Dense US grid (~every 75 miles)
+US_GRID = []
+for lat in range(25, 50):  # 25°N to 49°N
+    for lon in range(-125, -67):  # 125°W to 67°W
+        US_GRID.append((lat, lon))
+# Add Hawaii and Alaska
+US_GRID.extend([(21.3, -157.8), (20.8, -156.3), (19.7, -155.1)])  # Hawaii
+US_GRID.extend([(61.2, -149.9), (64.8, -147.7), (58.3, -134.4)])  # Alaska
+
+
+def get_next_saturdays(count=1):
+    """Get the next N Saturday dates."""
+    today = datetime.now()
+    days_until_sat = (5 - today.weekday()) % 7
+    if days_until_sat == 0:
+        days_until_sat = 7
+    dates = []
+    for i in range(count):
+        sat = today + timedelta(days=days_until_sat + 7 * i)
+        dates.append(sat.strftime("%b %d %Y"))
+    return dates
+
+
+def search_area(client, token, lat, lon, date, page=0, radius=75):
     """Search for courses in a geographic area."""
-    tomorrow = (datetime.now() + timedelta(days=1)).strftime("%b %d %Y")
-    
     payload = {
         "Latitude": str(lat),
         "Longitude": str(lon),
         "Radius": str(radius),
-        "Date": tomorrow,
+        "Date": date,
         "Players": "2",
         "Holes": "3",
         "TimePeriod": 3,
@@ -126,14 +223,14 @@ def search_area(token, lat, lon, radius=75):
         "PriceMin": "0",
         "PriceMax": "10000",
         "PageSize": 100,
-        "PageNumber": 0,
+        "PageNumber": page,
         "SearchType": "GeoLocation",
         "SortBy": "Facilities.Distance",
         "View": "Course",
         "BestDealsOnly": False,
         "FacilityType": 0,
     }
-    
+
     headers = {
         "Content-Type": "application/json; charset=UTF-8",
         "Accept": "application/json",
@@ -142,171 +239,145 @@ def search_area(token, lat, lon, radius=75):
         "Origin": BASE_URL,
         "Referer": f"{BASE_URL}/tee-times/search",
     }
-    
+
     try:
-        resp = httpx.post(API_URL, json=payload, headers=headers, timeout=20.0)
+        resp = client.post(API_URL, json=payload, headers=headers, timeout=20.0)
         if resp.status_code == 200:
             return resp.json()
     except Exception as e:
-        print(f"Error searching area: {e}")
+        print(f"  Error searching ({lat}, {lon}): {e}")
     return None
+
 
 def extract_facilities(data):
     """Extract facility info from API response."""
-    facilities = []
-    
     if not isinstance(data, dict):
-        return facilities
-    
-    # Try multiple possible locations for facility data
-    # 1. ttResults.facilities
+        return []
     tt_results = data.get("ttResults", {})
-    if isinstance(tt_results, dict):
-        facs = tt_results.get("facilities", [])
-        facilities.extend(facs)
-    
-    # 2. Top-level facilities
-    if "facilities" in data:
-        facilities.extend(data["facilities"])
-    
-    # 3. Results array (area search format)
-    if "results" in data:
-        facilities.extend(data["results"])
-    
-    # 4. The response itself might be a list
-    if isinstance(data, list):
-        facilities.extend(data)
-    
-    # Debug: print keys if we found nothing
-    if not facilities and data:
-        print(f"    DEBUG keys: {list(data.keys())[:10]}")
-    
-    return facilities
+    if not isinstance(tt_results, dict):
+        return []
+    return tt_results.get("facilities", [])
 
-def main():
-    print("GolfNow Course Scanner")
-    print("=" * 50)
-    
-    # Get initial token
+
+def run_geo_search(num_dates=1):
+    """Run geographic search with pagination and multiple dates."""
     token = get_token()
     if not token:
         print("Failed to get token!")
-        return
-    print(f"Got token: {token[:30]}...")
-    
-    all_facilities = {}
-    
-    for i, (city, lat, lon, state) in enumerate(US_CITIES):
-        print(f"\n[{i+1}/{len(US_CITIES)}] Searching {city}, {state}...")
-        
-        # Refresh token periodically
-        if i > 0 and i % 10 == 0:
-            new_token = get_token()
-            if new_token:
-                token = new_token
-                print(f"  Refreshed token")
-        
-        data = search_area(token, lat, lon)
-        if not data:
-            print(f"  No data returned")
-            time.sleep(2)
-            continue
-        
-        # Debug response structure for first few cities
-        if i < 3:
-            print(f"    DEBUG response keys: {list(data.keys()) if isinstance(data, dict) else type(data)}")
-        
-        facilities = extract_facilities(data)
-        new_count = 0
-        
-        # Debug first facility structure
-        if facilities and i < 3:
-            print(f"    DEBUG first facility keys: {list(facilities[0].keys()) if isinstance(facilities[0], dict) else type(facilities[0])}")
-        
-        for fac in facilities:
-            if not isinstance(fac, dict):
-                continue
-            # Try different key names for facility ID
-            fac_id = fac.get("facilityId") or fac.get("FacilityId") or fac.get("facility_id") or fac.get("id")
-            if fac_id and fac_id not in all_facilities:
-                all_facilities[fac_id] = {
-                    "facility_id": fac_id,
-                    "name": fac.get("name", ""),
-                    "city": fac.get("address", {}).get("city", ""),
-                    "state": fac.get("address", {}).get("stateProvinceCode", ""),
-                    "tags": fac.get("tags", []),
-                    "latitude": fac.get("latitude"),
-                    "longitude": fac.get("longitude"),
-                }
-                new_count += 1
-        
-        print(f"  Found {len(facilities)} facilities, {new_count} new (total: {len(all_facilities)})")
-        time.sleep(1.5)  # Rate limiting
-    
-    # Summary
-    print("\n" + "=" * 50)
-    print(f"Total unique facilities: {len(all_facilities)}")
-    
-    # Count by tag
-    tag_counts = {}
-    for fac in all_facilities.values():
-        for tag in fac.get("tags", []):
-            tag_counts[tag] = tag_counts.get(tag, 0) + 1
-    
-    print("\nFacilities by tag:")
-    for tag, count in sorted(tag_counts.items(), key=lambda x: -x[1]):
-        print(f"  {tag}: {count}")
-    
-    # Count by state
-    state_counts = {}
-    for fac in all_facilities.values():
-        st = fac.get("state", "??")
-        state_counts[st] = state_counts.get(st, 0) + 1
-    
-    print("\nFacilities by state:")
-    for state, count in sorted(state_counts.items(), key=lambda x: -x[1])[:20]:
-        print(f"  {state}: {count}")
-    
-    # Save results
-    output_file = "golfnow_facilities.json"
-    with open(output_file, "w") as f:
-        json.dump(list(all_facilities.values()), f, indent=2)
-    print(f"\nSaved to {output_file}")
-    
-    # Generate Python file for EZLinks courses (tagged "EZL")
-    ezl_courses = [f for f in all_facilities.values() if "EZL" in f.get("tags", [])]
-    print(f"\nEZLinks courses: {len(ezl_courses)}")
-    
-    if ezl_courses:
-        generate_courses_file(ezl_courses, "courses_golfnow_ezlinks.py", "EZLinks")
-    
-    # Also generate file for ALL GolfNow courses
-    generate_courses_file(list(all_facilities.values()), "courses_golfnow_all.py", "GolfNow")
+        return {}
 
-def generate_courses_file(facilities, filename, label):
-    """Generate a Python courses file."""
-    # Sort by state, then name
-    sorted_facs = sorted(facilities, key=lambda x: (x.get("state", ""), x.get("name", "")))
-    
-    with open(filename, "w") as f:
-        f.write(f"# {label} courses discovered via GolfNow API\n")
-        f.write(f"# Generated: {datetime.now().isoformat()}\n")
-        f.write(f"# Total: {len(sorted_facs)} courses\n\n")
+    print(f"Got token: {token[:30]}...")
+    dates = get_next_saturdays(num_dates)
+    print(f"Searching dates: {dates}")
+
+    all_facilities = {}
+    searched = 0
+
+    with httpx.Client(headers=HEADERS, follow_redirects=True) as client:
+        for date in dates:
+            for i, (lat, lon) in enumerate(US_GRID):
+                searched += 1
+
+                # Refresh token every 50 searches
+                if searched % 50 == 0:
+                    new_token = get_token()
+                    if new_token:
+                        token = new_token
+
+                page = 0
+                page_new = 0
+                while True:
+                    data = search_area(client, token, lat, lon, date, page=page)
+                    if not data:
+                        break
+
+                    facilities = extract_facilities(data)
+                    if not facilities:
+                        break
+
+                    for fac in facilities:
+                        if not isinstance(fac, dict):
+                            continue
+                        fac_id = fac.get("facilityId") or fac.get("FacilityId") or fac.get("id")
+                        if fac_id and str(fac_id) not in all_facilities:
+                            state = fac.get("address", {}).get("stateProvinceCode", "")
+                            all_facilities[str(fac_id)] = {
+                                "facility_id": fac_id,
+                                "name": fac.get("name", ""),
+                                "city": fac.get("address", {}).get("city", ""),
+                                "state": state,
+                            }
+                            page_new += 1
+
+                    # Paginate if we got a full page
+                    if len(facilities) < 100:
+                        break
+                    page += 1
+                    if page > 10:
+                        break
+                    time.sleep(0.3)
+
+                if searched % 100 == 0:
+                    us_count = sum(1 for f in all_facilities.values() if f.get("state") in US_STATES)
+                    print(f"  [{searched}/{len(US_GRID) * len(dates)}] {len(all_facilities)} facilities ({us_count} US)")
+
+                time.sleep(0.3)
+
+    return all_facilities
+
+
+# ─── Output ───
+
+def save_results(courses):
+    """Save results as JSON and generate Python file."""
+    course_list = list(courses.values())
+    us_courses = [c for c in course_list if c.get("state") in US_STATES]
+
+    # Save full JSON
+    with open(OUTPUT_FILE, "w") as f:
+        json.dump(us_courses, f, indent=2)
+    print(f"\nSaved {len(us_courses)} US courses to {OUTPUT_FILE}")
+
+    # Generate Python file
+    us_courses.sort(key=lambda c: (c.get("state", ""), c.get("city", ""), c.get("name", "")))
+    with open("courses_golfnow.py", "w") as f:
         f.write("GOLFNOW_COURSES = [\n")
-        
-        current_state = None
-        for fac in sorted_facs:
-            state = fac.get("state", "??")
-            if state != current_state:
-                f.write(f"    # {state}\n")
-                current_state = state
-            
-            name = fac.get("name", "").replace('"', '\\"')
-            f.write(f'    {{"facility_id": {fac["facility_id"]}, "name": "{name}", "state": "{state}"}},\n')
-        
+        for c in us_courses:
+            name = c["name"].replace("'", "\\'")
+            city = c.get("city", "").replace("'", "\\'")
+            state = c.get("state", "")
+            f.write(f"    {{'facility_id': {c['facility_id']}, 'name': '{name}', 'state': '{state}', 'city': '{city}'}},\n")
         f.write("]\n")
-    
-    print(f"Generated {filename}")
+    print(f"Generated courses_golfnow.py with {len(us_courses)} courses")
+
+    # Stats
+    from collections import Counter
+    states = Counter(c.get("state") for c in us_courses)
+    print(f"\nTop states:")
+    for s, n in states.most_common(15):
+        print(f"  {s}: {n}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="GolfNow Course Scanner v2")
+    parser.add_argument("--geo", action="store_true", help="Use geo search instead of ID enumeration")
+    parser.add_argument("--start", type=int, default=1, help="Start facility ID (for enumeration)")
+    parser.add_argument("--max", type=int, default=25000, help="Max facility ID to scan")
+    parser.add_argument("--dates", type=int, default=3, help="Number of Saturday dates for geo search")
+    args = parser.parse_args()
+
+    print("GolfNow Course Scanner v2")
+    print("=" * 50)
+
+    if args.geo:
+        print(f"Mode: Geo search ({len(US_GRID)} grid points, {args.dates} dates)")
+        courses = run_geo_search(num_dates=args.dates)
+    else:
+        print(f"Mode: Facility ID enumeration ({args.start} to {args.max})")
+        courses = run_enumeration(start_id=args.start, max_id=args.max)
+
+    save_results(courses)
+
 
 if __name__ == "__main__":
     main()
